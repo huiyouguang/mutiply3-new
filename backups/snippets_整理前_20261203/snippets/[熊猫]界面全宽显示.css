@@ -1,0 +1,152 @@
+/* 输定字体大小 */
+
+/* .view-content .small-font , */
+.small-font.markdown-preview-view .markdown-embed .markdown-preview-view,
+.small-font.markdown-preview-view {
+  font-size: 18px !important;
+  line-height: 180%;
+}
+
+/* 关闭显示标签页标题栏。 */
+.small-font.markdown-preview-view .mod-header .inline-title {
+  display: none;
+  line-height: 0px;
+  /* text-align: right; */
+}
+.view-content .small-font .inline-title {
+  display: none;
+}
+
+/* 关闭显示标题栏：colse_show_title */
+.colse_show_title.markdown-preview-view .mod-header .inline-title {
+  display: none;
+  line-height: 0px;
+  /* text-align: right; */
+}
+
+.colse_show_title.markdown-preview-view {
+  --file-line-width: 100% !important;
+}
+.view-content .colse_show_title .inline-title {
+  display: none;
+}
+
+
+/* 设定字体大小 */
+.colse_show_title.markdown-preview-view {
+  font-size: 21px !important;
+  line-height: 150%;
+}
+
+/* 设定Excalidraw的CSS：Excalidraw-Markdown */
+.Excalidraw-Markdown.markdown-preview-view .mod-header .inline-title {
+  display: none;
+  line-height: 0px;
+  /* text-align: right; */
+}
+.view-content .Excalidraw-Markdown .inline-title {
+  display: none;
+}
+
+/* 设定字体大小 */
+/* .Excalidraw-Markdown.markdown-preview-view{
+  font-size: 18px !important;
+  line-height: 150%;
+} */
+
+/* ==word-font 论文排版格式，缩行缩进、中英文字体== */
+
+.word-font.markdown-preview-view {
+  font-family: "Times New Roman", 宋体 !important;
+}
+
+.word-font div p {
+  text-indent: 2em;
+}
+
+.word-font strong {
+  font-family: "Times New Roman", "黑体";
+  font-weight: bold;
+}
+.word-font p {
+  /* border: solid 1px #ff0000; */
+  font-family: "Times New Roman", "宋体";
+  text-decoration-line: none;
+  margin: 10px 0px;
+  line-height: 120%;
+  text-indent: 2em;
+  font-size: 20px;
+}
+.word-font h1 {
+  font-family: "Times New Roman", "宋体";
+  font-size: 42px !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+.word-font h2 {
+  font-family: "Times New Roman", "黑体";
+  font-weight: 700;
+  font-size: 35px !important;
+  font-weight: bold;
+  text-align: left;
+}
+.word-font h3 {
+  font-family: "Times New Roman", "黑体";
+  font-weight: 700;
+  font-size: 25px !important;
+  font-weight: lighter;
+  text-align: left;
+}
+.word-font h4 {
+  font-family: "Times New Roman", "宋体";
+  font-weight: 700;
+  font-weight: lighter;
+  font-size: 23px !important;
+  text-align: left;
+}
+
+.word-font h5,
+h6 {
+  font-family: "Times New Roman", "宋体" !important;
+  font-weight: normal !important;
+  font-size: 20px !important;
+  text-align: left !important;
+}
+
+.word-font .footnote-link {
+  color: #2e3338;
+  line-height: 10px !important;
+}
+sup {
+  vertical-align: 25%;
+  font-size: 10px;
+}
+
+.word-font .image-embed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.word-font ul,
+.word-font ol {
+  /* border: solid 1px #ff0000; */
+  font-family: "Times New Roman", "宋体";
+  text-decoration-line: none;
+  margin: 10px 0px;
+  line-height: 120%;
+  font-size: 20px;
+}
+
+/* 普通表格 */
+
+.word-font blockquote p {
+  font-family: "楷体", "Times New Roman";
+}
+.word-font .theme-light blockquote p {
+  color: #5f5f5f;
+}
+.word-font .theme-dark blockquote p {
+  color: #a1a1a1;
+}

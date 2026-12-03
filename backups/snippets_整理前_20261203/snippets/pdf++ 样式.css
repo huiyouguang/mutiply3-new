@@ -1,0 +1,224 @@
+/* ============================================================
+   📄 PDF++ GoodNotes 风格
+   ============================================================
+   与 callout.css 的康奈尔手账系统（黄油纸 + 网格 + 彩色胶带条）
+   保持完全一致的视觉语言：
+
+   1. 笔记中粘贴的 PDF 引用 Callout
+      —— 继承 callout.css 的康奈尔卡片（黄油纸底、26px 网格、
+         12px 圆角、左侧 6px 彩色胶带条随高亮色自动变化），
+         不再覆盖其背景/边框，只做 PDF 特有增强
+         （手写字体、内容区淡色"荧光笔划过纸面"tint）。
+   2. PDF 查看器内的高亮标注
+      —— 文本高亮模拟 GoodNotes 荧光笔（更浓的半透明、
+         不对称圆角笔锋、下缘墨水堆积）；矩形标注模拟
+         手绘方框。
+
+   依赖：需同时启用 snippets 中的 callout.css（康奈尔手账系统）。
+   ============================================================ */
+
+/* ===== 全局手写字体 ===== */
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=ZCOOL+KuaiLe&display=swap');
+
+body {
+  --handwritten-font: 'Patrick Hand', 'ZCOOL KuaiLe', 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* ============================================================
+   1️⃣ 笔记中的 PDF 引用 Callout（康奈尔卡片增强）
+   ============================================================ */
+/* 说明：
+   - 独立使用的 PDF callout：完整 GoodNotes 荧光笔卡片
+     （黄油纸底、网格、圆角、阴影、左侧彩色胶带条）。
+   - 嵌套时的外层 PDF callout：做成「透明引用条」，
+     只保留标题和左侧色条，避免两张卡片堆叠发糊。
+   - 嵌套时的内层 PDF callout：保留完整卡片，作为真正的高亮块。 */
+
+/* ---------- 标题：手写体 + 荧光笔图标（所有 PDF callout 共用） ---------- */
+.callout[data-callout^="PDF"] .callout-title {
+  font-family: var(--handwritten-font);
+  font-size: 1.15em;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+/* 荧光笔图标：轻微倾斜放大，更贴近手写感 */
+.callout[data-callout^="PDF"] .callout-title .callout-icon {
+  transform: rotate(-8deg) scale(1.15);
+}
+
+/* 标题中的链接（pdf-plus 生成的 PDF 回链） */
+.callout[data-callout^="PDF"] .callout-title a {
+  font-family: var(--handwritten-font);
+  color: rgb(var(--callout-color)) !important;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(var(--callout-color), 0.5);
+}
+
+/* ---------- 内容区：手写体 + 荧光笔划过纸面（独立 & 内层） ---------- */
+.callout[data-callout^="PDF"] > .callout-content {
+  font-family: var(--handwritten-font);
+  font-size: 1.05em;
+  line-height: 1.9;
+  font-weight: 450;
+  /* 文字用康奈尔专用深色，保证黄纸上清晰 */
+  color: var(--callout-text-color, #1e293b) !important;
+  /* 纸面上淡淡的高亮色 tint（模拟荧光笔划过黄纸） */
+  background-color: color-mix(in srgb, rgb(var(--callout-color)) 9%, var(--gn-paper-bg)) !important;
+  background-image: none !important;
+}
+
+.theme-dark .callout[data-callout^="PDF"] > .callout-content {
+  /* 暗色纸更浅，tint 加深一点保证可见 */
+  background-color: color-mix(in srgb, rgb(var(--callout-color)) 13%, var(--gn-paper-bg)) !important;
+}
+
+/* color-mix 兜底（老旧浏览器） */
+@supports not (background-color: color-mix(in srgb, red 10%, white)) {
+  .callout[data-callout^="PDF"] > .callout-content,
+  .theme-dark .callout[data-callout^="PDF"] > .callout-content {
+    background-color: var(--gn-paper-bg) !important;
+  }
+}
+
+/* ---------- 外层父级 PDF callout：透明「引用条」 ---------- */
+.callout[data-callout^="PDF"]:has(.callout[data-callout^="PDF"]) {
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 1px dashed rgba(var(--callout-color), 0.35) !important;
+  border-left: 3px solid rgb(var(--callout-color)) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 1em 0 !important;
+}
+
+/* 父级标题：更低调 */
+.callout[data-callout^="PDF"]:has(.callout[data-callout^="PDF"]) > .callout-title {
+  background-color: transparent !important;
+  border-bottom: 1px dashed rgba(var(--callout-color), 0.35) !important;
+  border-left: none !important;
+  padding: 8px 12px !important;
+  font-size: 1em;
+  font-weight: 600;
+  backdrop-filter: none;
+  box-shadow: none !important;
+}
+
+/* 父级标题链接：稍微淡一点 */
+.callout[data-callout^="PDF"]:has(.callout[data-callout^="PDF"]) > .callout-title a {
+  opacity: 0.9;
+  border-bottom-style: dotted;
+}
+
+/* 父级内容区：透明，只负责承载子级卡片 */
+.callout[data-callout^="PDF"]:has(.callout[data-callout^="PDF"]) > .callout-content {
+  background-color: transparent !important;
+  background-image: none !important;
+  padding: 8px 12px 12px 12px !important;
+}
+
+/* 暗色模式下父级加一点极淡底色，避免完全融进背景 */
+.theme-dark .callout[data-callout^="PDF"]:has(.callout[data-callout^="PDF"]) {
+  background-color: rgba(var(--callout-color), 0.05) !important;
+}
+
+/* ---------- 内层子级 PDF callout：完整卡片但略收敛 ---------- */
+.callout[data-callout^="PDF"] .callout[data-callout^="PDF"] {
+  margin: 0.8em 0 !important;
+}
+
+/* ---------- 内容区里的链接：呼应高亮色的手写下划线 ---------- */
+.callout[data-callout^="PDF"] .callout-content a {
+  font-family: var(--handwritten-font);
+  color: rgb(var(--callout-color)) !important;
+  text-decoration: none;
+  border-bottom: 1.5px dashed rgb(var(--callout-color));
+  opacity: 0.95;
+}
+
+/* ---------- 列表项：手写圆点，颜色跟随高亮色 ---------- */
+.callout[data-callout^="PDF"] li {
+  list-style-type: none; /* 去掉默认圆点 */
+  position: relative;
+  padding-left: 24px;
+  margin: 6px 0;
+}
+
+.callout[data-callout^="PDF"] li::before {
+  content: "●"; /* 手写圆点，也可换成 ✓ 或 — */
+  color: rgb(var(--callout-color));
+  font-size: 1.2em;
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  opacity: 0.75;
+  font-family: var(--handwritten-font);
+}
+
+/* ============================================================
+   2️⃣ PDF 查看器内：文本高亮（GoodNotes 荧光笔）
+   ============================================================ */
+.pdf-plus-backlink-highlight-layer {
+  /* 荧光笔浓度：比默认 0.2 更浓，贴近 GoodNotes 笔迹 */
+  --pdf-plus-highlight-opacity: 0.4;
+  /* 笔触粗细：纵向更宽，像方头荧光笔 */
+  --pdf-plus-highlight-padding-vertical-em: 0.12em;
+  --pdf-plus-highlight-padding-horizontal-em: 0.06em;
+  /* 笔锋圆角 */
+  --pdf-plus-highlight-border-radius: 0.15em;
+}
+
+/* 与 pdf-plus 默认选择器同特异性（body:not(...) 前缀），snippet 后加载确保覆盖 */
+body:not(.pdf-plus-backlink-selection-underline) .pdf-plus-backlink-highlight-layer .pdf-plus-backlink.pdf-plus-backlink-selection {
+  /* 两端不对称圆角：模拟手写笔划起收笔锋 */
+  border-radius: 0.08em 0.32em 0.32em 0.08em;
+  /* 下缘墨水轻微堆积，增强荧光笔质感 */
+  box-shadow: inset 0 -0.1em 0 rgb(from var(--pdf-plus-color) r g b / 0.18);
+}
+
+@supports not (background-color: rgb(from red r g b / 0.5)) {
+  body:not(.pdf-plus-backlink-selection-underline) .pdf-plus-backlink-highlight-layer .pdf-plus-backlink.pdf-plus-backlink-selection {
+    box-shadow: none;
+  }
+}
+
+/* ============================================================
+   3️⃣ PDF 查看器内：矩形标注（手绘方框）
+   ============================================================ */
+.pdf-plus-backlink-highlight-layer .pdf-plus-backlink.pdf-plus-backlink-fit-r {
+  border-style: dashed;
+  border-width: 1.5px;
+  border-radius: 3px;
+  background-color: rgb(from var(--pdf-plus-rect-color) r g b / 0.10);
+}
+
+@supports not (background-color: rgb(from red r g b / 0.5)) {
+  .pdf-plus-backlink-highlight-layer .pdf-plus-backlink.pdf-plus-backlink-fit-r {
+    background-color: transparent;
+  }
+}
+
+/* 临时矩形高亮（选中过程中的框） */
+.pdf-plus-backlink-highlight-layer .rect-highlight {
+  border-radius: 3px;
+}
+
+/* ============================================================
+   4️⃣ PDF 划选中的实时框选（GoodNotes 选框）
+   ============================================================ */
+.pdf-container .pdf-plus-select-box {
+  border: 1.5px dashed hsl(var(--interactive-accent-hsl));
+  background-color: hsla(var(--interactive-accent-hsl), 0.12);
+  border-radius: 2px;
+}
+
+/* ============================================================
+   5️⃣ 可选：PDF 内划选文字时的荧光笔效果（实时选中）
+   --pdf-plus-color 只内联在回链高亮层上，此处不可用，
+   故直接使用 GoodNotes 经典荧光黄。
+   若觉得颜色太浓，可调低最后一位透明度或整块注释掉。
+   ============================================================ */
+.pdf-container .textLayer ::selection {
+  background-color: rgba(255, 213, 0, 0.4);
+}

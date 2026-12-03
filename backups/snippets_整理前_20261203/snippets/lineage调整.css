@@ -1,0 +1,35 @@
+.lineage-main.svelte-1giyc7d {
+    --sidebar-right: 50px;
+    --z-index-breadcrumbs: 10;
+     background-color: transparent !important; /* 将背景颜色设置为透明 */
+    display: flex;
+    height: 80%;
+    width: 80%;
+    position: relative;
+}
+
+
+
+
+.theme-light {
+    --lineage-accent: #55b1ae;
+    --background-container: #899cb3;
+    --background-active-node: var(--background-primary);
+    --background-active-parent: #cedbeb00;
+    --background-inactive-node: #02020200 !important;
+}
+
+
+.theme-dark {
+    --lineage-accent: #55b1ae;
+    --background-container: #899cb3;
+    --background-active-node: var(--background-primary);
+    --background-active-parent: #cedbeb00;
+    --background-inactive-node:  #02020200 !important;
+}
+
+
+
+
+
+

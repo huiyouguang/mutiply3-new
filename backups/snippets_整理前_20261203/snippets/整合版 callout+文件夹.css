@@ -1,0 +1,986 @@
+/* ==============================================================
+   🎨 Obsidian 整合美化片段（最终稳定版）
+   包含：编辑器大纲美化 + 康奈尔手账系统 + 树状直角引导线
+   功能：可切换图标系统、图标显示模式、可调透明度/位置、有序列表兼容
+   ============================================================== */
+
+/* @settings
+name: 🎨 整合美化系统
+id: integrated-theme
+settings:
+    -
+        id: theme-selector
+        title: 🎭 选择主题风格
+        type: class-select
+        default: theme-default
+        options:
+            -
+                label: 🌈 默认（蓝金绿紫）
+                value: theme-default
+            -
+                label: 🟣 霓虹赛博
+                value: theme-neon
+            -
+                label: 🌸 柔和淡彩
+                value: theme-pastel
+            -
+                label: 📜 复古纸张
+                value: theme-vintage
+            -
+                label: ⚫ 极简灰调
+                value: theme-minimal
+            -
+                label: 🌈 渐变彩虹
+                value: theme-rainbow
+    -
+        id: icon-system
+        title: 🎯 图标系统
+        type: class-select
+        default: icon-stationery
+        options:
+            -
+                label: 📎 文具手账
+                value: icon-stationery
+            -
+                label: 🌤️ 天气
+                value: icon-weather
+            -
+                label: 🌿 自然
+                value: icon-nature
+            -
+                label: ◈ 符号
+                value: icon-symbol
+            -
+                label: 🚫 无图标
+                value: icon-none
+    -
+        id: icon-display
+        title: 🖼️ 图标显示模式
+        type: class-select
+        default: display-both
+        options:
+            -
+                label: 👥 两者都显示
+                value: display-both
+            -
+                label: 🔹 仅折叠箭头
+                value: display-arrow-only
+            -
+                label: 🔸 仅呼吸光点
+                value: display-dot-only
+    -
+        id: guide-opacity
+        title: 📏 引导线透明度
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: guide-opacity-default
+        title: 默认透明度（%）
+        type: variable-number
+        default: 20
+        format: "%"
+        min: 0
+        max: 100
+        step: 1
+        description: 引导线默认透明度，输入数字即可
+    -
+        id: guide-opacity-hover
+        title: 悬停透明度（%）
+        type: variable-number
+        default: 40
+        format: "%"
+        min: 0
+        max: 100
+        step: 1
+        description: 引导线悬停时透明度，输入数字即可
+    -
+        id: icon-position
+        title: 📍 图标水平位置
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: dot-left
+        title: 呼吸光点左偏移（em）
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+        description: 呼吸光点图标水平偏移，单位 em（默认 0.9，可调范围 -10~10）
+    -
+        id: arrow-left
+        title: 折叠箭头左偏移（em）
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+        description: 折叠箭头图标全局偏移（未单独设置某级时生效），单位 em
+    -
+        id: hierarchy-indent
+        title: 🌲 层级缩进与图标位置（每级独立）
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: indent-1
+        title: "① 一级缩进（em）"
+        type: variable-number
+        default: 1.2
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+        description: 一级引导线位置，决定一级标题/文字起点
+    -
+        id: arrow-L1
+        title: "① 一级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L1
+        title: "① 一级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-2
+        title: "② 二级缩进（em）"
+        type: variable-number
+        default: 2.8
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L2
+        title: "② 二级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L2
+        title: "② 二级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-3
+        title: "③ 三级缩进（em）"
+        type: variable-number
+        default: 4.4
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L3
+        title: "③ 三级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L3
+        title: "③ 三级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-4
+        title: "④ 四级缩进（em）"
+        type: variable-number
+        default: 6.0
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L4
+        title: "④ 四级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L4
+        title: "④ 四级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-5
+        title: "⑤ 五级缩进（em）"
+        type: variable-number
+        default: 7.6
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L5
+        title: "⑤ 五级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L5
+        title: "⑤ 五级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-6
+        title: "⑥ 六级缩进（em）"
+        type: variable-number
+        default: 9.2
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L6
+        title: "⑥ 六级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L6
+        title: "⑥ 六级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-7
+        title: "⑦ 七级缩进（em）"
+        type: variable-number
+        default: 10.8
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L7
+        title: "⑦ 七级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L7
+        title: "⑦ 七级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-8
+        title: "⑧ 八级缩进（em）"
+        type: variable-number
+        default: 12.4
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L8
+        title: "⑧ 八级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L8
+        title: "⑧ 八级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: indent-9
+        title: "⑨ 九级缩进（em）"
+        type: variable-number
+        default: 14.0
+        format: "em"
+        min: 0
+        max: 20
+        step: 0.1
+    -
+        id: arrow-L9
+        title: "⑨ 九级折叠箭头偏移（em）"
+        type: variable-number
+        default: 9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: dot-L9
+        title: "⑨ 九级呼吸光点偏移（em）"
+        type: variable-number
+        default: 0.9
+        format: "em"
+        min: -10
+        max: 10
+        step: 0.1
+    -
+        id: base-indent
+        title: 📏 统一缩进基准（em）
+        type: variable-number
+        default: 1.6
+        format: "em"
+        min: 0.5
+        max: 5
+        step: 0.1
+        description: 控制 LQ 引导线列表的文字缩进与线条位置（每嵌套一层累加此值）。图标分层仍用上方各級 indent-N / arrow-LN / dot-LN。
+    -
+        id: text-colors
+        title: ✏️ 正文文字颜色
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: text-normal-color
+        title: 正文文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#3d3a33'
+        default-dark: '#e0e0e0'
+    -
+        id: text-muted-color
+        title: 次要文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#6b5e4a'
+        default-dark: '#888888'
+    -
+        id: text-accent-color
+        title: 强调文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#e76f51'
+        default-dark: '#4da6ff'
+    -
+        id: text-title-color
+        title: 标题文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#2c2418'
+        default-dark: '#ffffff'
+    -
+        id: callout-colors
+        title: 🟨 Callout 独立文字颜色
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: callout-text-light
+        title: Callout 文字颜色（亮色）
+        type: variable-color
+        format: hex
+        default: '#1e293b'
+    -
+        id: callout-text-dark
+        title: Callout 文字颜色（暗色）
+        type: variable-color
+        format: hex
+        default: '#1e293b'
+    -
+        id: callout-title-light
+        title: Callout 标题颜色（亮色）
+        type: variable-color
+        format: hex
+        default: '#0f172a'
+    -
+        id: callout-title-dark
+        title: Callout 标题颜色（暗色）
+        type: variable-color
+        format: hex
+        default: '#0f172a'
+    -
+        id: paper-colors
+        title: 🟨 康奈尔纸色
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: gn-paper-light
+        title: 亮色模式纸色
+        type: variable-color
+        format: hex
+        default: '#FEF9E7'
+    -
+        id: gn-paper-dark
+        title: 暗色模式纸色
+        type: variable-color
+        format: hex
+        default: '#EBE0C9'
+    -
+        id: gn-grid-light
+        title: 亮色模式网格线
+        type: variable-color
+        format: hex
+        default: '#E5DCC5'
+    -
+        id: gn-grid-dark
+        title: 暗色模式网格线
+        type: variable-color
+        format: hex
+        default: '#D3C6AB'
+    -
+        id: card-radius
+        title: 📐 卡片圆角
+        type: variable-number
+        default: 12
+        format: px
+        min: 0
+        max: 32
+        step: 1
+*/
+
+/* ==============================================================
+   1️⃣ 全局变量（默认主题 + 图标系统默认值）
+   ============================================================== */
+:root {
+    /* 列表层级颜色（加深版：对比度更高） */
+    --l1-color: #3d7fe0;
+    --l2-color: #e0a92e;
+    --l3-color: #1fae87;
+    --l4-color: #2a9fd6;
+    --l5-color: #8b6fe0;
+
+    /* 引导线透明度 */
+    --guide-opacity-default: 20%;
+    --guide-opacity-hover: 40%;
+
+    /* 图标位置偏移（全局默认，仅当某级未单独设置 arrow-Ln/dot-Ln 时生效）
+       注意：正值向左、负值向右（与 Style Settings “左偏移” 文案一致）。
+    */
+    --arrow-left: 9em;
+    --dot-left: 0.9em;
+
+    /* 各级缩进与图标逐层偏移（可在 Style Settings 单独自定义） */
+    --indent-1: 1.2em;  --arrow-L1: 9em;  --dot-L1: 0.9em;
+    --indent-2: 2.8em;  --arrow-L2: 9em;  --dot-L2: 0.9em;
+    --indent-3: 4.4em;  --arrow-L3: 9em;  --dot-L3: 0.9em;
+    --indent-4: 6.0em;  --arrow-L4: 9em;  --dot-L4: 0.9em;
+    --indent-5: 7.6em;  --arrow-L5: 9em;  --dot-L5: 0.9em;
+    --indent-6: 9.2em;  --arrow-L6: 9em;  --dot-L6: 0.9em;
+    --indent-7: 10.8em; --arrow-L7: 9em;  --dot-L7: 0.9em;
+    --indent-8: 12.4em; --arrow-L8: 9em;  --dot-L8: 0.9em;
+    --indent-9: 14.0em; --arrow-L9: 9em;  --dot-L9: 0.9em;
+
+    /* 统一缩进基准：接管 LQ 引导线.css 的 --outline-indent-left（:root 特异性高于 LQ 的 body，故生效）
+       控制列表文字缩进与 L 型线条位置，每嵌套一层累加此值。图标分层仍由上方 indent-N / arrow-LN / dot-LN 控制。 */
+    --base-indent: 1.6em;
+    --outline-indent-left: var(--base-indent);
+
+    /* 动画参数 */
+    --speed-fast: 0.18s;
+    --speed-base: 0.30s;
+    --speed-slow: 0.55s;
+    --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-smooth: cubic-bezier(0.25, 0.8, 0.25, 1);
+    --hover-shift: 12px;
+    --hover-scale: 1.018;
+    --hover-radius: 10px;
+
+    /* 默认文具图标（折叠箭头位置） */
+    --icon-arrow-1: "📎";
+    --icon-arrow-2: "📌";
+    --icon-arrow-3: "✂️";
+    --icon-arrow-4: "📏";
+    --icon-arrow-5: "🖊️";
+    --icon-arrow-6: "📖";
+    --icon-arrow-7: "📒";
+    --icon-arrow-8: "📕";
+    --icon-arrow-9: "📘";
+
+    /* 默认文具图标（呼吸光点位置） */
+    --icon-dot-1: "🖇️";
+    --icon-dot-2: "📍";
+    --icon-dot-3: "🗂️";
+    --icon-dot-4: "📐";
+    --icon-dot-5: "✏️";
+    --icon-dot-6: "📚";
+    --icon-dot-7: "📓";
+    --icon-dot-8: "📔";
+    --icon-dot-9: "📙";
+}
+
+/* ---- 图标系统切换（覆盖默认图标） ---- */
+body.icon-weather {
+    --icon-arrow-1: "☀️";  --icon-arrow-2: "🌤️";  --icon-arrow-3: "⛅";
+    --icon-arrow-4: "🌧️";  --icon-arrow-5: "⛈️";  --icon-arrow-6: "❄️";
+    --icon-arrow-7: "🌫️";  --icon-arrow-8: "🌪️";  --icon-arrow-9: "🌈";
+    --icon-dot-1: "🌞";     --icon-dot-2: "🌤️";     --icon-dot-3: "🌥️";
+    --icon-dot-4: "🌦️";     --icon-dot-5: "🌧️";     --icon-dot-6: "🌨️";
+    --icon-dot-7: "🌩️";     --icon-dot-8: "🌪️";     --icon-dot-9: "🌈";
+}
+
+/* 自然主题图标映射说明：
+   --icon-arrow-N 为层级指示图标，位置由 --icon-x 决定（位于对应引导线右侧的缩进带内）。
+   当前映射：🔥=L1、💧=L2、🌿=L3、🪨=L4、🌪️=L5、⚡=L6、❄️=L7、🌸=L8、🌙=L9
+   --icon-dot-N  为呼吸光点/标记图标，默认也跟随 --icon-x，与箭头错开 0.3em（向左）。
+   如需移动单个图标，用 --arrow-left/--dot-left 微调（正值向左，负值向右）。 */
+body.icon-nature {
+    --icon-arrow-1: "🔥";  --icon-arrow-2: "💧";  --icon-arrow-3: "🌿";
+    --icon-arrow-4: "🪨";  --icon-arrow-5: "🌪️";  --icon-arrow-6: "⚡";
+    --icon-arrow-7: "❄️";  --icon-arrow-8: "🌸";  --icon-arrow-9: "🌙";
+    --icon-dot-1: "☀️";     --icon-dot-2: "🌱";     --icon-dot-3: "🍃";
+    --icon-dot-4: "🌊";     --icon-dot-5: "🌋";     --icon-dot-6: "🌠";
+    --icon-dot-7: "🌍";     --icon-dot-8: "🌑";     --icon-dot-9: "🌕";
+}
+
+body.icon-symbol {
+    --icon-arrow-1: "●";  --icon-arrow-2: "○";  --icon-arrow-3: "■";
+    --icon-arrow-4: "□";  --icon-arrow-5: "◆";  --icon-arrow-6: "◇";
+    --icon-arrow-7: "▲";  --icon-arrow-8: "△";  --icon-arrow-9: "★";
+    --icon-dot-1: "●";     --icon-dot-2: "○";     --icon-dot-3: "■";
+    --icon-dot-4: "□";     --icon-dot-5: "◆";     --icon-dot-6: "◇";
+    --icon-dot-7: "▲";     --icon-dot-8: "△";     --icon-dot-9: "☆";
+}
+
+body.icon-none {
+    --icon-arrow-1: none;  --icon-arrow-2: none;  --icon-arrow-3: none;
+    --icon-arrow-4: none;  --icon-arrow-5: none;  --icon-arrow-6: none;
+    --icon-arrow-7: none;  --icon-arrow-8: none;  --icon-arrow-9: none;
+    --icon-dot-1: none;     --icon-dot-2: none;     --icon-dot-3: none;
+    --icon-dot-4: none;     --icon-dot-5: none;     --icon-dot-6: none;
+    --icon-dot-7: none;     --icon-dot-8: none;     --icon-dot-9: none;
+}
+
+/* ==============================================================
+   2️⃣ 正文文字颜色系统
+   ============================================================== */
+.workspace .markdown-preview-view,
+.workspace .markdown-rendered {
+  --text-normal: var(--text-normal-color) !important;
+  --text-muted: var(--text-muted-color) !important;
+  --text-accent: var(--text-accent-color) !important;
+}
+.workspace .markdown-preview-view p,
+.workspace .markdown-rendered p { color: var(--text-normal-color) !important; }
+.workspace .markdown-preview-view h1, .workspace .markdown-preview-view h2, .workspace .markdown-preview-view h3, .workspace .markdown-preview-view h4, .workspace .markdown-preview-view h5, .workspace .markdown-preview-view h6, .workspace .markdown-rendered h1, .workspace .markdown-rendered h2, .workspace .markdown-rendered h3, .workspace .markdown-rendered h4, .workspace .markdown-rendered h5, .workspace .markdown-rendered h6 { color: var(--text-title-color) !important; }
+.workspace .markdown-preview-view a, .workspace .markdown-rendered a { color: var(--text-accent-color) !important; }
+.workspace .markdown-preview-view .tag, .workspace .markdown-rendered .tag { color: var(--text-muted-color) !important; }
+.workspace .markdown-preview-view blockquote, .workspace .markdown-rendered blockquote { color: var(--text-muted-color) !important; }
+.workspace .markdown-source-view .cm-line { color: var(--text-normal-color) !important; }
+
+/* ==============================================================
+   3️⃣ GoodNotes 康奈尔卡片样式（完整保留）
+   ============================================================== */
+.theme-light { --gn-paper-bg: var(--gn-paper-light, #FEF9E7); --gn-paper-grid: var(--gn-grid-light, #E5DCC5); --gn-paper-border: #D6CDBA; --gn-shadow-color: 180, 160, 140; --gn-title-mask: rgba(255, 252, 240, 0.75); --gn-content-mask: transparent; --callout-text-color: var(--callout-text-light, #1e293b); --callout-title-color: var(--callout-title-light, #0f172a); }
+.theme-dark { --gn-paper-bg: var(--gn-paper-dark, #EBE0C9); --gn-paper-grid: var(--gn-grid-dark, #D3C6AB); --gn-paper-border: #C4B69A; --gn-shadow-color: 0, 0, 0; --gn-title-mask: rgba(235, 224, 201, 0.6); --gn-content-mask: transparent; --callout-text-color: var(--callout-text-dark, #1e293b); --callout-title-color: var(--callout-title-dark, #0f172a); }
+
+.callout {
+  background-color: var(--gn-paper-bg) !important;
+  background-image: linear-gradient(var(--gn-paper-grid) 1px, transparent 1px), linear-gradient(90deg, var(--gn-paper-grid) 1px, transparent 1px) !important;
+  background-size: 26px 26px !important; background-position: -1px -1px !important;
+  border: 1px solid var(--gn-paper-border) !important; border-radius: var(--card-radius, 12px) !important;
+  padding: 0 !important; margin: 1.2em 0 !important; overflow: hidden;
+}
+.theme-light .callout { box-shadow: 0 4px 16px rgba(var(--gn-shadow-color), 0.25) !important; }
+.theme-dark .callout { box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 248, 235, 0.15) !important; }
+
+.callout .callout-title {
+  background-color: var(--gn-title-mask) !important; backdrop-filter: blur(2px);
+  border-bottom: 2px solid var(--gn-paper-grid); border-left: 6px solid rgb(var(--callout-color));
+  padding: 10px 16px 8px 16px !important; color: var(--callout-title-color, #0f172a) !important;
+  font-weight: 700; display: flex; align-items: center; gap: 8px; background-image: none !important;
+}
+.callout .callout-content {
+  background-color: var(--gn-content-mask) !important; padding: 16px 20px 20px 20px !important;
+  color: var(--callout-text-color, #1e293b) !important; line-height: 1.8;
+  background-image: none !important; border-radius: 0 0 var(--card-radius, 12px) var(--card-radius, 12px);
+  font-weight: 450;
+}
+.theme-dark .callout .callout-title { box-shadow: inset 0 0 28px rgba(var(--callout-color), 0.08); }
+.callout .callout-content table { background: rgba(255, 252, 240, 0.6) !important; border-radius: 6px; }
+.theme-dark .callout .callout-content table { background: rgba(220, 210, 190, 0.5) !important; }
+.callout .callout-content blockquote { border-left: 4px solid var(--gn-paper-grid); background: rgba(255, 252, 240, 0.2); padding: 0.5em 1em; }
+.theme-dark .callout .callout-content blockquote { background: rgba(220, 210, 190, 0.25); }
+.callout .callout-content pre { background: rgba(255, 252, 240, 0.3) !important; border: 1px dashed var(--gn-paper-grid) !important; }
+.theme-dark .callout .callout-content pre { background: rgba(220, 210, 190, 0.25) !important; }
+.callout .callout-content code { background: rgba(0, 0, 0, 0.06); padding: 2px 6px; border-radius: 4px; }
+.theme-dark .callout .callout-content code { background: rgba(60, 50, 40, 0.2); }
+
+.callout[data-callout="note"] .callout-title { border-left-color: #4A90E2 !important; }
+.callout[data-callout="note"] .callout-title::before { content: "📘 "; }
+.callout[data-callout="warning"] .callout-title { border-left-color: #FF6B6B !important; }
+.callout[data-callout="warning"] .callout-title::before { content: "⚠️ "; }
+.callout[data-callout="tip"] .callout-title { border-left-color: #F5C653 !important; }
+.callout[data-callout="tip"] .callout-title::before { content: "💡 "; }
+.callout[data-callout="quote"] .callout-title { border-left-color: #A0AEC0 !important; }
+.callout[data-callout="quote"] .callout-title::before { content: "💬 "; }
+.callout[data-callout="quote"] { background: transparent !important; box-shadow: none !important; border: none !important; }
+.callout[data-callout="quote"] .callout-title { background: transparent !important; border-bottom: 1px solid var(--gn-paper-grid) !important; font-style: italic; opacity: 0.8; }
+.callout[data-callout="quote"] .callout-content { background: transparent !important; border-left: 4px solid var(--gn-paper-grid); padding-left: 24px !important; }
+
+/* 胶带遮罩 */
+.tape { background-color: #FFB5B5; padding: 0 6px; border-radius: 2px; transition: all 0.3s; cursor: help; box-shadow: 0 2px 4px rgba(255, 181, 181, 0.3); }
+.tape:hover { background-color: transparent !important; color: inherit !important; box-shadow: none !important; }
+.tape::after { content: " 🖍️"; opacity: 0; transition: 0.2s; }
+.tape:hover::after { opacity: 1; }
+.theme-dark .tape { background-color: #E57373; }
+
+/* ==============================================================
+   4️⃣ 树状直角引导线（默认淡，悬停明显）
+   引导线缩进采用更适配有序列表的数值（1.2em 起，每级 +1.6em）
+   ============================================================== */
+.HyperMD-list-line {
+    position: relative !important;
+    background-image:
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color, var(--l1-color)) var(--guide-opacity-default, 20%), transparent) 1px, transparent 1px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color, var(--l1-color)) var(--guide-opacity-default, 20%), transparent) 10px, transparent 10px),
+        linear-gradient(90deg, transparent 0%, rgba(88,166,255,.02) 18%, rgba(88,166,255,.08) 50%, rgba(88,166,255,.02) 82%, transparent 100%);
+    background-size: 1px 100%, 10px 1px, 220% 100%;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-position:
+        var(--guide-x, 1.2em) 0,
+        var(--guide-x, 1.2em) 50%,
+        -180% 0;
+    transition: background-position .45s ease, background-color .25s ease, transform .32s cubic-bezier(.22,1,.36,1), box-shadow .25s ease, filter .25s ease;
+}
+.cm-line:not(.HyperMD-header) {
+    overflow: visible !important;
+}
+
+/* 各级缩进与图标位置：从 Style Settings 变量派生
+   --guide-x  决定引导线/标题文字起点
+   --icon-x   决定图标基准（引导线右侧 0.6em 缩进带内）
+   箭头 left = icon-x + 该级 arrow 偏移（未设则回退全局 --arrow-left）
+   光点 left = icon-x + 该级 dot 偏移（未设则回退全局 --dot-left） */
+.HyperMD-list-line-1 { --guide-color: var(--l1-color); --guide-x: var(--indent-1); --icon-x: calc(var(--indent-1) + 0.6em); }
+.HyperMD-list-line-2 { --guide-color: var(--l2-color); --guide-x: var(--indent-2); --icon-x: calc(var(--indent-2) + 0.6em); }
+.HyperMD-list-line-3 { --guide-color: var(--l3-color); --guide-x: var(--indent-3); --icon-x: calc(var(--indent-3) + 0.6em); }
+.HyperMD-list-line-4 { --guide-color: var(--l4-color); --guide-x: var(--indent-4); --icon-x: calc(var(--indent-4) + 0.6em); }
+.HyperMD-list-line-5 { --guide-color: var(--l5-color); --guide-x: var(--indent-5); --icon-x: calc(var(--indent-5) + 0.6em); }
+.HyperMD-list-line-6 { --guide-color: var(--l5-color); --guide-x: var(--indent-6); --icon-x: calc(var(--indent-6) + 0.6em); }
+.HyperMD-list-line-7 { --guide-color: var(--l5-color); --guide-x: var(--indent-7); --icon-x: calc(var(--indent-7) + 0.6em); }
+.HyperMD-list-line-8 { --guide-color: var(--l5-color); --guide-x: var(--indent-8); --icon-x: calc(var(--indent-8) + 0.6em); }
+.HyperMD-list-line-9 { --guide-color: var(--l5-color); --guide-x: var(--indent-9); --icon-x: calc(var(--indent-9) + 0.6em); }
+
+.HyperMD-list-line:hover {
+    background-image:
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 40%), transparent) 1px, transparent 1px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 40%), transparent) 14px, transparent 14px),
+        linear-gradient(90deg, transparent 0%, rgba(88,166,255,.02) 18%, rgba(88,166,255,.08) 50%, rgba(88,166,255,.02) 82%, transparent 100%);
+    background-position:
+        var(--guide-x) 0,
+        var(--guide-x) 50%,
+        120% 0;
+    background-color: rgba(88,166,255,.05);
+    transform: translateX(var(--hover-shift, 12px));
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), 0 0 10px rgba(88,166,255,.08), 0 6px 18px rgba(0,0,0,.06);
+    filter: brightness(1.02);
+}
+
+/* 复古主题：竖线虚线 */
+body.theme-vintage .HyperMD-list-line {
+    background-image:
+        repeating-linear-gradient(to bottom, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 20%), transparent) 0, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 20%), transparent) 2px, transparent 2px, transparent 5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 20%), transparent) 10px, transparent 10px),
+        linear-gradient(90deg, transparent 0%, rgba(88,166,255,.02) 18%, rgba(88,166,255,.08) 50%, rgba(88,166,255,.02) 82%, transparent 100%);
+    background-size: 1px 100%, 10px 1px, 220% 100%;
+    background-position:
+        var(--guide-x) 0,
+        var(--guide-x) 50%,
+        -180% 0;
+}
+body.theme-vintage .HyperMD-list-line:hover {
+    background-image:
+        repeating-linear-gradient(to bottom, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 40%), transparent) 0, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 40%), transparent) 2px, transparent 2px, transparent 5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 40%), transparent) 14px, transparent 14px),
+        linear-gradient(90deg, transparent 0%, rgba(88,166,255,.02) 18%, rgba(88,166,255,.08) 50%, rgba(88,166,255,.02) 82%, transparent 100%);
+}
+
+/* ==============================================================
+   5️⃣ 折叠箭头位置：图标（层级指示）
+   现在落在引导线右侧的层级缩进带内（--icon-x = guide-x + 0.6em），默认偏移 0，可用 --arrow-left 向左微调。
+   例如 L2：guide-x=2.8em，icon-x=3.4em，正好在“第 1 条引导线后、第 2 条引导线前”（偏右侧）。
+   注意：本文件与 000 文件夹_2 调整常用版.css / generated.colored-folder.css
+   存在同选择器冲突；下面使用 !important/reset 防御，确保本片段规则生效。
+   ============================================================== */
+.HyperMD-list-line-1::after,
+.HyperMD-list-line-2::after,
+.HyperMD-list-line-3::after,
+.HyperMD-list-line-4::after,
+.HyperMD-list-line-5::after,
+.HyperMD-list-line-6::after,
+.HyperMD-list-line-7::after,
+.HyperMD-list-line-8::after,
+.HyperMD-list-line-9::after {
+    position: absolute;
+    top: 50%;
+    left: calc(var(--icon-x) + var(--arrow-left, 0em)) !important;   /* 层级缩进带中央，可微调 */
+    transform: translateY(-50%);
+    font-size: 0.75em;
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 3;
+    /* 常驻深色描边投影：提升 emoji 在浅色背景上的对比度 */
+    filter: drop-shadow(0 0 1px rgba(0,0,0,0.6));
+    transition: transform .25s cubic-bezier(.22,1,.36,1), opacity .25s ease, filter .25s ease;
+    /* 防御性重置：避免其他列表图标片段遗留的 width/height/border 干扰 emoji 显示 */
+    width: auto !important;
+    height: auto !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: none !important;
+}
+
+.HyperMD-list-line-1::after { content: var(--icon-arrow-1) !important; }
+.HyperMD-list-line-2::after { content: var(--icon-arrow-2) !important; }
+.HyperMD-list-line-3::after { content: var(--icon-arrow-3) !important; }
+.HyperMD-list-line-4::after { content: var(--icon-arrow-4) !important; }
+.HyperMD-list-line-5::after { content: var(--icon-arrow-5) !important; }
+.HyperMD-list-line-6::after { content: var(--icon-arrow-6) !important; }
+.HyperMD-list-line-7::after { content: var(--icon-arrow-7) !important; }
+.HyperMD-list-line-8::after { content: var(--icon-arrow-8) !important; }
+.HyperMD-list-line-9::after { content: var(--icon-arrow-9) !important; }
+
+/* 逐层级 left 覆盖：反超 000 文件夹_2 调整常用版.css 对 L1/L4 等的硬编码 left，
+   确保一级、四级在 Style Settings 调 arrow-left 时也能正常平移 */
+.HyperMD-list-line-1::after { left: calc(var(--icon-x) + var(--arrow-L1, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-2::after { left: calc(var(--icon-x) + var(--arrow-L2, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-3::after { left: calc(var(--icon-x) + var(--arrow-L3, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-4::after { left: calc(var(--icon-x) + var(--arrow-L4, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-5::after { left: calc(var(--icon-x) + var(--arrow-L5, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-6::after { left: calc(var(--icon-x) + var(--arrow-L6, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-7::after { left: calc(var(--icon-x) + var(--arrow-L7, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-8::after { left: calc(var(--icon-x) + var(--arrow-L8, var(--arrow-left, 9em))) !important; }
+.HyperMD-list-line-9::after { left: calc(var(--icon-x) + var(--arrow-L9, var(--arrow-left, 9em))) !important; }
+
+.HyperMD-list-line-1:hover::after,
+.HyperMD-list-line-2:hover::after,
+.HyperMD-list-line-3:hover::after,
+.HyperMD-list-line-4:hover::after,
+.HyperMD-list-line-5:hover::after,
+.HyperMD-list-line-6:hover::after,
+.HyperMD-list-line-7:hover::after,
+.HyperMD-list-line-8:hover::after,
+.HyperMD-list-line-9:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) translateX(3px);
+    filter: drop-shadow(0 0 6px var(--guide-color)) drop-shadow(0 0 1px rgba(0,0,0,0.7));
+}
+
+/* ==============================================================
+   6️⃣ 呼吸光点位置：图标（标记/光点）
+   现在与折叠箭头共享引导线右侧的层级缩进带（--icon-x），--dot-left 为相对 icon-x 向左的额外偏移。
+   默认 dot-left=0.3em，让光点与箭头错开，避免两者都显示时重叠。
+   ============================================================== */
+.HyperMD-list-line-1::before,
+.HyperMD-list-line-2::before,
+.HyperMD-list-line-3::before,
+.HyperMD-list-line-4::before,
+.HyperMD-list-line-5::before,
+.HyperMD-list-line-6::before,
+.HyperMD-list-line-7::before,
+.HyperMD-list-line-8::before,
+.HyperMD-list-line-9::before {
+    position: absolute;
+    /* 呼吸光点也跟随 icon-x，落在层级缩进带内，避免“低级图标盖住高级图标” */
+    left: calc(var(--icon-x) + var(--dot-left, 0.3em)) !important;
+    top: 50%;
+    transform: translateY(-50%) scale(0.8);
+    opacity: 0.6;
+    font-size: 0.65em;
+    pointer-events: none;
+    z-index: 4;
+    /* 常驻深色描边投影：提升 emoji 在浅色背景上的对比度 */
+    filter: drop-shadow(0 0 1px rgba(0,0,0,0.55));
+    transition: opacity .25s ease, transform .32s cubic-bezier(.22,1,.36,1), filter .25s ease;
+    /* 防御性重置 */
+    width: auto !important;
+    height: auto !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: none !important;
+}
+
+.HyperMD-list-line-1::before { content: var(--icon-dot-1) !important; }
+.HyperMD-list-line-2::before { content: var(--icon-dot-2) !important; }
+.HyperMD-list-line-3::before { content: var(--icon-dot-3) !important; }
+.HyperMD-list-line-4::before { content: var(--icon-dot-4) !important; }
+.HyperMD-list-line-5::before { content: var(--icon-dot-5) !important; }
+.HyperMD-list-line-6::before { content: var(--icon-dot-6) !important; }
+.HyperMD-list-line-7::before { content: var(--icon-dot-7) !important; }
+.HyperMD-list-line-8::before { content: var(--icon-dot-8) !important; }
+.HyperMD-list-line-9::before { content: var(--icon-dot-9) !important; }
+
+/* 逐层级 left 覆盖：反超 000 文件夹_2 调整常用版.css 对 ::before 的硬编码 left: -1.25em */
+.HyperMD-list-line-1::before { left: calc(var(--icon-x) + var(--dot-L1, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-2::before { left: calc(var(--icon-x) + var(--dot-L2, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-3::before { left: calc(var(--icon-x) + var(--dot-L3, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-4::before { left: calc(var(--icon-x) + var(--dot-L4, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-5::before { left: calc(var(--icon-x) + var(--dot-L5, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-6::before { left: calc(var(--icon-x) + var(--dot-L6, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-7::before { left: calc(var(--icon-x) + var(--dot-L7, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-8::before { left: calc(var(--icon-x) + var(--dot-L8, var(--dot-left, 0.9em))) !important; }
+.HyperMD-list-line-9::before { left: calc(var(--icon-x) + var(--dot-L9, var(--dot-left, 0.9em))) !important; }
+
+.HyperMD-list-line-1:hover::before,
+.HyperMD-list-line-2:hover::before,
+.HyperMD-list-line-3:hover::before,
+.HyperMD-list-line-4:hover::before,
+.HyperMD-list-line-5:hover::before,
+.HyperMD-list-line-6:hover::before,
+.HyperMD-list-line-7:hover::before,
+.HyperMD-list-line-8:hover::before,
+.HyperMD-list-line-9:hover::before {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2);
+    filter: drop-shadow(0 0 8px var(--guide-color)) drop-shadow(0 0 1px rgba(0,0,0,0.7));
+}
+
+/* ==============================================================
+   6.1️⃣ 图标显示模式控制
+   ============================================================== */
+body.display-arrow-only .HyperMD-list-line-1::before,
+body.display-arrow-only .HyperMD-list-line-2::before,
+body.display-arrow-only .HyperMD-list-line-3::before,
+body.display-arrow-only .HyperMD-list-line-4::before,
+body.display-arrow-only .HyperMD-list-line-5::before,
+body.display-arrow-only .HyperMD-list-line-6::before,
+body.display-arrow-only .HyperMD-list-line-7::before,
+body.display-arrow-only .HyperMD-list-line-8::before,
+body.display-arrow-only .HyperMD-list-line-9::before {
+    content: none !important;
+}
+body.display-dot-only .HyperMD-list-line-1::after,
+body.display-dot-only .HyperMD-list-line-2::after,
+body.display-dot-only .HyperMD-list-line-3::after,
+body.display-dot-only .HyperMD-list-line-4::after,
+body.display-dot-only .HyperMD-list-line-5::after,
+body.display-dot-only .HyperMD-list-line-6::after,
+body.display-dot-only .HyperMD-list-line-7::after,
+body.display-dot-only .HyperMD-list-line-8::after,
+body.display-dot-only .HyperMD-list-line-9::after {
+    content: none !important;
+}
+
+/* ==============================================================
+   7️⃣ 列表层级文字颜色
+   ============================================================== */
+.HyperMD-list-line-1, .HyperMD-list-line-1 .cm-list-1, .HyperMD-list-line-1 .cm-formatting-list { color: var(--l1-color) !important; }
+.HyperMD-list-line-2, .HyperMD-list-line-2 .cm-list-2, .HyperMD-list-line-2 .cm-formatting-list { color: var(--l2-color) !important; }
+.HyperMD-list-line-3, .HyperMD-list-line-3 .cm-list-3, .HyperMD-list-line-3 .cm-formatting-list { color: var(--l3-color) !important; }
+.HyperMD-list-line-4, .HyperMD-list-line-4 .cm-list-4, .HyperMD-list-line-4 .cm-formatting-list { color: var(--l4-color) !important; }
+.HyperMD-list-line-5, .HyperMD-list-line-5 .cm-list-5, .HyperMD-list-line-5 .cm-formatting-list { color: var(--l5-color) !important; }
+
+/* ==============================================================
+   8️⃣ 主题覆盖
+   ============================================================== */
+body.theme-neon { --l1-color: #ff4d7a; --l2-color: #ffb347; --l3-color: #5ce0ff; --l4-color: #b56cff; --l5-color: #ff6be0; --speed-fast: 0.12s; --speed-base: 0.22s; --speed-slow: 0.40s; --ease-spring: cubic-bezier(0.15, 1.2, 0.3, 1); --hover-shift: 16px; --hover-scale: 1.035; --hover-radius: 12px; }
+body.theme-pastel { --l1-color: #a8c8ff; --l2-color: #fad6a5; --l3-color: #b0e0c6; --l4-color: #c9c3f0; --l5-color: #f1c6d0; --speed-fast: 0.30s; --speed-base: 0.50s; --speed-slow: 0.80s; --ease-spring: cubic-bezier(0.45, 0.05, 0.20, 1); --hover-shift: 6px; --hover-scale: 1.008; --hover-radius: 8px; }
+body.theme-vintage { --l1-color: #b78c5c; --l2-color: #c9a87c; --l3-color: #9c9a7c; --l4-color: #a58b7a; --l5-color: #b8a094; --speed-fast: 0.25s; --speed-base: 0.40s; --speed-slow: 0.60s; --ease-spring: cubic-bezier(0.5, 0.0, 0.0, 1); --hover-shift: 8px; --hover-scale: 1.012; --hover-radius: 6px; }
+body.theme-minimal { --l1-color: #666666; --l2-color: #888888; --l3-color: #aaaaaa; --l4-color: #bbbbbb; --l5-color: #cccccc; --speed-fast: 0.15s; --speed-base: 0.25s; --speed-slow: 0.40s; --ease-spring: cubic-bezier(0.25, 0.46, 0.45, 0.94); --hover-shift: 5px; --hover-scale: 1.005; --hover-radius: 4px; }
+body.theme-rainbow { --l1-color: #ff4d6d; --l2-color: #ffb347; --l3-color: #f7d44a; --l4-color: #6ccf8d; --l5-color: #4d9eff; --speed-fast: 0.20s; --speed-base: 0.35s; --speed-slow: 0.55s; --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); --hover-shift: 14px; --hover-scale: 1.025; --hover-radius: 12px; }
+
+/* ==============================================================
+   8️⃣½ 标题缩进跟随统一缩进基准（方案 B：文字缩进由 --base-indent 接管，与 LQ 引导线一致）
+   预览/源码模式各级标题按 base-indent 的层级累计缩进；图标分层仍用 indent-N / arrow-LN / dot-LN
+   ============================================================== */
+.workspace .markdown-preview-view h1, .workspace .markdown-rendered h1 { padding-left: calc(var(--base-indent) * 0 + 0px); }
+.workspace .markdown-preview-view h2, .workspace .markdown-rendered h2 { padding-left: calc(var(--base-indent) * 1); }
+.workspace .markdown-preview-view h3, .workspace .markdown-rendered h3 { padding-left: calc(var(--base-indent) * 2); }
+.workspace .markdown-preview-view h4, .workspace .markdown-rendered h4 { padding-left: calc(var(--base-indent) * 3); }
+.workspace .markdown-preview-view h5, .workspace .markdown-rendered h5 { padding-left: calc(var(--base-indent) * 4); }
+.workspace .markdown-preview-view h6, .workspace .markdown-rendered h6 { padding-left: calc(var(--base-indent) * 5); }
+
+.markdown-source-view .cm-line.HyperMD-header-1 { padding-left: 0 !important; }
+.markdown-source-view .cm-line.HyperMD-header-2 { padding-left: calc(var(--base-indent) * 1) !important; }
+.markdown-source-view .cm-line.HyperMD-header-3 { padding-left: calc(var(--base-indent) * 2) !important; }
+.markdown-source-view .cm-line.HyperMD-header-4 { padding-left: calc(var(--base-indent) * 3) !important; }
+.markdown-source-view .cm-line.HyperMD-header-5 { padding-left: calc(var(--base-indent) * 4) !important; }
+.markdown-source-view .cm-line.HyperMD-header-6 { padding-left: calc(var(--base-indent) * 5) !important; }
+
+/* ==============================================================
+   9️⃣ 行悬停果冻动画
+   ============================================================== */
+.cm-line:not(.HyperMD-header) {
+    position: relative;
+    overflow: visible;
+    border-radius: var(--hover-radius, 10px);
+    transform-origin: left center;
+    transition: transform .32s cubic-bezier(.22,1,.36,1), background-color .25s ease, box-shadow .25s ease, filter .25s ease;
+}
+.cm-line:not(.HyperMD-header):hover {
+    animation: jelly-wiggle .48s both;
+    transform: translateX(var(--hover-shift, 12px));
+    background-color: rgba(88,166,255,.04);
+    filter: brightness(1.02);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), 0 0 10px rgba(88,166,255,.08), 0 6px 18px rgba(0,0,0,.06);
+}
+
+.cm-line.HyperMD-header {
+    background: none !important;
+    box-shadow: none !important;
+    filter: none !important;
+    animation: none !important;
+    transform: none !important;
+}
+.cm-line.HyperMD-header:hover {
+    background: none !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* ==============================================================
+   1️⃣0️⃣ 动画关键帧
+   ============================================================== */
+@keyframes jelly-wiggle {
+    0%   { transform: translateX(0) scale(1); }
+    30%  { transform: translateX(var(--hover-shift)) scale(var(--hover-scale)); }
+    60%  { transform: translateX(calc(var(--hover-shift) * 0.7)) scale(calc(var(--hover-scale) * 0.98)); }
+    100% { transform: translateX(var(--hover-shift)) scale(var(--hover-scale)); }
+}

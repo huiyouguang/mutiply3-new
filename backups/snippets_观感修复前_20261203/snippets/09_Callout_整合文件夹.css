@@ -1,0 +1,483 @@
+/* ==============================================================
+   🎨 Obsidian 整合美化片段（稳定修复版）
+   ============================================================== */
+
+/* @settings
+name: 🎨 整合美化系统
+id: integrated-theme
+settings:
+    -
+        id: theme-selector
+        title: 🎭 选择主题风格
+        type: class-select
+        default: theme-default
+        options:
+            - { label: 🌈 默认（蓝金绿紫）, value: theme-default }
+            - { label: 🟣 霓虹赛博, value: theme-neon }
+            - { label: 🌸 柔和淡彩, value: theme-pastel }
+            - { label: 📜 复古纸张, value: theme-vintage }
+            - { label: ⚫ 极简灰调, value: theme-minimal }
+            - { label: 🌈 渐变彩虹, value: theme-rainbow }
+    -
+        id: icon-system
+        title: 🎯 图标系统
+        type: class-select
+        default: icon-stationery
+        options:
+            - { label: 📎 文具手账, value: icon-stationery }
+            - { label: 🌤️ 天气, value: icon-weather }
+            - { label: 🌿 自然, value: icon-nature }
+            - { label: ◈ 符号, value: icon-symbol }
+            - { label: 🚫 无图标, value: icon-none }
+    -
+        id: icon-display
+        title: 🖼️ 图标显示模式
+        type: class-select
+        default: display-both
+        options:
+            - { label: 👥 两者都显示, value: display-both }
+            - { label: 🔹 仅折叠箭头, value: display-arrow-only }
+            - { label: 🔸 仅呼吸光点, value: display-dot-only }
+    -
+        id: guide-opacity
+        title: 📏 引导线透明度
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: guide-opacity-default
+        title: 默认透明度（%）
+        type: variable-number
+        default: 25
+        format: "%"
+        min: 0
+        max: 100
+    -
+        id: guide-opacity-hover
+        title: 悬停透明度（%）
+        type: variable-number
+        default: 50
+        format: "%"
+        min: 0
+        max: 100
+    -
+        id: icon-position
+        title: 📍 图标水平位置微调
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: dot-left
+        title: 呼吸光点相对引导线偏移（em）
+        type: variable-number
+        default: 0.2
+        format: "em"
+        min: -5
+        max: 5
+        step: 0.1
+        description: 默认在引导线右侧0.2em，正值向右
+    -
+        id: arrow-left
+        title: 折叠箭头相对引导线偏移（em）
+        type: variable-number
+        default: 0.8
+        format: "em"
+        min: -5
+        max: 5
+        step: 0.1
+        description: 默认在引导线右侧0.8em，正值向右
+    -
+        id: base-indent
+        title: 📏 统一缩进基准（em）
+        type: variable-number
+        default: 1.6
+        format: "em"
+        min: 0.5
+        max: 5
+        step: 0.1
+        description: 控制列表和标题的基础缩进量，每嵌套一层累加此值。
+    -
+        id: text-colors
+        title: ✏️ 正文文字颜色
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: text-normal-color
+        title: 正文文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#37352f'
+        default-dark: '#d4d4d4'
+    -
+        id: text-muted-color
+        title: 次要文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#6b6b6b'
+        default-dark: '#9e9e9e'
+    -
+        id: text-accent-color
+        title: 强调文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#e76f51'
+        default-dark: '#4da6ff'
+    -
+        id: text-title-color
+        title: 标题文本颜色
+        type: variable-themed-color
+        format: hex
+        default-light: '#1a1a1a'
+        default-dark: '#ffffff'
+    -
+        id: paper-colors
+        title: 🟨 康奈尔纸色
+        type: heading
+        level: 2
+        collapsed: true
+    -
+        id: gn-paper-light
+        title: 亮色模式纸色
+        type: variable-color
+        format: hex
+        default: '#FBF8F1'
+    -
+        id: gn-paper-dark
+        title: 暗色模式纸色
+        type: variable-color
+        format: hex
+        default: '#2C2B29'
+    -
+        id: gn-grid-light
+        title: 亮色模式网格线
+        type: variable-color
+        format: hex
+        default: '#EBE6DA'
+    -
+        id: gn-grid-dark
+        title: 暗色模式网格线
+        type: variable-color
+        format: hex
+        default: '#3D3C39'
+    -
+        id: card-radius
+        title: 📐 卡片圆角
+        type: variable-number
+        default: 12
+        format: px
+*/
+
+/* ==============================================================
+   1️⃣ 全局变量（修复 Style Settings 覆盖问题）
+   ============================================================== */
+:root {
+    /* 列表层级颜色（加深版：对比度更高） */
+    --l1-color: #3d7fe0;
+    --l2-color: #e0a92e;
+    --l3-color: #1fae87;
+    --l4-color: #2a9fd6;
+    --l5-color: #8b6fe0;
+
+    /* 动画参数 */
+    --speed-fast: 0.18s;
+    --speed-base: 0.30s;
+    --speed-slow: 0.55s;
+    --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-smooth: cubic-bezier(0.25, 0.8, 0.25, 1);
+    --hover-shift: 6px;
+    --hover-scale: 1.01;
+
+    /* 默认文具图标 */
+    --icon-arrow-1: "📎"; --icon-arrow-2: "📌"; --icon-arrow-3: "✂️";
+    --icon-arrow-4: "📏"; --icon-arrow-5: "🖊️"; --icon-arrow-6: "📖";
+    --icon-arrow-7: "📒"; --icon-arrow-8: "📕"; --icon-arrow-9: "📘";
+    --icon-dot-1: "🖇️"; --icon-dot-2: "📍"; --icon-dot-3: "🗂️";
+    --icon-dot-4: "📐"; --icon-dot-5: "✏️"; --icon-dot-6: "📚";
+    --icon-dot-7: "📓"; --icon-dot-8: "📔"; --icon-dot-9: "📙";
+}
+
+/* ---- 图标系统切换 ---- */
+body.icon-weather {
+    --icon-arrow-1: "☀️"; --icon-arrow-2: "🌤️"; --icon-arrow-3: "⛅";
+    --icon-arrow-4: "🌧️"; --icon-arrow-5: "⛈️"; --icon-arrow-6: "❄️";
+    --icon-arrow-7: "🌫️"; --icon-arrow-8: "🌪️"; --icon-arrow-9: "🌈";
+    --icon-dot-1: "🌞"; --icon-dot-2: "🌥️"; --icon-dot-3: "🌦️";
+    --icon-dot-4: "🌨️"; --icon-dot-5: "🌩️"; --icon-dot-6: "🌫️";
+    --icon-dot-7: "🌀"; --icon-dot-8: "🌊"; --icon-dot-9: "✨";
+}
+body.icon-nature {
+    --icon-arrow-1: "🔥"; --icon-arrow-2: "💧"; --icon-arrow-3: "🌿";
+    --icon-arrow-4: "🪨"; --icon-arrow-5: "🌪️"; --icon-arrow-6: "⚡";
+    --icon-arrow-7: "❄️"; --icon-arrow-8: "🌸"; --icon-arrow-9: "🌙";
+    --icon-dot-1: "☀️"; --icon-dot-2: "🌱"; --icon-dot-3: "🍃";
+    --icon-dot-4: "🌊"; --icon-dot-5: "🌋"; --icon-dot-6: "🌠";
+    --icon-dot-7: "🌍"; --icon-dot-8: "🌑"; --icon-dot-9: "🌕";
+}
+body.icon-symbol {
+    --icon-arrow-1: "●"; --icon-arrow-2: "○"; --icon-arrow-3: "■";
+    --icon-arrow-4: "□"; --icon-arrow-5: "◆"; --icon-arrow-6: "◇";
+    --icon-arrow-7: "▲"; --icon-arrow-8: "△"; --icon-arrow-9: "★";
+    /* 符号模式下，dot 和 arrow 容易重叠，这里把 dot 换成小号符号 */
+    --icon-dot-1: "·"; --icon-dot-2: "·"; --icon-dot-3: "·";
+    --icon-dot-4: "·"; --icon-dot-5: "·"; --icon-dot-6: "·";
+    --icon-dot-7: "·"; --icon-dot-8: "·"; --icon-dot-9: "·";
+}
+body.icon-none {
+    --icon-arrow-1: none; --icon-arrow-2: none; --icon-arrow-3: none;
+    --icon-arrow-4: none; --icon-arrow-5: none; --icon-arrow-6: none;
+    --icon-arrow-7: none; --icon-arrow-8: none; --icon-arrow-9: none;
+    --icon-dot-1: none; --icon-dot-2: none; --icon-dot-3: none;
+    --icon-dot-4: none; --icon-dot-5: none; --icon-dot-6: none;
+    --icon-dot-7: none; --icon-dot-8: none; --icon-dot-9: none;
+}
+
+/* ==============================================================
+   2️⃣ 文字颜色系统
+   ============================================================== */
+.workspace .markdown-preview-view,
+.workspace .markdown-rendered {
+  --text-normal: var(--text-normal-color, #37352f) !important;
+  --text-muted: var(--text-muted-color, #6b6b6b) !important;
+  --text-accent: var(--text-accent-color, #e76f51) !important;
+}
+.workspace .markdown-preview-view p, .workspace .markdown-rendered p { color: var(--text-normal-color, #37352f) !important; }
+.workspace .markdown-preview-view h1, .workspace .markdown-preview-view h2, .workspace .markdown-preview-view h3, .workspace .markdown-preview-view h4, .workspace .markdown-preview-view h5, .workspace .markdown-preview-view h6,
+.workspace .markdown-rendered h1, .workspace .markdown-rendered h2, .workspace .markdown-rendered h3, .workspace .markdown-rendered h4, .workspace .markdown-rendered h5, .workspace .markdown-rendered h6 { color: var(--text-title-color, #1a1a1a) !important; }
+.workspace .markdown-preview-view a, .workspace .markdown-rendered a { color: var(--text-accent-color, #e76f51) !important; }
+.workspace .markdown-preview-view .tag, .workspace .markdown-rendered .tag { color: var(--text-muted-color, #6b6b6b) !important; }
+.workspace .markdown-preview-view blockquote, .workspace .markdown-rendered blockquote { color: var(--text-muted-color, #6b6b6b) !important; }
+.workspace .markdown-source-view .cm-line { color: var(--text-normal-color, #37352f) !important; }
+
+/* ==============================================================
+   3️⃣ GoodNotes 康奈尔卡片样式（修复暗色模式与代码块冲突）
+   ============================================================== */
+.theme-light {
+    --gn-paper-bg: var(--gn-paper-light, #FBF8F1);
+    --gn-paper-grid: var(--gn-grid-light, #EBE6DA);
+    --gn-paper-border: #E3DECE;
+    --gn-shadow-color: 180, 160, 140;
+    --gn-title-mask: rgba(255, 252, 240, 0.6);
+}
+.theme-dark {
+    --gn-paper-bg: var(--gn-paper-dark, #2C2B29);
+    --gn-paper-grid: var(--gn-grid-dark, #3D3C39);
+    --gn-paper-border: #4A4946;
+    --gn-shadow-color: 0, 0, 0;
+    --gn-title-mask: rgba(40, 40, 40, 0.6);
+}
+
+.callout {
+  background-color: var(--gn-paper-bg) !important;
+  background-image: linear-gradient(var(--gn-paper-grid) 1px, transparent 1px), linear-gradient(90deg, var(--gn-paper-grid) 1px, transparent 1px) !important;
+  background-size: 26px 26px !important; background-position: -1px -1px !important;
+  border: 1px solid var(--gn-paper-border) !important; border-radius: var(--card-radius, 12px) !important;
+  padding: 0 !important; margin: 1.2em 0 !important; overflow: hidden;
+}
+.theme-light .callout { box-shadow: 0 4px 16px rgba(var(--gn-shadow-color), 0.1) !important; }
+.theme-dark .callout { box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.05) !important; }
+
+.callout .callout-title {
+  background-color: var(--gn-title-mask) !important; backdrop-filter: blur(2px);
+  border-bottom: 2px solid var(--gn-paper-grid); border-left: 6px solid rgb(var(--callout-color));
+  padding: 10px 16px 8px 16px !important; color: var(--text-title-color, #1a1a1a) !important;
+  font-weight: 700; display: flex; align-items: center; gap: 8px; background-image: none !important;
+}
+.callout .callout-content {
+  padding: 16px 20px 20px 20px !important;
+  color: var(--text-normal-color, #37352f) !important; line-height: 1.8;
+  background-image: none !important; border-radius: 0 0 var(--card-radius, 12px) var(--card-radius, 12px);
+  font-weight: 400;
+}
+
+/* 修复：只给代码块加边框，不覆盖背景色，保证语法高亮可见 */
+.callout .callout-content pre {
+    border: 1px dashed var(--gn-paper-grid) !important;
+    border-radius: 8px !important;
+}
+.callout .callout-content blockquote { border-left: 4px solid var(--gn-paper-grid); background: rgba(150,150,150, 0.05); padding: 0.5em 1em; border-radius: 4px; }
+
+/* ==============================================================
+   4️⃣ 树状直角引导线 & 缩进系统（核心修复）
+   ============================================================== */
+.HyperMD-list-line {
+    position: relative !important;
+    background-image:
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 25%), transparent) 1.5px, transparent 1.5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 25%), transparent) 10px, transparent 10px);
+    background-size: 1.5px 100%, 10px 1px;
+    background-repeat: no-repeat, no-repeat;
+    background-position:
+        var(--guide-x) 0,
+        var(--guide-x) 50%;
+    transition: background-color .25s ease, transform .32s var(--ease-spring);
+}
+
+/* 统一计算各级缩进、引导线位置和图标基准 */
+/* 基准变量引入 fallback，防止 Style Settings 失效 */
+.HyperMD-list-line-1 { --guide-color: var(--l1-color); --guide-x: calc(var(--base-indent, 1.6em) * 1); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-2 { --guide-color: var(--l2-color); --guide-x: calc(var(--base-indent, 1.6em) * 2); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-3 { --guide-color: var(--l3-color); --guide-x: calc(var(--base-indent, 1.6em) * 3); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-4 { --guide-color: var(--l4-color); --guide-x: calc(var(--base-indent, 1.6em) * 4); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-5 { --guide-color: var(--l5-color); --guide-x: calc(var(--base-indent, 1.6em) * 5); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-6 { --guide-color: var(--l5-color); --guide-x: calc(var(--base-indent, 1.6em) * 6); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-7 { --guide-color: var(--l5-color); --guide-x: calc(var(--base-indent, 1.6em) * 7); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-8 { --guide-color: var(--l5-color); --guide-x: calc(var(--base-indent, 1.6em) * 8); --icon-x: calc(var(--guide-x) + 0.6em); }
+.HyperMD-list-line-9 { --guide-color: var(--l5-color); --guide-x: calc(var(--base-indent, 1.6em) * 9); --icon-x: calc(var(--guide-x) + 0.6em); }
+
+.HyperMD-list-line:hover {
+    background-image:
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 50%), transparent) 1.5px, transparent 1.5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 50%), transparent) 14px, transparent 14px);
+    background-position:
+        var(--guide-x) 0,
+        var(--guide-x) 50%;
+    background-color: rgba(88, 166, 255, 0.03);
+}
+
+/* 复古主题：竖线虚线 */
+body.theme-vintage .HyperMD-list-line {
+    background-image:
+        repeating-linear-gradient(to bottom, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 25%), transparent) 0, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 25%), transparent) 2px, transparent 2px, transparent 5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-default, 25%), transparent) 10px, transparent 10px);
+    background-size: 1.5px 100%, 10px 1px;
+}
+body.theme-vintage .HyperMD-list-line:hover {
+    background-image:
+        repeating-linear-gradient(to bottom, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 50%), transparent) 0, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 50%), transparent) 2px, transparent 2px, transparent 5px),
+        linear-gradient(to right, color-mix(in srgb, var(--guide-color) var(--guide-opacity-hover, 50%), transparent) 14px, transparent 14px);
+}
+
+/* ==============================================================
+   5️⃣ 图标定位：折叠箭头 (::after)
+   ============================================================== */
+.HyperMD-list-line-1::after, .HyperMD-list-line-2::after, .HyperMD-list-line-3::after,
+.HyperMD-list-line-4::after, .HyperMD-list-line-5::after, .HyperMD-list-line-6::after,
+.HyperMD-list-line-7::after, .HyperMD-list-line-8::after, .HyperMD-list-line-9::after {
+    position: absolute;
+    top: 50%;
+    /* 修复：基于 --icon-x 定位，加上微调变量 --arrow-left，默认 0.8em */
+    left: calc(var(--icon-x) + var(--arrow-left, 0.8em)) !important;
+    transform: translateY(-50%);
+    font-size: 0.85em;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 3;
+    filter: drop-shadow(0 0 1px rgba(0,0,0,0.15));
+    transition: transform .25s var(--ease-spring), opacity .25s ease;
+    width: auto !important; height: auto !important;
+    border: none !important; background: none !important;
+}
+
+.HyperMD-list-line-1::after { content: var(--icon-arrow-1) !important; }
+.HyperMD-list-line-2::after { content: var(--icon-arrow-2) !important; }
+.HyperMD-list-line-3::after { content: var(--icon-arrow-3) !important; }
+.HyperMD-list-line-4::after { content: var(--icon-arrow-4) !important; }
+.HyperMD-list-line-5::after { content: var(--icon-arrow-5) !important; }
+.HyperMD-list-line-6::after { content: var(--icon-arrow-6) !important; }
+.HyperMD-list-line-7::after { content: var(--icon-arrow-7) !important; }
+.HyperMD-list-line-8::after { content: var(--icon-arrow-8) !important; }
+.HyperMD-list-line-9::after { content: var(--icon-arrow-9) !important; }
+
+.HyperMD-list-line:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) translateX(2px) scale(1.05);
+}
+
+/* ==============================================================
+   6️⃣ 图标定位：呼吸光点 (::before)
+   ============================================================== */
+.HyperMD-list-line-1::before, .HyperMD-list-line-2::before, .HyperMD-list-line-3::before,
+.HyperMD-list-line-4::before, .HyperMD-list-line-5::before, .HyperMD-list-line-6::before,
+.HyperMD-list-line-7::before, .HyperMD-list-line-8::before, .HyperMD-list-line-9::before {
+    position: absolute;
+    top: 50%;
+    /* 修复：基于 --icon-x 定位，加上微调变量 --dot-left，默认 0.2em */
+    left: calc(var(--icon-x) + var(--dot-left, 0.2em)) !important;
+    transform: translateY(-50%) scale(0.8);
+    opacity: 0.5;
+    font-size: 0.7em;
+    pointer-events: none;
+    z-index: 4;
+    filter: drop-shadow(0 0 1px rgba(0,0,0,0.15));
+    transition: opacity .25s ease, transform .32s var(--ease-spring);
+    width: auto !important; height: auto !important;
+    border: none !important; border-radius: 50% !important; background: none !important;
+}
+
+.HyperMD-list-line-1::before { content: var(--icon-dot-1) !important; }
+.HyperMD-list-line-2::before { content: var(--icon-dot-2) !important; }
+.HyperMD-list-line-3::before { content: var(--icon-dot-3) !important; }
+.HyperMD-list-line-4::before { content: var(--icon-dot-4) !important; }
+.HyperMD-list-line-5::before { content: var(--icon-dot-5) !important; }
+.HyperMD-list-line-6::before { content: var(--icon-dot-6) !important; }
+.HyperMD-list-line-7::before { content: var(--icon-dot-7) !important; }
+.HyperMD-list-line-8::before { content: var(--icon-dot-8) !important; }
+.HyperMD-list-line-9::before { content: var(--icon-dot-9) !important; }
+
+.HyperMD-list-line:hover::before {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* 图标显示模式控制 */
+body.display-arrow-only .HyperMD-list-line::before { content: none !important; }
+body.display-dot-only .HyperMD-list-line::after { content: none !important; }
+
+/* ==============================================================
+   7️⃣ 列表层级文字颜色 (移除对 span 的误伤，仅上色标记和行内文字)
+   ============================================================== */
+.HyperMD-list-line-1, .HyperMD-list-line-1 .cm-list-1, .HyperMD-list-line-1 .cm-formatting-list { color: var(--l1-color) !important; }
+.HyperMD-list-line-2, .HyperMD-list-line-2 .cm-list-2, .HyperMD-list-line-2 .cm-formatting-list { color: var(--l2-color) !important; }
+.HyperMD-list-line-3, .HyperMD-list-line-3 .cm-list-3, .HyperMD-list-line-3 .cm-formatting-list { color: var(--l3-color) !important; }
+.HyperMD-list-line-4, .HyperMD-list-line-4 .cm-list-4, .HyperMD-list-line-4 .cm-formatting-list { color: var(--l4-color) !important; }
+.HyperMD-list-line-5, .HyperMD-list-line-5 .cm-list-5, .HyperMD-list-line-5 .cm-formatting-list { color: var(--l5-color) !important; }
+
+/* ==============================================================
+   8️⃣ 标题缩进跟随统一基准
+   ============================================================== */
+.workspace .markdown-preview-view h1, .workspace .markdown-rendered h1 { padding-left: 0; }
+.workspace .markdown-preview-view h2, .workspace .markdown-rendered h2 { padding-left: calc(var(--base-indent, 1.6em) * 1); }
+.workspace .markdown-preview-view h3, .workspace .markdown-rendered h3 { padding-left: calc(var(--base-indent, 1.6em) * 2); }
+.workspace .markdown-preview-view h4, .workspace .markdown-rendered h4 { padding-left: calc(var(--base-indent, 1.6em) * 3); }
+.workspace .markdown-preview-view h5, .workspace .markdown-rendered h5 { padding-left: calc(var(--base-indent, 1.6em) * 4); }
+.workspace .markdown-preview-view h6, .workspace .markdown-rendered h6 { padding-left: calc(var(--base-indent, 1.6em) * 5); }
+
+.markdown-source-view .cm-line.HyperMD-header-1 { padding-left: 0 !important; }
+.markdown-source-view .cm-line.HyperMD-header-2 { padding-left: calc(var(--base-indent, 1.6em) * 1) !important; }
+.markdown-source-view .cm-line.HyperMD-header-3 { padding-left: calc(var(--base-indent, 1.6em) * 2) !important; }
+.markdown-source-view .cm-line.HyperMD-header-4 { padding-left: calc(var(--base-indent, 1.6em) * 3) !important; }
+.markdown-source-view .cm-line.HyperMD-header-5 { padding-left: calc(var(--base-indent, 1.6em) * 4) !important; }
+.markdown-source-view .cm-line.HyperMD-header-6 { padding-left: calc(var(--base-indent, 1.6em) * 5) !important; }
+
+/* ==============================================================
+   9️⃣ 行悬停果冻动画
+   ============================================================== */
+.cm-line:not(.HyperMD-header) {
+    position: relative;
+    overflow: visible;
+    border-radius: var(--hover-radius, 8px);
+    transform-origin: left center;
+    transition: transform .3s var(--ease-spring), background-color .2s ease, box-shadow .2s ease;
+}
+.cm-line:not(.HyperMD-header):hover {
+    animation: jelly-wiggle .45s both;
+    background-color: rgba(88,166,255,0.03);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+.cm-line.HyperMD-header { background: none !important; box-shadow: none !important; animation: none !important; transform: none !important; }
+
+/* ==============================================================
+   1️⃣0️⃣ 动画与动效偏好适配
+   ============================================================== */
+@keyframes jelly-wiggle {
+    0%   { transform: translateX(0) scale(1); }
+    40%  { transform: translateX(var(--hover-shift)) scale(var(--hover-scale)); }
+    70%  { transform: translateX(calc(var(--hover-shift) * 0.8)) scale(calc(var(--hover-scale) * 0.98)); }
+    100% { transform: translateX(var(--hover-shift)) scale(var(--hover-scale)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cm-line:not(.HyperMD-header):hover { animation: none !important; transform: none !important; }
+    .HyperMD-list-line, .HyperMD-list-line::before, .HyperMD-list-line::after { transition: none !important; }
+}

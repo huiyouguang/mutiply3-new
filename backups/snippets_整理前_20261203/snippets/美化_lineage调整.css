@@ -1,0 +1,31 @@
+/* lineage-main 组件的 CSS */
+.lineage-main.svelte-1giyc7d {
+    /* 自定义 CSS 变量 */
+    --sidebar-right: 50px; /* 右侧边栏距离 */
+    --z-index-breadcrumbs: 10; /* 面包屑导航的层级 */
+    background-color: #cedbeb00; /* 将背景颜色设置为透明 */
+    display: flex; /* 使用 flex 布局 */
+    height: 80%; /* 容器高度 */
+    width: 80%; /* 容器宽度 */
+    position: relative; /* 相对于正常位置的定位 */
+}
+
+/* 浅色主题样式 */
+.theme-light {
+    /* 自定义 CSS 变量 */
+    --lineage-accent: #55b1ae; /* 强调色 */
+    --background-container: #899cb3; /* 容器的背景色 */
+    --background-active-node: var(--background-primary); /* 活动节点的背景色 */
+    --background-active-parent: #cedbeb00; /* 活动父节点的背景色 */
+    --background-inactive-node: #02020200 !important; /* 非活动节点的背景色 */
+}
+
+/* 深色主题样式 */
+.theme-dark {
+    /* 自定义 CSS 变量 */
+    --lineage-accent: #55b1ae; /* 强调色 */
+    --background-container: #899cb3; /* 容器的背景色 */
+    --background-active-node: var(--background-primary); /* 活动节点的背景色 */
+    --background-active-parent: #cedbeb00; /* 活动父节点的背景色 */
+    --background-inactive-node: #02020200 !important; /* 非活动节点的背景色 */
+}

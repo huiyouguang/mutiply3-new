@@ -1,0 +1,4 @@
+/*右上角按钮背景透明*/
+.is-hidden-frameless:not(.is-fullscreen).is-focused .titlebar-button-container.mod-right,.is-hidden-frameless:not(.is-fullscreen) .titlebar-button-container.mod-right {
+  background-color: transparent;
+}

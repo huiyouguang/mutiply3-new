@@ -1,0 +1,31 @@
+/*
+@Author   : 咖啡豆
+@contact  : https://obsidian.vip/
+@公众号    : 蹦跶的咖啡豆
+@B站账号   : https://space.bilibili.com/618777356
+@File     : coffeebean-单页去除网格背景.css
+@Software : vscode
+@Date     : 2023-12-03
+@upDate   : 22023-12-03
+@Desc     : 在单页面去除网格背景
+            调用方法，将本文件放入 snippets 文件夹中，然后在单页面中使用
+            属性中添加 cssclass: coffeebean-no-bg
+            进行调用，单页生效
+*/
+
+.coffeebean-no-bg.markdown-reading-view .markdown-rendered,
+.coffeebean-no-bg.markdown-source-view.mod-cm6 .cm-scroller {
+  background-image: none!important;
+}
+
+/*.markdown-reading-view .markdown-rendered {*/
+/*  background-image: none !important;*/
+/*}*/
+
+/*.coffeebean-no-bg .markdown-reading-view .markdown-rendered {*/
+/*  background-image: none !important;*/
+/*}*/
+
+.markdown-reading-view .coffeebean-no-bg.markdown-rendered {
+  background-image: none !important;
+}
