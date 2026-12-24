@@ -1,5 +1,0 @@
-/* hide properties view in reading mode */
-body {
-    --metadata-display-reading: none;
-    /*--metadata-display-editing: none; */ 
-}
