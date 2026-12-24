@@ -1,0 +1,292 @@
+{
+  "nodes": [
+    {
+      "id": "5D0CB9BE-B76F-4ACE-A8A7-407A68475AA2",
+      "type": "text",
+      "text": "## 折叠脑图时的感觉\n\n你可能会发现： • ＂我明明刚看过，怎么还要想一下＂ • ＂我好像记得大概，但说不完整＂ • ＂展开以后才发现漏了一个点＂",
+      "x": 0,
+      "y": 280,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "group-73016A4A-A466-4555-8DDA-A06BBA20F7A2",
+      "type": "group",
+      "label": "比如呢",
+      "x": 0,
+      "y": 244,
+      "width": 380,
+      "height": 350,
+      "color": "1",
+      "background": "#FFF3C4"
+    },
+    {
+      "id": "73016A4A-A466-4555-8DDA-A06BBA20F7A2",
+      "type": "text",
+      "text": "## 比如呢",
+      "x": 30,
+      "y": 0,
+      "width": 320,
+      "height": 106,
+      "color": "1"
+    },
+    {
+      "id": "3B57D7EC-23C6-4B9E-BD43-84B2630BA64B",
+      "type": "text",
+      "text": "## 标题链接不是替你想\n\n标题链接不是在替你想。 \r\n它只是把＂可能相关＂的旧知识推到你眼前。真正的学习发生在下一步—你判断它们到底怎么连在一起",
+      "x": 440,
+      "y": 280,
+      "width": 320,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "group-7E41B01A-687F-4297-9AFD-E947548B156A",
+      "type": "group",
+      "label": "别搞混",
+      "x": 440,
+      "y": 244,
+      "width": 380,
+      "height": 372,
+      "color": "2",
+      "background": "#D4F0C0"
+    },
+    {
+      "id": "7E41B01A-687F-4297-9AFD-E947548B156A",
+      "type": "text",
+      "text": "## 别搞混",
+      "x": 470,
+      "y": 0,
+      "width": 320,
+      "height": 106,
+      "color": "2"
+    },
+    {
+      "id": "BA83EA54-F585-426B-B480-3E27430C7EA2",
+      "type": "text",
+      "text": "## 想起来：折叠脑图\n\n你是在从结构里提取答案。这和重新看一遍完全不同—重看是信息流向你，提取是你在从脑子里把信息拉出来。",
+      "x": 880,
+      "y": 560,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "E6D22A11-65C3-4653-835C-8045F3E70EF6",
+      "type": "text",
+      "text": "## 连起来：标题链接\n\n真正的学习发生在下一步—你判断它们到底怎么连在一起",
+      "x": 1260,
+      "y": 560,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "7A700F83-3586-48BD-9972-654E69E0337B",
+      "type": "text",
+      "text": "## 对回来：回到原文\n\n你是在带着上下文修正自己的理解。普通闪卡只能告诉你＂答案是什么＂。但在这里，你能看到它从哪里来、前后挨着什么、它在整棵结构里处在哪里。",
+      "x": 1640,
+      "y": 560,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "group-A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "type": "group",
+      "label": "想",
+      "x": 880,
+      "y": 524,
+      "width": 1140,
+      "height": 372,
+      "color": "2",
+      "background": "#D4F0C0"
+    },
+    {
+      "id": "A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "type": "text",
+      "text": "## 想\n\n＂想＂有三层。每一层都比＂重新看一遍＂更费力",
+      "x": 1290,
+      "y": 280,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "group-285DAEF3-6809-4577-8AE9-1C188E58FFC9",
+      "type": "group",
+      "label": "我以后怎么学",
+      "x": 1260,
+      "y": 244,
+      "width": 380,
+      "height": 630,
+      "color": "1",
+      "background": "#FFF3C4"
+    },
+    {
+      "id": "285DAEF3-6809-4577-8AE9-1C188E58FFC9",
+      "type": "text",
+      "text": "## 我以后怎么学",
+      "x": 1290,
+      "y": 0,
+      "width": 320,
+      "height": 106,
+      "color": "1"
+    },
+    {
+      "id": "A6C8AEFD-D3F8-44A1-880E-603F7C1E4FBC",
+      "type": "text",
+      "text": "",
+      "x": 0,
+      "y": 928,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "2A793993-1B1F-432D-B3E9-F784E3A0380D",
+      "type": "text",
+      "text": "",
+      "x": 380,
+      "y": 928,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "4B875865-E95D-48D8-8203-159756BA5ED5",
+      "type": "text",
+      "text": "## 标题链接不是替你想\n\n标题链接不是在替你想。 \r\n它只是把＂可能相关＂的旧知识推到你眼前。真正的学习发生在下一步—你判断它们到底怎么连在一起",
+      "x": 760,
+      "y": 928,
+      "width": 320,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "E8E91AA1-17D7-4DBA-92BF-D476FBB2EBB9",
+      "type": "text",
+      "text": "## 对回来：回到原文\n\n你是在带着上下文修正自己的理解。普通闪卡只能告诉你＂答案是什么＂。但在这里，你能看到它从哪里来、前后挨着什么、它在整棵结构里处在哪里。",
+      "x": 1140,
+      "y": 928,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "2A193EC3-C45E-4D0E-8E3F-4FAE5C858A01",
+      "type": "text",
+      "text": "## 连起来：标题链接\n\n真正的学习发生在下一步—你判断它们到底怎么连在一起",
+      "x": 1520,
+      "y": 928,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "FD49C4C8-5FBB-4D9F-A904-6E3CA9858153",
+      "type": "text",
+      "text": "## 它在说什么",
+      "x": 0,
+      "y": 1114,
+      "width": 320,
+      "height": 106,
+      "color": "5"
+    },
+    {
+      "id": "0D5C24C4-6B42-4831-B9E9-285C2F828FE9",
+      "type": "text",
+      "text": "## 我怎么理解",
+      "x": 380,
+      "y": 1114,
+      "width": 320,
+      "height": 106,
+      "color": "5"
+    },
+    {
+      "id": "040C403D-809C-44FF-A747-7A28A63A56DA",
+      "type": "text",
+      "text": "## 想\n\n＂想＂有三层。每一层都比＂重新看一遍＂更费力",
+      "x": 760,
+      "y": 1136,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "E7B8CFE0-0CD0-4C48-AA1B-E7677745F395",
+      "type": "text",
+      "text": "## 想起来：折叠脑图\n\n你是在从结构里提取答案。这和重新看一遍完全不同—重看是信息流向你，提取是你在从脑子里把信息拉出来。",
+      "x": 1140,
+      "y": 1136,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "C339EE05-3C4B-4DFB-B79F-605348D38B64",
+      "type": "text",
+      "text": "## 怎么做更有效",
+      "x": 1520,
+      "y": 1114,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "06940FA7-F354-4EF9-8B30-139BDCDE4C14",
+      "type": "text",
+      "text": "## 折叠脑图时的感觉\n\n你可能会发现： • ＂我明明刚看过，怎么还要想一下＂ • ＂我好像记得大概，但说不完整＂ • ＂展开以后才发现漏了一个点＂",
+      "x": 0,
+      "y": 1344,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-73016A4A-A466-4555-8DDA-A06BBA20F7A2-5D0CB9BE-B76F-4ACE-A8A7-407A68475AA2",
+      "fromNode": "73016A4A-A466-4555-8DDA-A06BBA20F7A2",
+      "fromSide": "bottom",
+      "toNode": "5D0CB9BE-B76F-4ACE-A8A7-407A68475AA2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7E41B01A-687F-4297-9AFD-E947548B156A-3B57D7EC-23C6-4B9E-BD43-84B2630BA64B",
+      "fromNode": "7E41B01A-687F-4297-9AFD-E947548B156A",
+      "fromSide": "bottom",
+      "toNode": "3B57D7EC-23C6-4B9E-BD43-84B2630BA64B",
+      "toSide": "top"
+    },
+    {
+      "id": "e-A98A912E-BAF1-4275-B210-0E6A4F1DD67C-BA83EA54-F585-426B-B480-3E27430C7EA2",
+      "fromNode": "A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "fromSide": "bottom",
+      "toNode": "BA83EA54-F585-426B-B480-3E27430C7EA2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-A98A912E-BAF1-4275-B210-0E6A4F1DD67C-E6D22A11-65C3-4653-835C-8045F3E70EF6",
+      "fromNode": "A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "fromSide": "bottom",
+      "toNode": "E6D22A11-65C3-4653-835C-8045F3E70EF6",
+      "toSide": "top"
+    },
+    {
+      "id": "e-A98A912E-BAF1-4275-B210-0E6A4F1DD67C-7A700F83-3586-48BD-9972-654E69E0337B",
+      "fromNode": "A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "fromSide": "bottom",
+      "toNode": "7A700F83-3586-48BD-9972-654E69E0337B",
+      "toSide": "top"
+    },
+    {
+      "id": "e-285DAEF3-6809-4577-8AE9-1C188E58FFC9-A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "fromNode": "285DAEF3-6809-4577-8AE9-1C188E58FFC9",
+      "fromSide": "bottom",
+      "toNode": "A98A912E-BAF1-4275-B210-0E6A4F1DD67C",
+      "toSide": "top"
+    }
+  ]
+}

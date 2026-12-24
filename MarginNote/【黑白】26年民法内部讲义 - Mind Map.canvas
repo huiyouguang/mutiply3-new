@@ -1,0 +1,5270 @@
+{
+  "nodes": [
+    {
+      "id": "6AE0FB85-4CD7-4ACC-B776-A2116442D283",
+      "type": "text",
+      "text": "",
+      "x": 0,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "86AFF4A1-2F4F-4FCE-B0CD-381A0E336F54",
+      "type": "text",
+      "text": "",
+      "x": 380,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "type": "group",
+      "label": "",
+      "x": 0,
+      "y": 1084,
+      "width": 760,
+      "height": 316,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "type": "text",
+      "text": "",
+      "x": 220,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "86B521E8-9BE8-45AA-8931-8A2F853B63C1",
+      "type": "text",
+      "text": "",
+      "x": 760,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "88EACAFC-7DD3-440C-B062-54BBF4B68B84",
+      "type": "text",
+      "text": "",
+      "x": 1140,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "3DBF6D6E-C87D-4CD0-B315-3239BB5AAF2E",
+      "type": "text",
+      "text": "",
+      "x": 1520,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "67E7110F-E52E-4D1D-A67C-B81522FDB652",
+      "type": "text",
+      "text": "",
+      "x": 1900,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "type": "group",
+      "label": "",
+      "x": 1520,
+      "y": 1364,
+      "width": 760,
+      "height": 316,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "type": "text",
+      "text": "",
+      "x": 1740,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "type": "group",
+      "label": "",
+      "x": 760,
+      "y": 1084,
+      "width": 1330,
+      "height": 596,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "type": "text",
+      "text": "",
+      "x": 1265,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "type": "group",
+      "label": "知识点：效力待定的民事法律行为【B】",
+      "x": 190,
+      "y": 804,
+      "width": 1520,
+      "height": 876,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "type": "text",
+      "text": "\n知识点：效力待定的民事法律行为【B】",
+      "x": 790,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "01FE8383-6220-4436-AB98-11B21F76AA41",
+      "type": "text",
+      "text": "",
+      "x": 2280,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "21B46482-80C7-4BF8-9C55-E8B9A92E2F0B",
+      "type": "text",
+      "text": "",
+      "x": 2660,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E4EC0CC1-DF83-4606-914C-AD8F4947BBC3",
+      "type": "text",
+      "text": "",
+      "x": 3040,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8CD846B7-A06C-40A6-B6B7-97B8BDD0CAF5",
+      "type": "text",
+      "text": "",
+      "x": 3420,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "type": "group",
+      "label": "2． 重大误解的认定：重大误解主要从误解对象来认定：司法解释列举了行为性质、当事",
+      "x": 2660,
+      "y": 1924,
+      "width": 1140,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "type": "text",
+      "text": "\n2． 重大误解的认定：重大误解主要从误解对象来认定：司法解释列举了行为性质、当事人、标的物相关 3 种，构成重大误解",
+      "x": 3070,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "F07C209B-F1DD-4B8E-94CC-D691D23D5142",
+      "type": "text",
+      "text": "",
+      "x": 3800,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4CA8A4C8-04DA-47DE-B93F-D3FCCC04869C",
+      "type": "text",
+      "text": "",
+      "x": 4180,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4A88934D-5387-4606-9B3F-93877823C565",
+      "type": "text",
+      "text": "",
+      "x": 4560,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B0D01A53-72FD-4877-B872-4F5B713C9656",
+      "type": "text",
+      "text": "",
+      "x": 4940,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-F1472896-B85D-49FC-8A26-724F8A33388F",
+      "type": "group",
+      "label": "",
+      "x": 3800,
+      "y": 1924,
+      "width": 1520,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "type": "text",
+      "text": "",
+      "x": 4400,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "type": "group",
+      "label": "",
+      "x": 2280,
+      "y": 1644,
+      "width": 2470,
+      "height": 596,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "type": "text",
+      "text": "",
+      "x": 3355,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "372B652E-18D5-4A55-AAE4-E631A0AD8654",
+      "type": "text",
+      "text": "",
+      "x": 5320,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DAEAA040-0420-4956-AC7C-15EABF8A8907",
+      "type": "text",
+      "text": "",
+      "x": 5700,
+      "y": 2240,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "315B4C47-7555-49FF-859D-96DC70A9AC13",
+      "type": "text",
+      "text": "",
+      "x": 6080,
+      "y": 2240,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "type": "group",
+      "label": "",
+      "x": 5700,
+      "y": 2204,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "type": "text",
+      "text": "",
+      "x": 5920,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "9102A8F9-EC77-49F4-8ABF-AA4BB45ACA78",
+      "type": "text",
+      "text": "",
+      "x": 6460,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "type": "group",
+      "label": "",
+      "x": 5320,
+      "y": 1924,
+      "width": 1520,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "type": "text",
+      "text": "",
+      "x": 5920,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8588072C-A1F3-4FBF-88DD-3C3C84E26276",
+      "type": "text",
+      "text": "",
+      "x": 6840,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-870C9A57-0666-4F57-9332-551E48381957",
+      "type": "group",
+      "label": "",
+      "x": 6840,
+      "y": 1924,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "870C9A57-0666-4F57-9332-551E48381957",
+      "type": "text",
+      "text": "",
+      "x": 6870,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "type": "group",
+      "label": "",
+      "x": 5890,
+      "y": 1644,
+      "width": 1330,
+      "height": 876,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "type": "text",
+      "text": "",
+      "x": 6395,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "EF39D87D-3320-4D64-899F-5A5CF5695342",
+      "type": "text",
+      "text": "",
+      "x": 7220,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D154D047-7B2C-46CD-A602-F3BD2F958B47",
+      "type": "text",
+      "text": "",
+      "x": 7600,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7EEA6D38-4A0B-405F-AECB-627EB65A25B5",
+      "type": "text",
+      "text": "",
+      "x": 7980,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8ABFBC0A-E18C-42AB-B4F7-9D9FB4F8827C",
+      "type": "text",
+      "text": "",
+      "x": 8360,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "type": "group",
+      "label": "",
+      "x": 7220,
+      "y": 1924,
+      "width": 1520,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "type": "text",
+      "text": "",
+      "x": 7820,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4F1109A5-B7DA-414D-9FDD-F3E7F98F02BB",
+      "type": "text",
+      "text": "",
+      "x": 8740,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-4B3AF92A-93B5-4905-A97C-AEEA4A804E09",
+      "type": "group",
+      "label": "",
+      "x": 8740,
+      "y": 1924,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "4B3AF92A-93B5-4905-A97C-AEEA4A804E09",
+      "type": "text",
+      "text": "",
+      "x": 8770,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "type": "group",
+      "label": "",
+      "x": 7790,
+      "y": 1644,
+      "width": 1330,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "type": "text",
+      "text": "",
+      "x": 8295,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "F996BECA-6FCA-45D6-B787-44C5B386D4D1",
+      "type": "text",
+      "text": "",
+      "x": 9120,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "26D4636B-4AAF-4C31-9355-EAC27F85BDCF",
+      "type": "text",
+      "text": "",
+      "x": 9500,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "type": "group",
+      "label": "",
+      "x": 9120,
+      "y": 1924,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "type": "text",
+      "text": "",
+      "x": 9340,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4ABF49C7-A929-4131-903E-C2660A709CD1",
+      "type": "text",
+      "text": "",
+      "x": 9880,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-BD0A5D34-18FE-44BB-AEAE-9758222AF824",
+      "type": "group",
+      "label": "",
+      "x": 9880,
+      "y": 1924,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "BD0A5D34-18FE-44BB-AEAE-9758222AF824",
+      "type": "text",
+      "text": "",
+      "x": 9910,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "type": "group",
+      "label": "",
+      "x": 9310,
+      "y": 1644,
+      "width": 950,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "type": "text",
+      "text": "",
+      "x": 9625,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "type": "group",
+      "label": "",
+      "x": 3610,
+      "y": 1364,
+      "width": 6270,
+      "height": 1156,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "type": "text",
+      "text": "",
+      "x": 6585,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "FAC5503D-598E-46D9-8FD7-C79F48F9BFFA",
+      "type": "text",
+      "text": "",
+      "x": 10260,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7",
+      "type": "group",
+      "label": "二、撤销权行使",
+      "x": 10260,
+      "y": 1364,
+      "width": 380,
+      "height": 316,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7",
+      "type": "text",
+      "text": "\n二、撤销权行使",
+      "x": 10290,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "type": "group",
+      "label": "",
+      "x": 6080,
+      "y": 1084,
+      "width": 4560,
+      "height": 1436,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "type": "text",
+      "text": "",
+      "x": 8200,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "group-7B8F094E-7812-4C34-AFB1-BA2591D5914A",
+      "type": "group",
+      "label": "",
+      "x": 6270,
+      "y": 804,
+      "width": 380,
+      "height": 1716,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "7B8F094E-7812-4C34-AFB1-BA2591D5914A",
+      "type": "text",
+      "text": "",
+      "x": 6300,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "3DB4E931-7F3C-40AC-BF93-5E524FE46C5E",
+      "type": "text",
+      "text": "",
+      "x": 10640,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "EBBB1346-3F6C-4863-B351-07A8D842BBEB",
+      "type": "text",
+      "text": "",
+      "x": 11020,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "type": "group",
+      "label": "一、附条件、附期限的民事法律行为",
+      "x": 10640,
+      "y": 1084,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "type": "text",
+      "text": "\n一、附条件、附期限的民事法律行为",
+      "x": 10860,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8E95BF23-6E5D-44FE-A988-801B9F918C2F",
+      "type": "text",
+      "text": "",
+      "x": 11400,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-955762B1-D94A-4AC6-A608-9A4144F0C4C2",
+      "type": "group",
+      "label": "",
+      "x": 11400,
+      "y": 1084,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "955762B1-D94A-4AC6-A608-9A4144F0C4C2",
+      "type": "text",
+      "text": "",
+      "x": 11430,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "36C69247-B633-4BA0-B9F8-9426D954C6D4",
+      "type": "text",
+      "text": "",
+      "x": 11780,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "78C6EFC2-9362-4BA1-9105-17537021D57C",
+      "type": "text",
+      "text": "",
+      "x": 12160,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "F4F4C958-EB9E-4800-BB4E-EDE6C270BC7C",
+      "type": "text",
+      "text": "",
+      "x": 12540,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "type": "group",
+      "label": "",
+      "x": 12160,
+      "y": 1364,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "type": "text",
+      "text": "",
+      "x": 12380,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "type": "group",
+      "label": "",
+      "x": 11780,
+      "y": 1084,
+      "width": 950,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "type": "text",
+      "text": "",
+      "x": 12095,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-962381D2-2709-433C-A53E-580D2572E1BC",
+      "type": "group",
+      "label": "",
+      "x": 10830,
+      "y": 804,
+      "width": 1710,
+      "height": 876,
+      "color": "3",
+      "background": "#C4E4F0"
+    },
+    {
+      "id": "962381D2-2709-433C-A53E-580D2572E1BC",
+      "type": "text",
+      "text": "",
+      "x": 11525,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "754E7618-D922-40C1-996D-602D5A4985E1",
+      "type": "text",
+      "text": "",
+      "x": 12920,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "type": "group",
+      "label": "民事法律行为",
+      "x": 950,
+      "y": 524,
+      "width": 12350,
+      "height": 2002,
+      "color": "1",
+      "background": "#FFF3C4"
+    },
+    {
+      "id": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "type": "text",
+      "text": "## 民事法律行为",
+      "x": 6965,
+      "y": 280,
+      "width": 320,
+      "height": 106,
+      "color": "1"
+    },
+    {
+      "id": "595125AD-6DA0-4525-93E9-F020F00ABD51",
+      "type": "text",
+      "text": "",
+      "x": 13300,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B3BFF478-7184-4B72-A2D6-7FD7DE6E260C",
+      "type": "text",
+      "text": "",
+      "x": 13680,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "AE10DF96-8FAF-40D9-AB5A-24D24FB4AA72",
+      "type": "text",
+      "text": "",
+      "x": 14060,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "type": "group",
+      "label": "",
+      "x": 13680,
+      "y": 804,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "type": "text",
+      "text": "",
+      "x": 13900,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "450494B5-2FF1-4A6C-8CCA-B77D2E9EA91F",
+      "type": "text",
+      "text": "",
+      "x": 14440,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "432D5502-703F-4B82-B754-C50EC679A505",
+      "type": "text",
+      "text": "",
+      "x": 14820,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-DB75AF29-1E1B-4024-A404-90A23416E745",
+      "type": "group",
+      "label": "",
+      "x": 14440,
+      "y": 1084,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "DB75AF29-1E1B-4024-A404-90A23416E745",
+      "type": "text",
+      "text": "",
+      "x": 14660,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4AE65AD6-8AB9-46DF-B886-C6C7405BEFC4",
+      "type": "text",
+      "text": "",
+      "x": 15200,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "FB5FD71D-C402-48FB-B17B-0A0D6D0097A7",
+      "type": "text",
+      "text": "",
+      "x": 15580,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "739439B8-C3B6-42E1-97ED-CEC8FC54E671",
+      "type": "text",
+      "text": "",
+      "x": 15960,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "C8B32D12-B5B6-447B-8A6C-3E17D6F342C3",
+      "type": "text",
+      "text": "",
+      "x": 16340,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "35D42529-1E3D-4E87-B197-B3E26F687845",
+      "type": "text",
+      "text": "",
+      "x": 16720,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "CC7D9E32-3630-43B1-9B2D-F82D68949BA5",
+      "type": "text",
+      "text": "",
+      "x": 17100,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-954A488F-BC1D-41EA-94DD-EAA2A33B42CD",
+      "type": "group",
+      "label": "",
+      "x": 17100,
+      "y": 1644,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "954A488F-BC1D-41EA-94DD-EAA2A33B42CD",
+      "type": "text",
+      "text": "",
+      "x": 17130,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "type": "group",
+      "label": "",
+      "x": 15200,
+      "y": 1364,
+      "width": 2280,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "type": "text",
+      "text": "",
+      "x": 16180,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "700B8096-125C-44EF-B06F-7922270B6C9D",
+      "type": "text",
+      "text": "",
+      "x": 17480,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2",
+      "type": "group",
+      "label": "",
+      "x": 17480,
+      "y": 1364,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2",
+      "type": "text",
+      "text": "",
+      "x": 17510,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B8B6840C-DD51-43E3-A75F-D4FEC87F4A66",
+      "type": "text",
+      "text": "",
+      "x": 17860,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-36995FF7-7A3B-4458-A66D-79B14A4B5586",
+      "type": "group",
+      "label": "",
+      "x": 17860,
+      "y": 1364,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "36995FF7-7A3B-4458-A66D-79B14A4B5586",
+      "type": "text",
+      "text": "",
+      "x": 17890,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "11185E59-E063-4D23-91F3-007C62CFD125",
+      "type": "text",
+      "text": "",
+      "x": 18240,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "1C99D1ED-3E80-4909-84C8-AFEAF2B11676",
+      "type": "text",
+      "text": "",
+      "x": 18620,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "type": "group",
+      "label": "",
+      "x": 18240,
+      "y": 1644,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "type": "text",
+      "text": "",
+      "x": 18460,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-A06858A9-BAB6-4AED-B329-255C6E5A170B",
+      "type": "group",
+      "label": "",
+      "x": 18430,
+      "y": 1364,
+      "width": 380,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "A06858A9-BAB6-4AED-B329-255C6E5A170B",
+      "type": "text",
+      "text": "",
+      "x": 18460,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "type": "group",
+      "label": "",
+      "x": 16150,
+      "y": 1084,
+      "width": 2660,
+      "height": 876,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "type": "text",
+      "text": "",
+      "x": 17320,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "32A8B4D3-39C5-4986-AEC6-FF34A0F71067",
+      "type": "text",
+      "text": "",
+      "x": 19000,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B786C0C7-C200-4AEF-AD8D-97A146B1624A",
+      "type": "text",
+      "text": "",
+      "x": 19380,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-14A59A77-E55A-459C-9205-BB23E4953505",
+      "type": "group",
+      "label": "",
+      "x": 19000,
+      "y": 1644,
+      "width": 760,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "14A59A77-E55A-459C-9205-BB23E4953505",
+      "type": "text",
+      "text": "",
+      "x": 19220,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-51D0DC8C-75EE-422E-A128-D86319D4C71E",
+      "type": "group",
+      "label": "",
+      "x": 19190,
+      "y": 1364,
+      "width": 380,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "51D0DC8C-75EE-422E-A128-D86319D4C71E",
+      "type": "text",
+      "text": "",
+      "x": 19220,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DE3F876D-8C61-4156-812E-A303796BE3CC",
+      "type": "text",
+      "text": "",
+      "x": 19760,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "type": "group",
+      "label": "",
+      "x": 19190,
+      "y": 1084,
+      "width": 950,
+      "height": 876,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "type": "text",
+      "text": "",
+      "x": 19505,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-9399D451-526A-4EBC-8185-6036298A40B3",
+      "type": "group",
+      "label": "",
+      "x": 14630,
+      "y": 804,
+      "width": 5130,
+      "height": 1156,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "9399D451-526A-4EBC-8185-6036298A40B3",
+      "type": "text",
+      "text": "",
+      "x": 17035,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "type": "group",
+      "label": "",
+      "x": 13300,
+      "y": 524,
+      "width": 4180,
+      "height": 1436,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "type": "text",
+      "text": "",
+      "x": 15230,
+      "y": 280,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A1F15608-BAD8-4DDD-BAA0-FE50285748AB",
+      "type": "text",
+      "text": "",
+      "x": 20140,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "group-AA773B27-A8F6-45FA-98A2-072B2BF26260",
+      "type": "group",
+      "label": "",
+      "x": 20140,
+      "y": 804,
+      "width": 380,
+      "height": 316,
+      "color": "1",
+      "background": "#FFF3C4"
+    },
+    {
+      "id": "AA773B27-A8F6-45FA-98A2-072B2BF26260",
+      "type": "text",
+      "text": "",
+      "x": 20170,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "06F129FB-8B39-4041-A476-CB4AC4DE9F42",
+      "type": "text",
+      "text": "",
+      "x": 20520,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "6B1D4ADC-B066-4A1F-AAE2-EF2F053E3124",
+      "type": "text",
+      "text": "",
+      "x": 20900,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "43DDC219-DA66-461E-A9D9-B4641DBA2127",
+      "type": "text",
+      "text": "\n2）相对人恶意（知道越权） ，保护公司，合同效力待定。公司追认，对公司生效；公司不追认， 对公司不生效，但如果公司有错的承担缔约过失责任，之后可以找法定代表人追偿",
+      "x": 21280,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "C5B87BBC-33B1-4D6D-A7B2-2A63E166AF0A",
+      "type": "text",
+      "text": "",
+      "x": 21660,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "6D6CF553-E79A-41D2-AF0C-244A485EC77C",
+      "type": "text",
+      "text": "",
+      "x": 22040,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "group-1700E490-9088-4B14-B104-BA56322F5C59",
+      "type": "group",
+      "label": "",
+      "x": 20900,
+      "y": 1084,
+      "width": 1520,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "type": "text",
+      "text": "",
+      "x": 21500,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "type": "group",
+      "label": "",
+      "x": 20520,
+      "y": 804,
+      "width": 1330,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "type": "text",
+      "text": "",
+      "x": 21025,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B282BC39-DC8F-47B9-8DE3-7D376A7EC6B4",
+      "type": "text",
+      "text": "",
+      "x": 22420,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8",
+      "type": "group",
+      "label": "",
+      "x": 22420,
+      "y": 804,
+      "width": 380,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8",
+      "type": "text",
+      "text": "",
+      "x": 22450,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-46626B71-62B7-4586-928B-08F91D627203",
+      "type": "group",
+      "label": "",
+      "x": 20140,
+      "y": 524,
+      "width": 2660,
+      "height": 876,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "46626B71-62B7-4586-928B-08F91D627203",
+      "type": "text",
+      "text": "",
+      "x": 21310,
+      "y": 280,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "23896BF8-5593-43CD-B062-DE81FC0EECF7",
+      "type": "text",
+      "text": "",
+      "x": 22800,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "1F0D7ADD-3975-4DEA-997B-26EF681A84F1",
+      "type": "text",
+      "text": "",
+      "x": 23180,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "type": "group",
+      "label": "",
+      "x": 22800,
+      "y": 1084,
+      "width": 760,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "type": "text",
+      "text": "",
+      "x": 23020,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-112CE682-9C3A-4979-B965-75ED4F67A10C",
+      "type": "group",
+      "label": "",
+      "x": 22990,
+      "y": 804,
+      "width": 380,
+      "height": 596,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "112CE682-9C3A-4979-B965-75ED4F67A10C",
+      "type": "text",
+      "text": "",
+      "x": 23020,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "0A9C9C71-998D-43D3-A3E4-B8C8B8693336",
+      "type": "text",
+      "text": "",
+      "x": 23560,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "0949A972-762D-4785-8E52-115A7E094420",
+      "type": "text",
+      "text": "",
+      "x": 23940,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "2C54F28A-35C3-40D4-87BB-36CF91F5604F",
+      "type": "text",
+      "text": "",
+      "x": 24320,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "F2802C8E-2FEE-4BC4-B6E1-0F869A727D4E",
+      "type": "text",
+      "text": "",
+      "x": 24700,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758",
+      "type": "group",
+      "label": "",
+      "x": 24700,
+      "y": 1084,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758",
+      "type": "text",
+      "text": "",
+      "x": 24730,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "type": "group",
+      "label": "",
+      "x": 23560,
+      "y": 804,
+      "width": 1520,
+      "height": 596,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "type": "text",
+      "text": "",
+      "x": 24160,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "71B6562D-25BE-41C0-9364-0157D8659445",
+      "type": "text",
+      "text": "",
+      "x": 25080,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-E5476ED6-FC9E-419D-925C-FE7A61F91F95",
+      "type": "group",
+      "label": "",
+      "x": 25080,
+      "y": 1084,
+      "width": 380,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "E5476ED6-FC9E-419D-925C-FE7A61F91F95",
+      "type": "text",
+      "text": "",
+      "x": 25110,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "08862221-771D-49B7-AC38-5DAF1C683144",
+      "type": "text",
+      "text": "",
+      "x": 25460,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-911FA799-16B7-41C0-82FD-538F76CD493D",
+      "type": "group",
+      "label": "",
+      "x": 25460,
+      "y": 1644,
+      "width": 380,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "911FA799-16B7-41C0-82FD-538F76CD493D",
+      "type": "text",
+      "text": "",
+      "x": 25490,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "84ABDB94-77C6-4EAE-B9BA-297BC6612648",
+      "type": "text",
+      "text": "",
+      "x": 25840,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-D6C14998-4D7E-43EF-B0AF-5D99736CD627",
+      "type": "group",
+      "label": "",
+      "x": 25840,
+      "y": 1644,
+      "width": 380,
+      "height": 316,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "D6C14998-4D7E-43EF-B0AF-5D99736CD627",
+      "type": "text",
+      "text": "",
+      "x": 25870,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "group-16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "type": "group",
+      "label": "",
+      "x": 25460,
+      "y": 1364,
+      "width": 760,
+      "height": 596,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "type": "text",
+      "text": "",
+      "x": 25680,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "group-5046EEA8-74FC-46AA-8EB9-39088E52DBC0",
+      "type": "group",
+      "label": "",
+      "x": 25650,
+      "y": 1084,
+      "width": 380,
+      "height": 876,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "5046EEA8-74FC-46AA-8EB9-39088E52DBC0",
+      "type": "text",
+      "text": "",
+      "x": 25680,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "CCD8747C-EB54-4523-90F5-EC7BC4FA410E",
+      "type": "text",
+      "text": "",
+      "x": 26220,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-34CF8276-F8CF-47A1-AD27-FEC6FE506438",
+      "type": "group",
+      "label": "",
+      "x": 26220,
+      "y": 1084,
+      "width": 380,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "34CF8276-F8CF-47A1-AD27-FEC6FE506438",
+      "type": "text",
+      "text": "",
+      "x": 26250,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-6594AC95-D6A9-49A0-8589-80C524D22047",
+      "type": "group",
+      "label": "",
+      "x": 25080,
+      "y": 804,
+      "width": 1520,
+      "height": 1156,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "6594AC95-D6A9-49A0-8589-80C524D22047",
+      "type": "text",
+      "text": "",
+      "x": 25680,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "group-DC5EB932-F164-4242-8E3F-E114B9153143",
+      "type": "group",
+      "label": "",
+      "x": 22990,
+      "y": 524,
+      "width": 3040,
+      "height": 1436,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "DC5EB932-F164-4242-8E3F-E114B9153143",
+      "type": "text",
+      "text": "",
+      "x": 24350,
+      "y": 280,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "D863A73B-2DA7-41F4-8AC3-3BD1C8D85A4D",
+      "type": "text",
+      "text": "",
+      "x": 26600,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8FBE3800-91C7-43FD-B73F-68A8913F772F",
+      "type": "text",
+      "text": "",
+      "x": 26980,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E3E4D74C-51ED-4FFF-8B5F-98D734E815D1",
+      "type": "text",
+      "text": "",
+      "x": 27360,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "48DD22BB-2689-4C40-8B12-62E9B097167D",
+      "type": "text",
+      "text": "",
+      "x": 27740,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "type": "group",
+      "label": "",
+      "x": 26980,
+      "y": 1084,
+      "width": 1140,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "type": "text",
+      "text": "",
+      "x": 27390,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "9CB584CA-7D9B-4A69-9DA0-F87BE4ABF8C2",
+      "type": "text",
+      "text": "",
+      "x": 28120,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-76C7869A-0EF6-4389-BE14-00A3FAB23888",
+      "type": "group",
+      "label": "",
+      "x": 28120,
+      "y": 1084,
+      "width": 380,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "76C7869A-0EF6-4389-BE14-00A3FAB23888",
+      "type": "text",
+      "text": "",
+      "x": 28150,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "BBC4BA2E-8756-4DFA-98BB-9B3451B9576C",
+      "type": "text",
+      "text": "",
+      "x": 28500,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "8DBC2FB6-2D24-48DE-936C-F16B5BBC2246",
+      "type": "text",
+      "text": "",
+      "x": 28880,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "B36A23FA-7B40-4506-BED1-1245793BF2D5",
+      "type": "text",
+      "text": "",
+      "x": 29260,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-DC46441A-1192-4F33-9971-DEA489F945AF",
+      "type": "group",
+      "label": "",
+      "x": 28500,
+      "y": 1084,
+      "width": 1140,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "DC46441A-1192-4F33-9971-DEA489F945AF",
+      "type": "text",
+      "text": "",
+      "x": 28910,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "43292650-D789-47CC-8A7F-4877BD32BEBA",
+      "type": "text",
+      "text": "",
+      "x": 29640,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "C49CD1D9-60C6-4855-8E15-2D04A335AAE0",
+      "type": "text",
+      "text": "",
+      "x": 30020,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "5135B323-69E7-4DDD-934E-6FABCC9C4642",
+      "type": "text",
+      "text": "",
+      "x": 30400,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "type": "group",
+      "label": "",
+      "x": 29640,
+      "y": 1364,
+      "width": 1140,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "type": "text",
+      "text": "",
+      "x": 30050,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-C86A44D2-0A41-473D-BFD2-FD7145A528FA",
+      "type": "group",
+      "label": "",
+      "x": 30020,
+      "y": 1084,
+      "width": 380,
+      "height": 596,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "C86A44D2-0A41-473D-BFD2-FD7145A528FA",
+      "type": "text",
+      "text": "",
+      "x": 30050,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "DC426DCF-E15B-4878-8DAA-4D9D13E428A3",
+      "type": "text",
+      "text": "",
+      "x": 30780,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "9A930082-5A0F-47A9-8C45-EC5A78F47B76",
+      "type": "text",
+      "text": "",
+      "x": 31160,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "type": "group",
+      "label": "",
+      "x": 30780,
+      "y": 1084,
+      "width": 760,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "type": "text",
+      "text": "",
+      "x": 31000,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "CF202CD2-42AA-4865-8F94-7EB46910D930",
+      "type": "text",
+      "text": "",
+      "x": 31540,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4D90590D-6040-482C-8652-86CD1BCAC369",
+      "type": "text",
+      "text": "",
+      "x": 31920,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "type": "group",
+      "label": "",
+      "x": 31540,
+      "y": 1364,
+      "width": 760,
+      "height": 316,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "type": "text",
+      "text": "",
+      "x": 31760,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "D21DD63A-35B7-4EE5-B421-16A9C25DF732",
+      "type": "text",
+      "text": "",
+      "x": 32300,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "4C1755EC-063D-4BA4-8FA1-0E78978AAF9D",
+      "type": "text",
+      "text": "",
+      "x": 32680,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "type": "group",
+      "label": "",
+      "x": 31730,
+      "y": 1084,
+      "width": 1330,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "type": "text",
+      "text": "",
+      "x": 32235,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "9E268068-70DF-4068-AD89-0E58750934DD",
+      "type": "text",
+      "text": "",
+      "x": 33060,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "01CF8580-B752-425B-A4BE-0FE1177733CB",
+      "type": "text",
+      "text": "",
+      "x": 33440,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7F89E401-F8E0-422E-A3D3-04E1817403DD",
+      "type": "text",
+      "text": "",
+      "x": 33820,
+      "y": 1960,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "type": "group",
+      "label": "",
+      "x": 33060,
+      "y": 1924,
+      "width": 1140,
+      "height": 316,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "type": "text",
+      "text": "",
+      "x": 33470,
+      "y": 1680,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-3F12198A-4F7B-4671-B327-E9D96D024DEB",
+      "type": "group",
+      "label": "",
+      "x": 33440,
+      "y": 1644,
+      "width": 380,
+      "height": 596,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "3F12198A-4F7B-4671-B327-E9D96D024DEB",
+      "type": "text",
+      "text": "",
+      "x": 33470,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4C8510F4-023D-4CE8-A9BB-88227BD0F236",
+      "type": "text",
+      "text": "",
+      "x": 34200,
+      "y": 1400,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "type": "group",
+      "label": "",
+      "x": 33440,
+      "y": 1364,
+      "width": 1140,
+      "height": 876,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "type": "text",
+      "text": "",
+      "x": 33850,
+      "y": 1120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD",
+      "type": "group",
+      "label": "",
+      "x": 33630,
+      "y": 1084,
+      "width": 380,
+      "height": 1156,
+      "color": "6",
+      "background": "#F0D4C0"
+    },
+    {
+      "id": "E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD",
+      "type": "text",
+      "text": "",
+      "x": 33660,
+      "y": 840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "group-C23A1898-47DF-4590-BDF4-198B885D9653",
+      "type": "group",
+      "label": "",
+      "x": 27360,
+      "y": 804,
+      "width": 6650,
+      "height": 1436,
+      "color": "5",
+      "background": "#E0C4F0"
+    },
+    {
+      "id": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "type": "text",
+      "text": "",
+      "x": 30525,
+      "y": 560,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "group-03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "type": "group",
+      "label": "",
+      "x": 26600,
+      "y": 524,
+      "width": 4370,
+      "height": 1716,
+      "color": "4",
+      "background": "#F0C4C4"
+    },
+    {
+      "id": "03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "type": "text",
+      "text": "",
+      "x": 28625,
+      "y": 280,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "group-26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "type": "group",
+      "label": "第六章 法律行为",
+      "x": 6460,
+      "y": 244,
+      "width": 24320,
+      "height": 2276,
+      "color": "1",
+      "background": "#FFF3C4"
+    },
+    {
+      "id": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "type": "text",
+      "text": "\n第六章 法律行为",
+      "x": 18460,
+      "y": 0,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "D39AE657-7928-4FA1-B457-C8F4C7F985FF",
+      "type": "text",
+      "text": "\n错误，构成重大误解】",
+      "x": 0,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A6F75C29-833B-470D-BDEA-95F09E16D21E",
+      "type": "text",
+      "text": "\n课） 。\n恶意串通（知情",
+      "x": 380,
+      "y": 2580,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "7C79E010-274D-48D0-854F-10CD845648D0",
+      "type": "text",
+      "text": "\n1． 欺诈的构成要件：双重故意 + 欺诈行为 + 双重因果关系",
+      "x": 760,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "39D1039E-6F60-40FF-B11A-8D4521ED2485",
+      "type": "text",
+      "text": "\n二、效力如何确定",
+      "x": 1140,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "5039A8FA-7B33-4162-A7D3-7E8A179923D2",
+      "type": "text",
+      "text": "\n． 法定代理人或被代理人进行追认，追认以通知方式行使就行，不用同意",
+      "x": 1520,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "795BFAD9-2312-4BD2-9870-F92DC97AC858",
+      "type": "text",
+      "text": "\n第五节 可撤销的民事法律行为【客 + 主】",
+      "x": 1900,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "34143124-FF58-4A0A-9A3F-7A98CA2439D1",
+      "type": "text",
+      "text": "\n（1）相对人可以催告法定代理人或被代理人追认。自收到通知之日起 30 日内沉默的，视为拒绝追认",
+      "x": 2280,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "59D8D41F-200B-477E-ACF2-A9A89B225C6D",
+      "type": "text",
+      "text": "\n1． 限制民事行为能力人依法不能独立实施的法律行为。",
+      "x": 2660,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "EA1262A9-FEFB-48CE-8CC2-5EA953A3D6AD",
+      "type": "text",
+      "text": "\n知识点：效力待定的民事法律行为【B】",
+      "x": 3040,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "2E214615-41FE-492B-A68D-8ACB40AE7181",
+      "type": "text",
+      "text": "\n一、可撤销法律行为概念和效力",
+      "x": 3420,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "3DBA5242-2879-4C64-B42D-6E18083FBF96",
+      "type": "text",
+      "text": "\n2． 追认后自始有效；拒绝追认的，自始无效",
+      "x": 3800,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "E112808C-8C9D-456D-AB6F-D6FA76A47BA1",
+      "type": "text",
+      "text": "\n知识点：效力待定的民事法律行为【B】",
+      "x": 4180,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "762E171B-7EFA-48B6-81D9-3B004F6EF620",
+      "type": "text",
+      "text": "\n2． 狭义无权代理",
+      "x": 4560,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "203E81E2-2B08-4E46-95C9-6E1DA9F56A32",
+      "type": "text",
+      "text": "\n（2）善意相对人还可以在追认前行使撤销权，通知就行，不用对方同意。",
+      "x": 4940,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "647FB681-5985-418E-974F-05BA02EA813C",
+      "type": "text",
+      "text": "\n3． 怎么保护相对人权利？",
+      "x": 5320,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "E102D9E3-4A29-47AC-939D-21925D178071",
+      "type": "text",
+      "text": "\n一、法定类型",
+      "x": 5700,
+      "y": 2580,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "D717480E-7EDB-47B0-81C2-B429CED32303",
+      "type": "text",
+      "text": "\n（1）对“行为性质”的认识错误，如误把买卖当作赠与",
+      "x": 0,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "C54B7FFC-5856-424D-91AC-3BA589166226",
+      "type": "text",
+      "text": "\n（4）典型风险行为不构成重大误解，",
+      "x": 380,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8E35F5C5-CBF5-4900-B13F-455414662620",
+      "type": "text",
+      "text": "\n2． 重大误解的认定：重大误解主要从误解对象来认定：司法解释列举了行为性质、当事人、标的物相关 3 种，构成重大误解",
+      "x": 760,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7E0F3822-65AA-439C-8808-D8E6458349B3",
+      "type": "text",
+      "text": "\n重大误解是自己原因搞错。区分欺诈：被对方骗才搞错。",
+      "x": 1140,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "7EBC9C2C-D408-4C88-9E06-01008032872A",
+      "type": "text",
+      "text": "\n（2）对“人”的认识错误，包括对当事人及其资格范围的认识错误",
+      "x": 1520,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "408534C8-7858-4883-B38B-D5E4DC4C9A6E",
+      "type": "text",
+      "text": "\n（3）对“标的物的品种、质量、规格、价格和数量等”的认识错误，",
+      "x": 1900,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "42294842-2296-44D6-A9DE-CE885EAC7082",
+      "type": "text",
+      "text": "\n（1）和合同内容无关的，自己“想象”的不属于重大误解范围。",
+      "x": 2280,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "1C72122B-1393-4A42-9739-7397CD018981",
+      "type": "text",
+      "text": "\n（2）动机不是合同内容，动机错误不构成重大误解",
+      "x": 2660,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DE28899A-D386-482A-8B11-1F89B590A3B7",
+      "type": "text",
+      "text": "\n二、可撤销法律行为的具体情形",
+      "x": 3040,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "D18B625D-87FD-4953-B1EA-8E2987E9986C",
+      "type": "text",
+      "text": "\n（3）价值认识错误不构成重大误解",
+      "x": 3420,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "CCA8CD61-6479-4AF2-A00E-88FA731168B6",
+      "type": "text",
+      "text": "\n（一）重大误解",
+      "x": 3800,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "828DD4FB-7D57-46CA-8573-DB983DDCC496",
+      "type": "text",
+      "text": "\n3． 不构成重大误解的情形",
+      "x": 4180,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "491370C2-F8F8-4D7F-A4BA-0A4C2A833363",
+      "type": "text",
+      "text": "\n2． 第三人欺诈：要求合同相对方知道或者应当知道该欺诈行为，受欺诈方有权请求撤销合同。",
+      "x": 4560,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "6250D065-F26E-4542-BDAF-F5E6CDBE69C0",
+      "type": "text",
+      "text": "\n2消极欺诈：隐瞒真相，负有告知真实情况的义务，却未予告知说明。\r\n例 1 ：如二手汽车的行驶里程、房子是凶宅，卖方需要告知，未告知构成消极欺诈；买方告知了卖方，买房合同目的是为了看海，卖方不应隐瞒会新建设施阻挡海景的情况。",
+      "x": 4940,
+      "y": 2766,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "1A62BD96-A9A4-4261-AE27-098B86C1421D",
+      "type": "text",
+      "text": "\n积极欺诈：虚构事实，如假的冒充真的；卖罐头宣称“全国消费者放心满意品牌” “中国著名品牌” ，但实际并未获得该荣誉；卖“二手正版《民法书》 ” ，其实是影印版等。",
+      "x": 5320,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "CB9B75E1-4C8C-4AF9-8044-18F7EB7DF0D5",
+      "type": "text",
+      "text": "\n（二）欺诈",
+      "x": 5700,
+      "y": 2760,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7175B90C-12E8-4E6C-BFE1-158AD8EA18EB",
+      "type": "text",
+      "text": "\n（3）欺诈的双重因果关系：对方因欺诈被骗 + 因被骗作出不真实的意思表示",
+      "x": 0,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "11AE4B6E-2D97-4CDE-A4BB-1767A9745863",
+      "type": "text",
+      "text": "\n（2）欺诈行为：积极欺诈和消极欺诈；",
+      "x": 380,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "298D1AC4-52E8-40D4-AED9-539D2DD77E8B",
+      "type": "text",
+      "text": "\n1． 欺诈的构成要件：双重故意 + 欺诈行为 + 双重因果关系。",
+      "x": 760,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "1F9C8774-D341-496E-A8B2-AF41D182EEC2",
+      "type": "text",
+      "text": "\n（1）欺诈双重故意：故意骗你 + 故意想让你因为被骗作出意思表示",
+      "x": 1140,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E816EF07-8E91-40E5-BB77-FA2B821965C8",
+      "type": "text",
+      "text": "\n（2）胁迫行为：威胁将给自然人及其近亲属等的人身、财产权利等造成损害或者给法人的名誉、财产权益等造成损害",
+      "x": 1520,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "36C9D41F-F0F0-40D4-B952-0126DC053154",
+      "type": "text",
+      "text": "\n（三）胁迫",
+      "x": 1900,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E2392594-E971-44FB-986C-FC51D6F753E6",
+      "type": "text",
+      "text": "\n（4）胁迫具有不正当性。包括目的不正当 ／ 手段不正当 ／ 目的与手段没有关联。都正当且有关联就不构成胁迫。如甲被乙酒驾撞伤，甲以举报对方酒驾为由主张医药费损失。合理合法，不构成",
+      "x": 2280,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "743279CE-ECC0-4A2A-95FB-8D3257474B78",
+      "type": "text",
+      "text": "\n（1）胁迫双重故意：想让你恐惧 + 想让你因恐惧作出意思表示",
+      "x": 2660,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D9F34563-BBF4-488A-A29F-ED859C61ADCB",
+      "type": "text",
+      "text": "\n2． 第三人胁迫：受胁迫方有权撤销合同（即使合同相对人不知情） 。 （对比：第三人欺诈，要求合同相对方知道或者应当知道欺诈",
+      "x": 3040,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "AE543F62-D297-40D0-84F8-9C79B32AED3C",
+      "type": "text",
+      "text": "\n（3）胁迫的双重因果关系：对方因此陷入恐惧 + 因恐惧作出不真实的意思表示。上例从因果关系分析也是相同的结论，甲本质上是因为害怕才低价卖房，不是因为被骗。",
+      "x": 3420,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "31965E0E-1284-43EB-9EE1-082AC9D1F5BE",
+      "type": "text",
+      "text": "\n甲乙丙（第三人）1欺诈2合同当事人3甲知道丙欺诈4被骗的乙可以撤销甲乙合同",
+      "x": 3800,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8EEC1F82-E605-4F19-95DA-F324AA75424C",
+      "type": "text",
+      "text": "\n胁迫的构成要件：双重故意 + 胁迫行为 + 双重因果关系 + 不正当性。",
+      "x": 4180,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "14259060-6596-4F6A-B181-FDE9D5F3D504",
+      "type": "text",
+      "text": "\n（2）客观上：使法律行为成立时双方权利义务严重失衡（不公平",
+      "x": 4560,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "688806C2-80E2-4EFA-95CB-25982ED752C3",
+      "type": "text",
+      "text": "\n（1）主观上：利用对方处于危困状态（如突患重病急需用钱）或缺乏判断能力（欠缺一般的生活经验或交易经验，如给老年人兜售风险高的理财产品；趁着别人醉酒，和别人签合同）的故意。",
+      "x": 4940,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DA48B5FE-9322-414E-911A-09339E2CDF10",
+      "type": "text",
+      "text": "\n（1）赌石等没有利用对方困境，属于双方自愿。\r\n（2）假一罚十等承诺没有利用对方的困境，是有效的承诺。\r\n（3）艺术品、珍宝、宝石等价值浮动很大的东西，一般不认为是显失公平。",
+      "x": 5320,
+      "y": 2996,
+      "width": 320,
+      "height": 128,
+      "color": "6"
+    },
+    {
+      "id": "46E5D84B-3F26-467C-B8C9-65FD632721B6",
+      "type": "text",
+      "text": "\n1． 认定：乘人之危 + 不公平",
+      "x": 5700,
+      "y": 2940,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B00A1542-E5CD-4916-AAF2-7A264B7C3C92",
+      "type": "text",
+      "text": "\n2． 不属于显失公平的情形",
+      "x": 0,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E2D46A86-52C2-454B-BE3C-107EF3A8FB65",
+      "type": "text",
+      "text": "\n甲乙丙（第三人）1胁迫2合同当事人3不管甲知不知道丙胁迫4被胁迫的乙都可以撤销甲乙合同",
+      "x": 380,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "BE7E2A06-46E4-4CC9-B778-07DE1F645543",
+      "type": "text",
+      "text": "\n（四）显失公平",
+      "x": 760,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8DA30680-5BBE-4995-B7BB-6563C393ABA5",
+      "type": "text",
+      "text": "\n二、撤销权行使",
+      "x": 1140,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "506097EA-62F6-4035-ABFF-09284D0B71CB",
+      "type": "text",
+      "text": "\n一、附条件、附期限的民事法律行为",
+      "x": 1520,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "E959C108-8F25-4F7F-ABB0-5028C82CF25F",
+      "type": "text",
+      "text": "\n第六节 未生效的民事法律行为",
+      "x": 1900,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "3"
+    },
+    {
+      "id": "27C0B385-3CC0-4532-BA4F-08EA9F01EAE5",
+      "type": "text",
+      "text": "\n行使方式诉讼或仲裁，不能通知撤销事由撤销权人短期除斥期间最长除斥期间重大误解误解方自知道或者应当知道撤销事由之日起 90 日内自民事法律行为发生之日起 5 年内欺诈受欺诈方自知道或者应当知道撤销事由之日起 1 年内胁迫受胁迫方自胁迫行为终止之日起 1 年内显失公平受损害方自知道或者应当知道撤销事由之日起 1 年内关于两个期间的说明：撤销权是形成权，须在除斥期间依法定方式行使。短期、最长期间任何一个期间经过，撤销权消灭，合同有效。如签合同 6 年之后才知道被骗（已经过了最长期间 5 年） ，不会再从知道之日起算 1 年，直接不能撤。\n",
+      "x": 2280,
+      "y": 3138,
+      "width": 320,
+      "height": 106,
+      "color": "3"
+    },
+    {
+      "id": "BBEC69B0-BE45-48A6-91C6-328CEC1A1AAC",
+      "type": "text",
+      "text": "\n1． 如果为自己利益不正当地阻止条件成就，视为条件已经成就；",
+      "x": 2660,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "2FB37667-4E08-4025-A3C9-F424758D0AA1",
+      "type": "text",
+      "text": "\n二、需办理审批的民事法律行为",
+      "x": 3040,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B52D8B74-A3A8-46AE-9F03-CAB16CF1E054",
+      "type": "text",
+      "text": "\n2． 条件的判断不要看到类似“如果 ／ 等……，就……”的表述就默认是附条件，一定要看看是不是影响法律行为生效。如果已经生效，只是合同履行方面多了个条件，这不叫附条件。",
+      "x": 3420,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "EB32A418-6F6E-4669-80CA-67C27D2C2D47",
+      "type": "text",
+      "text": "\n（1）请求对方履行报批义务（去报批） ，如果法院判决报批还不报批，可以解除合同并请求承担违反合同的违约责任。",
+      "x": 3800,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "476D879D-3C0C-412E-B029-C55B96C7C45B",
+      "type": "text",
+      "text": "\n2． 虽然整个合同审批前没有生效，但里面报批义务的约定是生效的，有报批义务的人不报批，对方可以选择：",
+      "x": 4180,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "054DC96C-8A07-436D-AE15-0DFE7BC88033",
+      "type": "text",
+      "text": "\n1． 审批前未生效，所以不能请求履行合同主要义务。接上例：批准前，不能请求变更股权登记。",
+      "x": 4560,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8EAD2984-C89A-4684-9BFD-E7CE40B677B7",
+      "type": "text",
+      "text": "\n（2）直接解除合同并请求承担违反报批的责任",
+      "x": 4940,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "0584FC79-7331-4020-A383-0E629B908916",
+      "type": "text",
+      "text": "\n【区分】附条件与附期限：条件是否发生不确定，而期限一定会发生。\r\n期限除了可以决定法律行为生效，也可以约定期限到了，法律行为失效。",
+      "x": 5320,
+      "y": 3138,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "7CA79AD5-0701-489E-8178-AA0A16FBE653",
+      "type": "text",
+      "text": "\n（二）附期限的民事法律行为",
+      "x": 5700,
+      "y": 3120,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "49144B0E-0BFF-42CC-8816-58897CF669B1",
+      "type": "text",
+      "text": "\n37 觉晓的《推背图》 （每科 10 多页，思维导图总结完全部内容，配带背课） 。\n要约邀请要约承诺（合同成立）合同有效履行履行完毕合同无效欺诈（双重故意，第三人欺诈知情才能撤）胁迫（不正当、第三人胁迫直接撤）重大误解（价值、动机不算）显失公平（要乘人之危、成立时）先合同义务、缔约过失责任后合同义务附条件（不一定发生）附期限（一定会发生）审批（报批义务要履行，否则可解除）效力待定追认拒绝追认善意相对人撤销（追认前）合同被撤销需诉讼除斥期间1年、重大误解90日发生之日起5年违约责任解除合同恢复到合同订立前缔约过失责任无民事行为能力人、虚假、内容违法／公序良俗、恶意串通（知情≠恶意串通）成就要约和承诺是意思表示，知道生效，远程的是到达生效生效前可以撤回，生效后只能撤销（但承诺没有撤销）行为能力→意思表示→法律行为效力事实行为（侵权、创作），不存在意思表示，不看行为能力，不存在效力价值判断无权代理、限制民事行为能力人",
+      "x": 0,
+      "y": 3324,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "F5937648-B1B3-4DC4-8ACA-BDA8CA3C0C77",
+      "type": "text",
+      "text": "\n代理【客 + 主】",
+      "x": 380,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "CBD67F18-3E8D-41A3-8808-72E4FE727957",
+      "type": "text",
+      "text": "\n代理是指代理人乙以被代理人甲（又叫本人）的名义，在被代理人甲的授权范围内，进行民事法律行为（往往就是和相对人丙签合同） ，行为后果不论好坏，都直接归属于被代理人甲的制度",
+      "x": 760,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A8DD58AF-C4FB-4F99-A145-37F644DA3B0F",
+      "type": "text",
+      "text": "\n2． 禁止自己代理、双方代理：代理人不得以被代理人名义与自己或同时代理的其他被代理人实施法律行为，被代理人或被代理的双方可以选择是否同意或追认。",
+      "x": 1140,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D4ED9E1C-2F31-468D-938C-43E1C9E2504B",
+      "type": "text",
+      "text": "\n三、代理人如何行使代理权——为被代理人利益",
+      "x": 1520,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D5828C97-205D-47B3-A93A-B87A4421D42F",
+      "type": "text",
+      "text": "\n禁止恶意串通：代理人和相对人恶意串通，损害被代理人利益的，合同效力待定。给被代理人造成损失的，代理人和相对人承担连带责任。",
+      "x": 1900,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "316C3237-981B-4A39-A264-52D7144DED6A",
+      "type": "text",
+      "text": "\n知识点二：狭义的无权代理【B】+ 表见代理【B】",
+      "x": 2280,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "1BBCEA3B-621F-4EF2-A800-A65582CDDB7B",
+      "type": "text",
+      "text": "\n一、有权代理",
+      "x": 2660,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DCE7E6A4-00F3-455A-BBE3-BBF9634FE533",
+      "type": "text",
+      "text": "\n2． 乙能不能帮觉晓招生？——原则上不能，因为没有被代理人觉晓的授权",
+      "x": 3040,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A96FBF44-E2B8-445A-8C94-ABDFE40AA806",
+      "type": "text",
+      "text": "\n1． 构成要件：代理人在被代理人授权范围内实施代理行为 + 以被代理人名义。",
+      "x": 3420,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "F423954A-66FC-47F7-9AF0-5F5483632AEE",
+      "type": "text",
+      "text": "\n二、狭义无权代理和表见代理",
+      "x": 3800,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "6CAED266-B414-4922-B105-88B275F6E719",
+      "type": "text",
+      "text": "\n4． 如果被代理人觉晓追认，发生什么法律效果？——被代理人觉晓追认（可以单独作出意思表示， 也可以通过履行合同的行为来追认） ，和有权代理一样的后果（追认就相当于事后授权） ，合同对被代理第六章 代理【客 + 主】 41 人觉晓生效，觉晓承担法律效果（履行合同） 。觉晓要给丙培训，丙培训费是交给觉晓",
+      "x": 4180,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7731A7BE-6472-4CC9-BEF8-EE5C322690A9",
+      "type": "text",
+      "text": "\n一）狭义无权代理",
+      "x": 4560,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "10EC58AF-9081-496D-8622-5CE42CEC0B49",
+      "type": "text",
+      "text": "\n3． 合同效力如何？——效力待定，需要根据被代理人觉晓后续是否追认来确定法律效果是否由被代理人觉晓承担。 （对觉晓而言，有可能是好事，也可能是坏事，具体由觉晓自己判断）",
+      "x": 4940,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DB63D1EB-118A-462F-99A1-AA30E6CF4590",
+      "type": "text",
+      "text": "\n1． 培训合同上签谁的“名”？——被代理人觉晓和学员。",
+      "x": 5320,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "3AC6C866-8B07-4EC5-AC1E-E92A594BFB59",
+      "type": "text",
+      "text": "\n2． 法律效果：归属于被代理人。即合同对被代理人生效，合同当事人是被代理人和相对人，承担合同的权利义务（而非代理人） 。",
+      "x": 5700,
+      "y": 3300,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "8897F3C4-151E-4ADD-90E0-DF6B575C9888",
+      "type": "text",
+      "text": "\n（二）表见代理",
+      "x": 0,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D60C32BC-AE41-4651-97BC-38A8BDCA67D6",
+      "type": "text",
+      "text": "\n（1）丙可以催告。丙可以通知被代理人觉晓，觉晓需要在 30 日内进行追认，逾期未答复，视为拒绝追认。\r\n（2）丙若善意，在被代理人觉晓追认前，可以通知撤销合同。",
+      "x": 380,
+      "y": 3510,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "7E913E4E-3030-4DA7-AF55-4694C4732318",
+      "type": "text",
+      "text": "\n41 【总结】狭义无权代理和表见代理的构成要件和法律后果狭义无权代理（保护被代理人）表见代理（保护相对人）是否有代理权二者都是：无代理权（未曾授权、超越授权、代理权终止后依然代理、共同代理中部分代理人越权） 。\n另外，二者都要符合代理的基本要件：以被代理人名义 + 代理人独立意思表示被代理人有无过错没有有，常考情况：1代理人持有被代理人的授权书、空白合同书、合同专用章等（伪造不构成） 。\n2代理人原为被代理人员工，辞职后被代理人未告知相对人，代理人继续代理原来的业务。\n 26 觉晓法考民法讲义——主客一体狭义无权代理（保护被代理人）表见代理（保护相对人）被代理人有无过错没有3无代理权人以被代理人名义订立合同，被代理人知道而未作表示。\n【注意】相对人是善意且无过失（相对人要举证：表见代理人有授权的外观）法律后果效力待定，被代理人有追认权。\n1被代理人追认：和有权代理一样，合同对被代理人生效，被代理人承担合同责任。\n2被代理人拒绝追认：合同对被代理人不生效，被代理人不承担合同责任。\nA． 相对人善意：可请求无权代理人履行或赔偿，但是赔偿不能超过被代理人追认时相对人能获得的利益。\nB． 相对人恶意：损失由代理人和相对人按过错分担（无权代理人举证恶意）和有权代理一样，合同有效，被代理人承担合同责任，之后，可向表见代理人追偿。\n",
+      "x": 760,
+      "y": 4390,
+      "width": 320,
+      "height": 282,
+      "color": "6"
+    },
+    {
+      "id": "ADFA0483-783F-4C71-AA0C-2E6A1A664752",
+      "type": "text",
+      "text": "\n5． 如果被代理人觉晓拒绝追认，发生什么法律效果？——对被代理人觉晓不生效，觉晓不承担合同责任，丙不能找觉晓，但可以找乙：",
+      "x": 1140,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B9BE1B51-D982-4C9A-A8A7-023E53512422",
+      "type": "text",
+      "text": "\n表见代理的后果和有权代理一样，合同有效，丙可以要求觉晓履行合同、承担合同责任。",
+      "x": 1520,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "0BCBC9F2-73AD-4778-975C-2B0A77EF5872",
+      "type": "text",
+      "text": "\n6． 被代理人觉晓拖着，不追认，也没拒绝，此时丙有什么措施可以维护自身权益？",
+      "x": 1900,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "FA45FD04-67B2-425B-BDDF-535DBDA44D8D",
+      "type": "text",
+      "text": "\n【总结】狭义无权代理和表见代理的构成要件和法律后果",
+      "x": 2280,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "73402B16-AFB3-46DD-A7E4-B6074D42843A",
+      "type": "text",
+      "text": "\n间接代理是指，代理人有被代理人的授权，但以代理人自己名义（而非被代理人名义）签订合同",
+      "x": 2660,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "C474522D-4AFF-4584-857F-F6E775511876",
+      "type": "text",
+      "text": "\n知识点三：间接代理【E】",
+      "x": 3040,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "85259E6C-5CBD-46C5-B35B-D88C3CFE04AE",
+      "type": "text",
+      "text": "\n（2）如果相对人在乎和谁签合同，本例就属于这种情况，以为你是四金才愿意跟你学，参照无权代理规则处理（效力待定，被代理人有追认权） 。 （注意是参照规则，不是定性为无权代理！ 因为冒名现行法未规定处理规则。 ）四金知道后追认，就要履行合同，承担教学任务，当然也可以不追认。",
+      "x": 3420,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A843B419-5B86-461F-BFC8-1D1649CE3BBB",
+      "type": "text",
+      "text": "\n（1）如果相对人不在乎和谁签合同，法律讲的好就行，是不是四金不重要，合同直接在冒名人和相对人之间生效。",
+      "x": 3800,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A7356280-FCB1-413E-9900-A56E2EF36F92",
+      "type": "text",
+      "text": "\n【区分】无权代理和冒名",
+      "x": 4180,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "D9634829-22B7-41BA-A720-63D48A5546BB",
+      "type": "text",
+      "text": "\n2． 冒名行为的法律效果（看例 1） ：",
+      "x": 4560,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "99811C36-FA50-49B0-AF2E-378F6F90FA64",
+      "type": "text",
+      "text": "\n分类及区别显名间接代理（相对人知道被代理人存在）隐名间接代理（相对人不知道被代理人存在）举例理解间接代理为啥会存在呢：被代理人想隐藏身份显名：也可以让相对人知道，但合同之外闲杂人等就别知道了。\n我是个明星，不方便买一个酒吧，显得很有钱，人设容易崩，万一酒吧出事，也有名誉危险，所以我就让我好哥们张三，帮我去买，也登记在张三名下，卖家是知道我存在的，也知道我是幕后老板。但是合同、登记上都是张三名，别人不会知道。\n隐名：相对人也别知道。\n我是巴菲特，我想买觉晓的股份，我不方便出面，怕蒋四金看我有钱，漫天要价，找别人帮我去买。\n法律效果合同双方是被代理人和相对人，除非有证据证明合同只约束代理人和相对人原则：合同双方是代理人和相对人例外：1． 被代理人和相对人任何一方违约，代理人有披露权，向守约方披露违约方；2． 相对人违约，披露后被代理人有介入权（除非相对人若知道是被代理人，就不会签合同） ；3． 被代理人违约，披露后相对人有选择权，选择代理人或被代理人作为合同一方主张权利，只能选一个 + 只能选择一次，不可变更。\n",
+      "x": 4940,
+      "y": 3950,
+      "width": 320,
+      "height": 194,
+      "color": "6"
+    },
+    {
+      "id": "A91595E5-2245-4F45-882F-600BC6B4D3BC",
+      "type": "text",
+      "text": "\n有名义无授权→无权代理（狭义、表见） ，被代理人有可能有追认权，自己选择要不要担责（除非构成表见） 。",
+      "x": 5320,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "6431066E-4F35-4238-9BBF-686D7F0B239E",
+      "type": "text",
+      "text": "\n有授权无名义→间接代理（显名、隐名） ，被代理人虽然一定要承担法律后果，但是可能可以间接担责，对代理人担责，比如相对人选择了代理人来履行合同。",
+      "x": 5700,
+      "y": 3480,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "2EA8DB5A-F86A-4707-A433-9092C4EF02D9",
+      "type": "text",
+      "text": "\n代理有两个核心要件：被代理人授权 + 以被代理人名义。都满足，才能达到：",
+      "x": 0,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "BB61E059-0C57-40E8-A3C4-959B385BADDE",
+      "type": "text",
+      "text": "\n知识点一：法人分类【C】",
+      "x": 380,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "C120EC9A-650C-4C29-AADD-54802128C232",
+      "type": "text",
+      "text": "\n第七章 法人和非法人组织【客 + 主】",
+      "x": 760,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "36F47A96-B98A-4A6E-A4E6-8A88B119E8AA",
+      "type": "text",
+      "text": "\n特别法人营利法人登记时取得资格农村集体经济组织法人、城镇农村的合作经济组织法人、基层群众性自治组织法人有独立经费或承担行政职能的，成立时取得资格非营利法人需登记的，登记时取得资格；无需登记的，成立时取得资格事业单位法人（公立学校、公立医院、社科院等）捐助法人（基金会、社会服务机构等）登记时取得资格能否向成员分配剩余利润能不能社会团体法人（中国消协、法学会等）机关法人（人民政府、法院等）非营利法人：可以营利，但不得分配利润。公益目的非营利法人终止时，剩余财产按章程或决议用于公益目的；无法处理的，转给宗旨相同或相近的法人。\n1捐助法人：具备法人条件，为公益目的以捐助财产设立。\n2事业单位法人：国家为了公益目的，由国家机关举办或其他组织利用国有资产举办的，从事科教文卫等活动的社会服务组织。\n3社会团体法人：具备法人条件，基于会员共同意愿，为公益目的或会员共同利益等非营利目的而设立的社会团体。\n1．必须有章程、权力机构、执行机构2．可以没有监督机构，但公司必须有1．必须有章程、决策机构（理事会）、执行机构2．监督机构必须有法人分类（）有限责任公司、股份有限公司和其他企业法人",
+      "x": 1140,
+      "y": 4092,
+      "width": 320,
+      "height": 172,
+      "color": "1"
+    },
+    {
+      "id": "9E0F7197-9630-4FFF-BC60-A976783B0771",
+      "type": "text",
+      "text": "\n知识点二：法定代表人行为效力【A】",
+      "x": 1520,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A6A26521-4210-4307-9B10-A2827253E608",
+      "type": "text",
+      "text": "\n2）相对人恶意（知道越权） ，保护公司，合同效力待定。公司追认，对公司生效；公司不追认， 对公司不生效，但如果公司有错的承担缔约过失责任，之后可以找法定代表人追偿",
+      "x": 1900,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "1652032F-977C-4B1B-A086-ABB7B688183E",
+      "type": "text",
+      "text": "\n法定代表人超越权限范围签订合同：",
+      "x": 2280,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "FAE23786-D243-4184-9B6D-FDF9EBED8EB8",
+      "type": "text",
+      "text": "\n（1）相对人善意（不知道越权） ，保护相对人，公司要履行合同（表见代表） ，之后可以找越权的法定代表人追偿。",
+      "x": 2660,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "34500D13-916F-424D-9DA5-9409B1ED9653",
+      "type": "text",
+      "text": "\n． 法定代表人在权限范围内以公司名义从事民事活动，公司承受后果，即合同双方是公司和相对人，而不是法定代表人和相对人。",
+      "x": 3040,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "68245234-ADD9-4EEE-9A74-D1FACEB617A6",
+      "type": "text",
+      "text": "\n（3）相对人不仅仅是恶意，甚至和法定代表人恶意串通，损害公司权益，合同效力待定，公司可以追认也可以不追认，如果公司有损失，法定代表人和相对人承担连带责任",
+      "x": 3420,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "BCDE20BF-DA06-4A3E-A018-AF3E5A7E2E63",
+      "type": "text",
+      "text": "\n【注意 1】法定代表人签字的效力等于盖章的效力，不要求签字 + 盖章同时具备。\r\n【注意 2】只要合同是法定代表人以公司名义订立的，即使加盖印章不是备案印章或者盖的是伪造印章，公司也要承担合同后果。\r\n【注意 3】上述越权代表等规则同样也适用于非法人组织、分支机构的负责人。",
+      "x": 3800,
+      "y": 3828,
+      "width": 320,
+      "height": 128,
+      "color": "4"
+    },
+    {
+      "id": "DD4FC3E1-8DE3-45B5-9606-4790E815A364",
+      "type": "text",
+      "text": "\n非法人组织是指没有法人资格，但能以自己的名义进行民事活动的组织，包括个人独资企业、合伙企业、不具有法人资格的专业服务机构（律所）等。",
+      "x": 4180,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "499359D5-8A08-47BB-8E4C-4C0B8889D934",
+      "type": "text",
+      "text": "\n第二节 非法人组织【了解即可】",
+      "x": 4560,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "BFF2C400-94D8-4036-913A-209D86342F56",
+      "type": "text",
+      "text": "\n第八章 诉讼时效",
+      "x": 4940,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "66F055F9-2639-4AB3-B59B-2DF578CAE2B1",
+      "type": "text",
+      "text": "\n知识点二：诉讼时效的性质及适用【B】",
+      "x": 5320,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "6433D1C8-A31C-4CE4-9D86-CD664D061ED7",
+      "type": "text",
+      "text": "\n一、性质",
+      "x": 5700,
+      "y": 3660,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "D3BFF0A0-0EB5-48CB-A146-B256C474EFC7",
+      "type": "text",
+      "text": "\n抗辩权是用于对抗请求权的，不存在时间问题（对方行使请求权，我",
+      "x": 0,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "B2A1D8B1-066B-407D-ABC9-B0FBB1CC925F",
+      "type": "text",
+      "text": "\n支配权不适用诉讼时效，",
+      "x": 380,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "2FFBD802-3DE9-4306-8778-7E183B55185D",
+      "type": "text",
+      "text": "\n形成权适用比诉讼时效更严格、更短的除斥期间，也不适用诉讼时效。除斥期间一般是几个月到 1 年，而且不能变（不会发生中断、中止、延长） ，而诉讼时效一般是 3 年，",
+      "x": 760,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "38D457B8-91EB-4016-84B7-412EF5601FCD",
+      "type": "text",
+      "text": "\n不能约定延长或者缩短诉讼时效期间，即时效期间是固定的，一般为 3 年。",
+      "x": 1140,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4A3F8ED6-4A07-403C-84F1-D3D2F0077E9C",
+      "type": "text",
+      "text": "\n二、适用范围",
+      "x": 1520,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "E837FBDC-AEB3-4B8C-9947-9D4EF8BEF9B1",
+      "type": "text",
+      "text": "\n2． 不能预先放弃诉讼时效利益，即不得约定不产生诉讼时效届满的后果。但是在诉讼时效期间届满后，义务人可以选择放弃诉讼时效利益，继续履行。",
+      "x": 1900,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "8CB49583-2D80-4F12-B3D7-F947E8FBC5D7",
+      "type": "text",
+      "text": "\n（1）债权请求权原则上都适用诉讼时效，如损害赔偿请求权等。但有如下例外： 1支付赡养费、抚养费、扶养费请求权； 2人格侵害的非财产债权（除损害赔偿请求权以外的） ：消除影响、恢复名誉、赔礼道歉； 3存款本息请求权、债券本息请求权； 4基于投资关系产生的缴付出资请求权； 5业主大会请求业主缴付的公共维修基金（拖久了就可以不交公共维修基金，还可以享受好处？） （2）物权返还请求权中：未登记动产的返还原物请求权适用诉讼时效。但不动产的返还请求权和登记动产的返还原物请求权不适用诉讼时效。\r\n（3）占有返还请求权，不适用诉讼时效，适用除斥期间。  \r\n【注意】诉讼时效是督促当事人积极行使权利的制度，逻辑上是：当事人能行使权利，但当事人没有积极去行使，此时才有诉讼时效适用的余地，有一些权利，在性质上就不能适用诉讼时效： （1）请求停止侵害、排除妨碍、消除危险。这些权利，只要侵害还在持续（ing）就可以主张，侵害停止了就不能，和诉讼时效无关。\r\n（2）确认合同无效。合同无效（内容违法、违反公序良俗等）是自始无效，不管过多久都不会变得有效，诉讼时效主要是督促当事人积极行使权利，合同无效和当事人行使权利没关系，自然也不适用诉讼时效。\r\n判断分析",
+      "x": 2280,
+      "y": 4344,
+      "width": 320,
+      "height": 172,
+      "color": "6"
+    },
+    {
+      "id": "9CD3AE92-01E5-469C-8E6C-0BA53486C47F",
+      "type": "text",
+      "text": "\n请求权",
+      "x": 2660,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "18AD4830-38C7-4665-BB3A-41C3F79622DB",
+      "type": "text",
+      "text": "\n知识点三：诉讼时效的起算与期间【C】",
+      "x": 3040,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "56064BE6-9224-4CEF-9323-8CCAA708C1C1",
+      "type": "text",
+      "text": "\n53 原则普通诉讼时效为 3 年，不能延长。\n最长自权利受到损害之日起超过 20 年的，法院不予保护；有特殊情况的，法院可以根据权利人的申请决定延长。\n【注意】最长诉讼时效不能中止、中断。\n",
+      "x": 3420,
+      "y": 4190,
+      "width": 320,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "8F7D6676-DE00-499F-B449-32520195520D",
+      "type": "text",
+      "text": "\n、诉讼时效的期间",
+      "x": 3800,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "BEC1E5D1-AC72-4428-BA80-03AA3FFC7ED7",
+      "type": "text",
+      "text": "\n二、诉讼时效的起算 ",
+      "x": 4180,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "79AA05CC-E28A-4F2B-8489-70D7742C7B9F",
+      "type": "text",
+      "text": "\n3． 具体体现——侵权之债",
+      "x": 4560,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "43112394-304B-412D-A505-B592E7556F2B",
+      "type": "text",
+      "text": "\n（1）有履行期限的：从履行期限届满之日起计算；分期履行的，从最后一期届满之日起计算。\r\n（2）没有约定履行期限的：从宽限期届满之日起计算；如果债权人第一次向债务人主张权利时，债务人明确表示不履行，从明确表示不履行义务之日起计算。",
+      "x": 4940,
+      "y": 3882,
+      "width": 320,
+      "height": 106,
+      "color": "5"
+    },
+    {
+      "id": "C8FE889A-F6F4-478D-9BC8-91DC62726CED",
+      "type": "text",
+      "text": "\n原则：从权利人知道或应当知道权利受到损害 + 义务人之日起计算。",
+      "x": 5320,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "13CDED7C-C01D-46C5-BED1-3919DC3A5C39",
+      "type": "text",
+      "text": "\n2． 具体体现——合同之债",
+      "x": 5700,
+      "y": 3840,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "99581E81-6F48-4B00-8204-89C5993CB315",
+      "type": "text",
+      "text": "\n（1）无、限民事行为能力人受到侵害： 1受他人侵害：从法定代理人知道或应当知道权利受损 + 义务人之日起计算。\r\n2受到法定代理人侵害：自法定代理终止之日起算（也就是监护消灭日） 。\r\n（2）未成年人被性侵：从年满 18 周岁之日起计算。 （法定代理终止≠年满 18 周岁，法定代理终止还可能是确定了新的法定代理人） 【注意】 “之日”指次日，从下一天开始算。",
+      "x": 0,
+      "y": 4244,
+      "width": 320,
+      "height": 128,
+      "color": "6"
+    },
+    {
+      "id": "B0547499-8DC2-41E8-A115-18D71E3103C7",
+      "type": "text",
+      "text": "\n54 起算届满中断起算前没有中止、中断问题6个月：中止届满后没有中止、中断问题中止中断适用范围不适用于最长诉讼时效发生时间诉讼时效期间的最后 6 个月内诉讼时效期间内的任意时间发生事由特点：客观不可控1． 不可抗力；2． 没有合适的主体进行主张：特点：主观可控1． 权利人主张权利：（1）提出请求——提出之日中断； 第八章 诉讼时效 中止中断发生事由（1）无、限制民事行为能力人没有法定代理人，或者法定代理人死亡、丧失行为能力、丧失代理权；（2）继承开始后未确定继承人或者遗产管理人；3． 权利人被义务人或者其他人控制。\n（2）起诉、仲裁等——起诉之日中断（起诉后撤诉，也中断，认定很宽松，只要有主张权利的行为就行） 。\n2． 义务人同意履行【届满前】 ，如作出分期履行、部分履行、提供担保、请求延期履行、制定债务清偿计划等承诺或者行为。——同意之日中断。\n法律效果停止计算诉讼时效期间，自中止事由消除之日起继续计算 6 个月的诉讼时效期间。剩余诉讼时效期间不足 6 个月的，也以 6 个月进行计算。\n自中断事由消除之日起重新计算诉讼时效。\n例：甲欠乙 10 万元，2018 年 4 月 2 日到期，甲到期未还，乙于 2018 年 6 月 1 日向法院提交诉状起诉甲还钱。2019 年 3 月 3 日，二审法院作出生效判决，自判决生效之日起，甲支付乙 10 万元及利息。\n在本案中：1诉讼时效期间为 3 年，自 2018 年 4 月3 日至 2021 年 4 月 2 日。2 2018 年 6 月 1 日，乙起诉，诉讼时效中断。由于整个诉讼过程中，诉讼时效中断的事由一直存在，故在整个诉讼过程中不重新起算诉讼时效期间。3 2019 年 3 月 3 日，判决生效，诉讼终结，中断事由消除，自 2019 年 3 月 4 日重新起算执行时效。\n诉讼时效的中止和中断，都没有次数限制，在时效期间内可以一直发生，但是不能超过 20 年。\n",
+      "x": 380,
+      "y": 5300,
+      "width": 320,
+      "height": 260,
+      "color": "5"
+    },
+    {
+      "id": "FEEDE779-038D-4437-AC9A-064CF5AD8CFB",
+      "type": "text",
+      "text": "\n知识点四：诉讼时效的中止与中断【D】",
+      "x": 760,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "878AF825-FD5A-493D-A96E-277540D28DC2",
+      "type": "text",
+      "text": "\n物与物权【客 + 主】",
+      "x": 1140,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "4"
+    },
+    {
+      "id": "AE2DA57B-3702-49E5-B501-320C2D81BC5D",
+      "type": "text",
+      "text": "\n1． 物的重要特征非人身性：不能自由拆卸的不是物，是身体组成部分；可以自由拆卸的是物。",
+      "x": 1520,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "4D9DAD4E-85D9-4F2F-938B-7589F2FD2467",
+      "type": "text",
+      "text": "\n三大物权",
+      "x": 1900,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "A2F65253-B20F-42E1-90AF-8EEAC4D40A68",
+      "type": "text",
+      "text": "\n用益物权：",
+      "x": 2280,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "94073AF8-F515-4EAB-AA14-C5B5E8A83120",
+      "type": "text",
+      "text": "\n所有权",
+      "x": 2660,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "12573B77-2C65-47BE-BC9D-21EDF06E691E",
+      "type": "text",
+      "text": "\n第二节 物权的基本原则【客 + 主】",
+      "x": 3040,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "F6A0151D-82AB-4D9F-ADC3-7919EFEA95A5",
+      "type": "text",
+      "text": "\n担保物权：对担保",
+      "x": 3420,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "AD99DF90-89E2-4512-90ED-D8F9ADEE734A",
+      "type": "text",
+      "text": "\n种类、内容、公示方法必须由法律明确规定",
+      "x": 3800,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "27CA79FB-A37B-4E03-B85F-365995D4D371",
+      "type": "text",
+      "text": "\n财产关系财产权）物权债权其他知识产权所有权用益物权担保物权抵押权、质押权、留置权居住权、地役权、建设用地使用权等共有、建筑物区分所有权意定之债（意思表示、法律行为效力）合同单方允诺法定之债侵权、无因管理、不当得利、缔约过失",
+      "x": 4180,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B7DC7A8E-7163-4D83-BA3D-F6B4233DDA67",
+      "type": "text",
+      "text": "\n知识点二：物权法定原则【C】  ",
+      "x": 4560,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "D6DC6D3E-E1BE-462D-8EE8-1CA6686C6665",
+      "type": "text",
+      "text": "\n债权只约束相对人双方，不能约束其他人，对其他人没有效力。甲乙的买卖合同，只对甲乙有效，",
+      "x": 4940,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "943470EC-62DA-4A91-8243-F20C335E5E1D",
+      "type": "text",
+      "text": "\n二、物权的特征（与债权对比学习）",
+      "x": 5320,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "D44B5804-3EFE-4930-87EC-D341885D5A09",
+      "type": "text",
+      "text": "\n财产关系",
+      "x": 5700,
+      "y": 4020,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "AFC23595-0378-43C1-AD7A-2B9D8B77D549",
+      "type": "text",
+      "text": "\n2． 物权是绝对权（对世权） ，债权是相对权。",
+      "x": 0,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "4772DC2C-52CF-4445-A356-AC61400DCA78",
+      "type": "text",
+      "text": "\n1． 物权是支配权，而债权是请求权。物权可以直接支配物，债权得请求对方配合我。如甲欠乙钱， 到期",
+      "x": 380,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "8B5A45F4-D3CA-4005-970C-43F2B6450BB6",
+      "type": "text",
+      "text": "\n种类法定 ： 民法明文规定物权就以下几种：所有权，用益物权（包括建设用地使用权、土地承包经营权、宅基地使用权、居住权和地役权 5 种） ，担保物权（抵押权、质权、留置权 3",
+      "x": 760,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "6C5DB287-7DBA-4327-B72F-74038C589A0F",
+      "type": "text",
+      "text": "\n公示方法法定：民法规定，不动产所有权的公示方法是登记，动产所有权的公示方法是交付。甲乙不能约定：甲交房时 ／ 交房本时，乙就取得买卖房屋的所有权；合同生效时，乙就取得买卖手机的所有权。这样的约定都无效，而且不会按照他们约定发生物权的效力。",
+      "x": 1140,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A69A42CC-BE0D-499D-BFB7-8629599353D0",
+      "type": "text",
+      "text": "\n． 公信原则：公示会产生公信力，即如果因为信赖公示信息而交易，要受到保护",
+      "x": 1520,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "922073CA-24A8-4245-93F7-9032B2232CEC",
+      "type": "text",
+      "text": "\n知识点三：公示公信原则【E】",
+      "x": 1900,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "A39B7501-D3F3-4525-B619-764B9E3FAF68",
+      "type": "text",
+      "text": "\n公示原则：物权在设立或变动时，原则上必须通过一定的公示方法向社会公开",
+      "x": 2280,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "A8ED80DD-42A5-4224-84E1-78AF394E0996",
+      "type": "text",
+      "text": "\n内容法定：如民法规定，担保物权的实现必须多退少补，禁止流担保。甲欠乙钱 100 万，将房子抵押给乙，到期还不上，乙把房子卖了 200 万，多出 100 万要还给甲，这就叫多退少补。如果二人约定到时候还不上，房子直接给乙了（卖多少都不用退都算乙的） ，这就叫流担保，约定无效，乙不能取得所有权。",
+      "x": 2660,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "ED572D07-FA5F-46FE-972D-C2994F27C960",
+      "type": "text",
+      "text": "\n知识点四：物权区分原则【A】",
+      "x": 3040,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "7AE62036-98BE-4ABB-810F-ECEC0899A2F5",
+      "type": "text",
+      "text": "\n2． 合同 + 登记 ／ 交付，发生物权变动的结果，",
+      "x": 3420,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "E48AB945-8EF6-4D38-A1F7-6DDCAE89C4B4",
+      "type": "text",
+      "text": "\n（1）合同在前，看合同效力，就看合同本身有效的要求（参见“法律行为效力部分” ） 。不看有没有登记 ／ 交付，未登记 ／ 交付也不会影响合同效力，因为在后的行为原则不能影响",
+      "x": 3800,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "187E6AAA-F7EE-457E-8616-04B9620370EB",
+      "type": "text",
+      "text": "\n（2）登记 ／ 交付在后，受合同效力的影响，如果合同无效、被撤销等，即使登记 ／ 交付了，也要变回去，回到合同没有订立时候的状态。",
+      "x": 4180,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "FDBF16DD-6E59-4BA7-A9AC-D6339F7EF6E9",
+      "type": "text",
+      "text": "\n合同效力独立，不受登记 ／ 交付与否的影响",
+      "x": 4560,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "3F567786-1649-40BD-84E6-AD060AAFF824",
+      "type": "text",
+      "text": "\n． 只有有效的合同，没有登记 ／ 交付，虽然不会对第三人产生效力（没有物权效力） ，但毕竟合同是有效的，因此合同相对人是需要去履行（没有物权效力，但有合同效力，合同只能约束相对人） 。\r\n合同效力 = 只约束合同相对人内部，对第三人是没有效力的； 物权效力 = 约束合同相对人 + 其他所有人（物权效力的逻辑是：经过公示 （ 登记 ／ 交付 ）、产生公信力，公信力就会对其他人产生效力） 。",
+      "x": 4940,
+      "y": 4254,
+      "width": 320,
+      "height": 106,
+      "color": "5"
+    },
+    {
+      "id": "06398772-0D19-4F26-86E8-BDFC73521317",
+      "type": "text",
+      "text": "\n所有权【客 + 主】",
+      "x": 5320,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "0922FD8A-E020-4FB8-8837-8B0E4C71824C",
+      "type": "text",
+      "text": "\n1． 基于法律行为的所有权变动：如买卖、赠与等",
+      "x": 5700,
+      "y": 4200,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "DBB99A18-9736-4AC4-9235-B5EC72C6B73E",
+      "type": "text",
+      "text": "\n2． 非基于法律行为的所有权变动：如善意取得、继承、生效法律文书、事实行为成就、先占、添附等。",
+      "x": 0,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "C609DC4B-93B7-48CD-B711-A3067851C38F",
+      "type": "text",
+      "text": "\n根据所有权变动发生的原因不同",
+      "x": 380,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "291A3AF1-7401-4061-B754-F468591D78A5",
+      "type": "text",
+      "text": "\n1． 不动产所有权变动 = 有效合同 + 有权处分 + 不动产登记",
+      "x": 760,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "B3143168-38EF-4583-932A-965C55FF8A4E",
+      "type": "text",
+      "text": "\n（2）有权处分：有足够的所有权的处分，称为有权处分，反之叫无权处分。无权处分需要满足善意取得，才能发生所有权变动效果（见善意取得制度）",
+      "x": 1140,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "ADDCCEEA-BB38-4C6D-814E-598479787C38",
+      "type": "text",
+      "text": "\n（1）有效合同：合同无效或被撤销，即使是有权处分并且办理了登记也不发生所有权变动",
+      "x": 1520,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "70890023-EEEB-46AD-BC71-CC3D0002CADF",
+      "type": "text",
+      "text": "\n（3）不动产登记：未办理不动产登记，所有权不发生变动，但不影响合同效力。",
+      "x": 1900,
+      "y": 4380,
+      "width": 320,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "96595420-94D4-4293-9247-06559CA60AB1",
+      "type": "text",
+      "text": "## 【黑白】26年民法内部讲义",
+      "x": 2280,
+      "y": 4440,
+      "width": 320,
+      "height": 106,
+      "color": "6"
+    },
+    {
+      "id": "C8AA19D6-821D-41BE-AE8A-425E30618E99",
+      "type": "text",
+      "text": "## 民事法律行为",
+      "x": 2660,
+      "y": 4440,
+      "width": 320,
+      "height": 106,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-DC11FD9F-57C3-420F-8434-311752CD27BE-6AE0FB85-4CD7-4ACC-B776-A2116442D283",
+      "fromNode": "DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "fromSide": "bottom",
+      "toNode": "6AE0FB85-4CD7-4ACC-B776-A2116442D283",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC11FD9F-57C3-420F-8434-311752CD27BE-86AFF4A1-2F4F-4FCE-B0CD-381A0E336F54",
+      "fromNode": "DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "fromSide": "bottom",
+      "toNode": "86AFF4A1-2F4F-4FCE-B0CD-381A0E336F54",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1DBA4DBD-A16F-4661-983E-B891072096EB-3DBF6D6E-C87D-4CD0-B315-3239BB5AAF2E",
+      "fromNode": "1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "fromSide": "bottom",
+      "toNode": "3DBF6D6E-C87D-4CD0-B315-3239BB5AAF2E",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1DBA4DBD-A16F-4661-983E-B891072096EB-67E7110F-E52E-4D1D-A67C-B81522FDB652",
+      "fromNode": "1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "fromSide": "bottom",
+      "toNode": "67E7110F-E52E-4D1D-A67C-B81522FDB652",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D-86B521E8-9BE8-45AA-8931-8A2F853B63C1",
+      "fromNode": "1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "fromSide": "bottom",
+      "toNode": "86B521E8-9BE8-45AA-8931-8A2F853B63C1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D-88EACAFC-7DD3-440C-B062-54BBF4B68B84",
+      "fromNode": "1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "fromSide": "bottom",
+      "toNode": "88EACAFC-7DD3-440C-B062-54BBF4B68B84",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D-1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "fromNode": "1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "fromSide": "bottom",
+      "toNode": "1DBA4DBD-A16F-4661-983E-B891072096EB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-D86E453B-12F9-44A2-822A-21E8392ADDD1-DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "fromNode": "D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "fromSide": "bottom",
+      "toNode": "DC11FD9F-57C3-420F-8434-311752CD27BE",
+      "toSide": "top"
+    },
+    {
+      "id": "e-D86E453B-12F9-44A2-822A-21E8392ADDD1-1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "fromNode": "D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "fromSide": "bottom",
+      "toNode": "1B8C5380-DAA2-4DE2-AEA1-B459AC86F92D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-322E02D0-59A9-42CA-8E91-F2AF71CDB54C-21B46482-80C7-4BF8-9C55-E8B9A92E2F0B",
+      "fromNode": "322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "fromSide": "bottom",
+      "toNode": "21B46482-80C7-4BF8-9C55-E8B9A92E2F0B",
+      "toSide": "top"
+    },
+    {
+      "id": "e-322E02D0-59A9-42CA-8E91-F2AF71CDB54C-E4EC0CC1-DF83-4606-914C-AD8F4947BBC3",
+      "fromNode": "322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "fromSide": "bottom",
+      "toNode": "E4EC0CC1-DF83-4606-914C-AD8F4947BBC3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-322E02D0-59A9-42CA-8E91-F2AF71CDB54C-8CD846B7-A06C-40A6-B6B7-97B8BDD0CAF5",
+      "fromNode": "322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "fromSide": "bottom",
+      "toNode": "8CD846B7-A06C-40A6-B6B7-97B8BDD0CAF5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F1472896-B85D-49FC-8A26-724F8A33388F-F07C209B-F1DD-4B8E-94CC-D691D23D5142",
+      "fromNode": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "fromSide": "bottom",
+      "toNode": "F07C209B-F1DD-4B8E-94CC-D691D23D5142",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F1472896-B85D-49FC-8A26-724F8A33388F-4CA8A4C8-04DA-47DE-B93F-D3FCCC04869C",
+      "fromNode": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "fromSide": "bottom",
+      "toNode": "4CA8A4C8-04DA-47DE-B93F-D3FCCC04869C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F1472896-B85D-49FC-8A26-724F8A33388F-4A88934D-5387-4606-9B3F-93877823C565",
+      "fromNode": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "fromSide": "bottom",
+      "toNode": "4A88934D-5387-4606-9B3F-93877823C565",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F1472896-B85D-49FC-8A26-724F8A33388F-B0D01A53-72FD-4877-B872-4F5B713C9656",
+      "fromNode": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "fromSide": "bottom",
+      "toNode": "B0D01A53-72FD-4877-B872-4F5B713C9656",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3DD88084-BF42-41E2-974A-A69076B7D8EA-01FE8383-6220-4436-AB98-11B21F76AA41",
+      "fromNode": "3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "fromSide": "bottom",
+      "toNode": "01FE8383-6220-4436-AB98-11B21F76AA41",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3DD88084-BF42-41E2-974A-A69076B7D8EA-322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "fromNode": "3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "fromSide": "bottom",
+      "toNode": "322E02D0-59A9-42CA-8E91-F2AF71CDB54C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3DD88084-BF42-41E2-974A-A69076B7D8EA-F1472896-B85D-49FC-8A26-724F8A33388F",
+      "fromNode": "3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "fromSide": "bottom",
+      "toNode": "F1472896-B85D-49FC-8A26-724F8A33388F",
+      "toSide": "top"
+    },
+    {
+      "id": "e-08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2-DAEAA040-0420-4956-AC7C-15EABF8A8907",
+      "fromNode": "08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "fromSide": "bottom",
+      "toNode": "DAEAA040-0420-4956-AC7C-15EABF8A8907",
+      "toSide": "top"
+    },
+    {
+      "id": "e-08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2-315B4C47-7555-49FF-859D-96DC70A9AC13",
+      "fromNode": "08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "fromSide": "bottom",
+      "toNode": "315B4C47-7555-49FF-859D-96DC70A9AC13",
+      "toSide": "top"
+    },
+    {
+      "id": "e-668715E7-6B7F-4AE7-8F95-B68E9C667BF5-372B652E-18D5-4A55-AAE4-E631A0AD8654",
+      "fromNode": "668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "fromSide": "bottom",
+      "toNode": "372B652E-18D5-4A55-AAE4-E631A0AD8654",
+      "toSide": "top"
+    },
+    {
+      "id": "e-668715E7-6B7F-4AE7-8F95-B68E9C667BF5-08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "fromNode": "668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "fromSide": "bottom",
+      "toNode": "08D15A7E-BD58-4C87-93F1-EA89DC4A7AB2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-668715E7-6B7F-4AE7-8F95-B68E9C667BF5-9102A8F9-EC77-49F4-8ABF-AA4BB45ACA78",
+      "fromNode": "668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "fromSide": "bottom",
+      "toNode": "9102A8F9-EC77-49F4-8ABF-AA4BB45ACA78",
+      "toSide": "top"
+    },
+    {
+      "id": "e-870C9A57-0666-4F57-9332-551E48381957-8588072C-A1F3-4FBF-88DD-3C3C84E26276",
+      "fromNode": "870C9A57-0666-4F57-9332-551E48381957",
+      "fromSide": "bottom",
+      "toNode": "8588072C-A1F3-4FBF-88DD-3C3C84E26276",
+      "toSide": "top"
+    },
+    {
+      "id": "e-476014CF-6B30-4CD8-9721-0F9BE39D6AF2-668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "fromNode": "476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "fromSide": "bottom",
+      "toNode": "668715E7-6B7F-4AE7-8F95-B68E9C667BF5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-476014CF-6B30-4CD8-9721-0F9BE39D6AF2-870C9A57-0666-4F57-9332-551E48381957",
+      "fromNode": "476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "fromSide": "bottom",
+      "toNode": "870C9A57-0666-4F57-9332-551E48381957",
+      "toSide": "top"
+    },
+    {
+      "id": "e-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4-EF39D87D-3320-4D64-899F-5A5CF5695342",
+      "fromNode": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "fromSide": "bottom",
+      "toNode": "EF39D87D-3320-4D64-899F-5A5CF5695342",
+      "toSide": "top"
+    },
+    {
+      "id": "e-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4-D154D047-7B2C-46CD-A602-F3BD2F958B47",
+      "fromNode": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "fromSide": "bottom",
+      "toNode": "D154D047-7B2C-46CD-A602-F3BD2F958B47",
+      "toSide": "top"
+    },
+    {
+      "id": "e-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4-7EEA6D38-4A0B-405F-AECB-627EB65A25B5",
+      "fromNode": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "fromSide": "bottom",
+      "toNode": "7EEA6D38-4A0B-405F-AECB-627EB65A25B5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4-8ABFBC0A-E18C-42AB-B4F7-9D9FB4F8827C",
+      "fromNode": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "fromSide": "bottom",
+      "toNode": "8ABFBC0A-E18C-42AB-B4F7-9D9FB4F8827C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-4B3AF92A-93B5-4905-A97C-AEEA4A804E09-4F1109A5-B7DA-414D-9FDD-F3E7F98F02BB",
+      "fromNode": "4B3AF92A-93B5-4905-A97C-AEEA4A804E09",
+      "fromSide": "bottom",
+      "toNode": "4F1109A5-B7DA-414D-9FDD-F3E7F98F02BB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-91BA3C3B-442E-4109-A076-2B4CA037C6FD-EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "fromNode": "91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "fromSide": "bottom",
+      "toNode": "EB73E434-9BF9-4C5D-A2AC-4F429D9462D4",
+      "toSide": "top"
+    },
+    {
+      "id": "e-91BA3C3B-442E-4109-A076-2B4CA037C6FD-4B3AF92A-93B5-4905-A97C-AEEA4A804E09",
+      "fromNode": "91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "fromSide": "bottom",
+      "toNode": "4B3AF92A-93B5-4905-A97C-AEEA4A804E09",
+      "toSide": "top"
+    },
+    {
+      "id": "e-5EBAAAE1-2951-4BA0-82DB-3D24636E01B7-F996BECA-6FCA-45D6-B787-44C5B386D4D1",
+      "fromNode": "5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "fromSide": "bottom",
+      "toNode": "F996BECA-6FCA-45D6-B787-44C5B386D4D1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-5EBAAAE1-2951-4BA0-82DB-3D24636E01B7-26D4636B-4AAF-4C31-9355-EAC27F85BDCF",
+      "fromNode": "5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "fromSide": "bottom",
+      "toNode": "26D4636B-4AAF-4C31-9355-EAC27F85BDCF",
+      "toSide": "top"
+    },
+    {
+      "id": "e-BD0A5D34-18FE-44BB-AEAE-9758222AF824-4ABF49C7-A929-4131-903E-C2660A709CD1",
+      "fromNode": "BD0A5D34-18FE-44BB-AEAE-9758222AF824",
+      "fromSide": "bottom",
+      "toNode": "4ABF49C7-A929-4131-903E-C2660A709CD1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DF274B59-9C04-451A-85F5-57D4A1AB2E97-5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "fromNode": "DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "fromSide": "bottom",
+      "toNode": "5EBAAAE1-2951-4BA0-82DB-3D24636E01B7",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DF274B59-9C04-451A-85F5-57D4A1AB2E97-BD0A5D34-18FE-44BB-AEAE-9758222AF824",
+      "fromNode": "DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "fromSide": "bottom",
+      "toNode": "BD0A5D34-18FE-44BB-AEAE-9758222AF824",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F28DE745-C3B6-4663-9A63-AC253EDCCE81-3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "fromNode": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "fromSide": "bottom",
+      "toNode": "3DD88084-BF42-41E2-974A-A69076B7D8EA",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F28DE745-C3B6-4663-9A63-AC253EDCCE81-476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "fromNode": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "fromSide": "bottom",
+      "toNode": "476014CF-6B30-4CD8-9721-0F9BE39D6AF2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F28DE745-C3B6-4663-9A63-AC253EDCCE81-91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "fromNode": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "fromSide": "bottom",
+      "toNode": "91BA3C3B-442E-4109-A076-2B4CA037C6FD",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F28DE745-C3B6-4663-9A63-AC253EDCCE81-DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "fromNode": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "fromSide": "bottom",
+      "toNode": "DF274B59-9C04-451A-85F5-57D4A1AB2E97",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7-FAC5503D-598E-46D9-8FD7-C79F48F9BFFA",
+      "fromNode": "9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7",
+      "fromSide": "bottom",
+      "toNode": "FAC5503D-598E-46D9-8FD7-C79F48F9BFFA",
+      "toSide": "top"
+    },
+    {
+      "id": "e-8AA5350D-5FD0-4679-8887-93FB7B896FD3-F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "fromNode": "8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "fromSide": "bottom",
+      "toNode": "F28DE745-C3B6-4663-9A63-AC253EDCCE81",
+      "toSide": "top"
+    },
+    {
+      "id": "e-8AA5350D-5FD0-4679-8887-93FB7B896FD3-9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7",
+      "fromNode": "8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "fromSide": "bottom",
+      "toNode": "9CBC3EAC-2954-4DB0-BE05-3B09D9AD07A7",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7B8F094E-7812-4C34-AFB1-BA2591D5914A-8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "fromNode": "7B8F094E-7812-4C34-AFB1-BA2591D5914A",
+      "fromSide": "bottom",
+      "toNode": "8AA5350D-5FD0-4679-8887-93FB7B896FD3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-198417F3-0F47-4C55-9E76-366CAF7407F2-3DB4E931-7F3C-40AC-BF93-5E524FE46C5E",
+      "fromNode": "198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "fromSide": "bottom",
+      "toNode": "3DB4E931-7F3C-40AC-BF93-5E524FE46C5E",
+      "toSide": "top"
+    },
+    {
+      "id": "e-198417F3-0F47-4C55-9E76-366CAF7407F2-EBBB1346-3F6C-4863-B351-07A8D842BBEB",
+      "fromNode": "198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "fromSide": "bottom",
+      "toNode": "EBBB1346-3F6C-4863-B351-07A8D842BBEB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-955762B1-D94A-4AC6-A608-9A4144F0C4C2-8E95BF23-6E5D-44FE-A988-801B9F918C2F",
+      "fromNode": "955762B1-D94A-4AC6-A608-9A4144F0C4C2",
+      "fromSide": "bottom",
+      "toNode": "8E95BF23-6E5D-44FE-A988-801B9F918C2F",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F0EC392A-92F1-41FF-ACD6-60A2578F82F1-78C6EFC2-9362-4BA1-9105-17537021D57C",
+      "fromNode": "F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "fromSide": "bottom",
+      "toNode": "78C6EFC2-9362-4BA1-9105-17537021D57C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-F0EC392A-92F1-41FF-ACD6-60A2578F82F1-F4F4C958-EB9E-4800-BB4E-EDE6C270BC7C",
+      "fromNode": "F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "fromSide": "bottom",
+      "toNode": "F4F4C958-EB9E-4800-BB4E-EDE6C270BC7C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7B4BCE5A-5381-464A-8E19-64F69C8A0078-36C69247-B633-4BA0-B9F8-9426D954C6D4",
+      "fromNode": "7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "fromSide": "bottom",
+      "toNode": "36C69247-B633-4BA0-B9F8-9426D954C6D4",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7B4BCE5A-5381-464A-8E19-64F69C8A0078-F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "fromNode": "7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "fromSide": "bottom",
+      "toNode": "F0EC392A-92F1-41FF-ACD6-60A2578F82F1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-962381D2-2709-433C-A53E-580D2572E1BC-198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "fromNode": "962381D2-2709-433C-A53E-580D2572E1BC",
+      "fromSide": "bottom",
+      "toNode": "198417F3-0F47-4C55-9E76-366CAF7407F2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-962381D2-2709-433C-A53E-580D2572E1BC-955762B1-D94A-4AC6-A608-9A4144F0C4C2",
+      "fromNode": "962381D2-2709-433C-A53E-580D2572E1BC",
+      "fromSide": "bottom",
+      "toNode": "955762B1-D94A-4AC6-A608-9A4144F0C4C2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-962381D2-2709-433C-A53E-580D2572E1BC-7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "fromNode": "962381D2-2709-433C-A53E-580D2572E1BC",
+      "fromSide": "bottom",
+      "toNode": "7B4BCE5A-5381-464A-8E19-64F69C8A0078",
+      "toSide": "top"
+    },
+    {
+      "id": "e-63331434-2A7E-4161-A85C-1F5326FD39F3-D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "fromNode": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "fromSide": "bottom",
+      "toNode": "D86E453B-12F9-44A2-822A-21E8392ADDD1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-63331434-2A7E-4161-A85C-1F5326FD39F3-7B8F094E-7812-4C34-AFB1-BA2591D5914A",
+      "fromNode": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "fromSide": "bottom",
+      "toNode": "7B8F094E-7812-4C34-AFB1-BA2591D5914A",
+      "toSide": "top"
+    },
+    {
+      "id": "e-63331434-2A7E-4161-A85C-1F5326FD39F3-962381D2-2709-433C-A53E-580D2572E1BC",
+      "fromNode": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "fromSide": "bottom",
+      "toNode": "962381D2-2709-433C-A53E-580D2572E1BC",
+      "toSide": "top"
+    },
+    {
+      "id": "e-63331434-2A7E-4161-A85C-1F5326FD39F3-754E7618-D922-40C1-996D-602D5A4985E1",
+      "fromNode": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "fromSide": "bottom",
+      "toNode": "754E7618-D922-40C1-996D-602D5A4985E1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-877DBDE5-E282-467A-A9EF-949BB78B90B0-B3BFF478-7184-4B72-A2D6-7FD7DE6E260C",
+      "fromNode": "877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "fromSide": "bottom",
+      "toNode": "B3BFF478-7184-4B72-A2D6-7FD7DE6E260C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-877DBDE5-E282-467A-A9EF-949BB78B90B0-AE10DF96-8FAF-40D9-AB5A-24D24FB4AA72",
+      "fromNode": "877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "fromSide": "bottom",
+      "toNode": "AE10DF96-8FAF-40D9-AB5A-24D24FB4AA72",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DB75AF29-1E1B-4024-A404-90A23416E745-450494B5-2FF1-4A6C-8CCA-B77D2E9EA91F",
+      "fromNode": "DB75AF29-1E1B-4024-A404-90A23416E745",
+      "fromSide": "bottom",
+      "toNode": "450494B5-2FF1-4A6C-8CCA-B77D2E9EA91F",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DB75AF29-1E1B-4024-A404-90A23416E745-432D5502-703F-4B82-B754-C50EC679A505",
+      "fromNode": "DB75AF29-1E1B-4024-A404-90A23416E745",
+      "fromSide": "bottom",
+      "toNode": "432D5502-703F-4B82-B754-C50EC679A505",
+      "toSide": "top"
+    },
+    {
+      "id": "e-954A488F-BC1D-41EA-94DD-EAA2A33B42CD-CC7D9E32-3630-43B1-9B2D-F82D68949BA5",
+      "fromNode": "954A488F-BC1D-41EA-94DD-EAA2A33B42CD",
+      "fromSide": "bottom",
+      "toNode": "CC7D9E32-3630-43B1-9B2D-F82D68949BA5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-4AE65AD6-8AB9-46DF-B886-C6C7405BEFC4",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "4AE65AD6-8AB9-46DF-B886-C6C7405BEFC4",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-FB5FD71D-C402-48FB-B17B-0A0D6D0097A7",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "FB5FD71D-C402-48FB-B17B-0A0D6D0097A7",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-739439B8-C3B6-42E1-97ED-CEC8FC54E671",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "739439B8-C3B6-42E1-97ED-CEC8FC54E671",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-C8B32D12-B5B6-447B-8A6C-3E17D6F342C3",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "C8B32D12-B5B6-447B-8A6C-3E17D6F342C3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-35D42529-1E3D-4E87-B197-B3E26F687845",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "35D42529-1E3D-4E87-B197-B3E26F687845",
+      "toSide": "top"
+    },
+    {
+      "id": "e-30EC1A16-ED4E-4B75-9CD7-55C182CF223D-954A488F-BC1D-41EA-94DD-EAA2A33B42CD",
+      "fromNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromSide": "bottom",
+      "toNode": "954A488F-BC1D-41EA-94DD-EAA2A33B42CD",
+      "toSide": "top"
+    },
+    {
+      "id": "e-B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2-700B8096-125C-44EF-B06F-7922270B6C9D",
+      "fromNode": "B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2",
+      "fromSide": "bottom",
+      "toNode": "700B8096-125C-44EF-B06F-7922270B6C9D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-36995FF7-7A3B-4458-A66D-79B14A4B5586-B8B6840C-DD51-43E3-A75F-D4FEC87F4A66",
+      "fromNode": "36995FF7-7A3B-4458-A66D-79B14A4B5586",
+      "fromSide": "bottom",
+      "toNode": "B8B6840C-DD51-43E3-A75F-D4FEC87F4A66",
+      "toSide": "top"
+    },
+    {
+      "id": "e-CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC-11185E59-E063-4D23-91F3-007C62CFD125",
+      "fromNode": "CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "fromSide": "bottom",
+      "toNode": "11185E59-E063-4D23-91F3-007C62CFD125",
+      "toSide": "top"
+    },
+    {
+      "id": "e-CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC-1C99D1ED-3E80-4909-84C8-AFEAF2B11676",
+      "fromNode": "CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "fromSide": "bottom",
+      "toNode": "1C99D1ED-3E80-4909-84C8-AFEAF2B11676",
+      "toSide": "top"
+    },
+    {
+      "id": "e-A06858A9-BAB6-4AED-B329-255C6E5A170B-CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "fromNode": "A06858A9-BAB6-4AED-B329-255C6E5A170B",
+      "fromSide": "bottom",
+      "toNode": "CF2BE989-81FC-44A1-9B1D-A3BA345DEFCC",
+      "toSide": "top"
+    },
+    {
+      "id": "e-4B190F49-3EE7-4F2A-96F6-998C61DAA14C-30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "fromNode": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "fromSide": "bottom",
+      "toNode": "30EC1A16-ED4E-4B75-9CD7-55C182CF223D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-4B190F49-3EE7-4F2A-96F6-998C61DAA14C-B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2",
+      "fromNode": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "fromSide": "bottom",
+      "toNode": "B2CBF407-B5A5-4D5A-9483-FF7D2DF407B2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-4B190F49-3EE7-4F2A-96F6-998C61DAA14C-36995FF7-7A3B-4458-A66D-79B14A4B5586",
+      "fromNode": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "fromSide": "bottom",
+      "toNode": "36995FF7-7A3B-4458-A66D-79B14A4B5586",
+      "toSide": "top"
+    },
+    {
+      "id": "e-4B190F49-3EE7-4F2A-96F6-998C61DAA14C-A06858A9-BAB6-4AED-B329-255C6E5A170B",
+      "fromNode": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "fromSide": "bottom",
+      "toNode": "A06858A9-BAB6-4AED-B329-255C6E5A170B",
+      "toSide": "top"
+    },
+    {
+      "id": "e-14A59A77-E55A-459C-9205-BB23E4953505-32A8B4D3-39C5-4986-AEC6-FF34A0F71067",
+      "fromNode": "14A59A77-E55A-459C-9205-BB23E4953505",
+      "fromSide": "bottom",
+      "toNode": "32A8B4D3-39C5-4986-AEC6-FF34A0F71067",
+      "toSide": "top"
+    },
+    {
+      "id": "e-14A59A77-E55A-459C-9205-BB23E4953505-B786C0C7-C200-4AEF-AD8D-97A146B1624A",
+      "fromNode": "14A59A77-E55A-459C-9205-BB23E4953505",
+      "fromSide": "bottom",
+      "toNode": "B786C0C7-C200-4AEF-AD8D-97A146B1624A",
+      "toSide": "top"
+    },
+    {
+      "id": "e-51D0DC8C-75EE-422E-A128-D86319D4C71E-14A59A77-E55A-459C-9205-BB23E4953505",
+      "fromNode": "51D0DC8C-75EE-422E-A128-D86319D4C71E",
+      "fromSide": "bottom",
+      "toNode": "14A59A77-E55A-459C-9205-BB23E4953505",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3-51D0DC8C-75EE-422E-A128-D86319D4C71E",
+      "fromNode": "3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "fromSide": "bottom",
+      "toNode": "51D0DC8C-75EE-422E-A128-D86319D4C71E",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3-DE3F876D-8C61-4156-812E-A303796BE3CC",
+      "fromNode": "3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "fromSide": "bottom",
+      "toNode": "DE3F876D-8C61-4156-812E-A303796BE3CC",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9399D451-526A-4EBC-8185-6036298A40B3-DB75AF29-1E1B-4024-A404-90A23416E745",
+      "fromNode": "9399D451-526A-4EBC-8185-6036298A40B3",
+      "fromSide": "bottom",
+      "toNode": "DB75AF29-1E1B-4024-A404-90A23416E745",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9399D451-526A-4EBC-8185-6036298A40B3-4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "fromNode": "9399D451-526A-4EBC-8185-6036298A40B3",
+      "fromSide": "bottom",
+      "toNode": "4B190F49-3EE7-4F2A-96F6-998C61DAA14C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9399D451-526A-4EBC-8185-6036298A40B3-3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "fromNode": "9399D451-526A-4EBC-8185-6036298A40B3",
+      "fromSide": "bottom",
+      "toNode": "3176C194-6FB1-4D6C-A5EC-158CD9EBE3B3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DCB79B72-F4E7-47E4-994C-ADEFB1A6A627-595125AD-6DA0-4525-93E9-F020F00ABD51",
+      "fromNode": "DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "fromSide": "bottom",
+      "toNode": "595125AD-6DA0-4525-93E9-F020F00ABD51",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DCB79B72-F4E7-47E4-994C-ADEFB1A6A627-877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "fromNode": "DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "fromSide": "bottom",
+      "toNode": "877DBDE5-E282-467A-A9EF-949BB78B90B0",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DCB79B72-F4E7-47E4-994C-ADEFB1A6A627-9399D451-526A-4EBC-8185-6036298A40B3",
+      "fromNode": "DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "fromSide": "bottom",
+      "toNode": "9399D451-526A-4EBC-8185-6036298A40B3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-AA773B27-A8F6-45FA-98A2-072B2BF26260-A1F15608-BAD8-4DDD-BAA0-FE50285748AB",
+      "fromNode": "AA773B27-A8F6-45FA-98A2-072B2BF26260",
+      "fromSide": "bottom",
+      "toNode": "A1F15608-BAD8-4DDD-BAA0-FE50285748AB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1700E490-9088-4B14-B104-BA56322F5C59-6B1D4ADC-B066-4A1F-AAE2-EF2F053E3124",
+      "fromNode": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "fromSide": "bottom",
+      "toNode": "6B1D4ADC-B066-4A1F-AAE2-EF2F053E3124",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1700E490-9088-4B14-B104-BA56322F5C59-43DDC219-DA66-461E-A9D9-B4641DBA2127",
+      "fromNode": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "fromSide": "bottom",
+      "toNode": "43DDC219-DA66-461E-A9D9-B4641DBA2127",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1700E490-9088-4B14-B104-BA56322F5C59-C5B87BBC-33B1-4D6D-A7B2-2A63E166AF0A",
+      "fromNode": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "fromSide": "bottom",
+      "toNode": "C5B87BBC-33B1-4D6D-A7B2-2A63E166AF0A",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1700E490-9088-4B14-B104-BA56322F5C59-6D6CF553-E79A-41D2-AF0C-244A485EC77C",
+      "fromNode": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "fromSide": "bottom",
+      "toNode": "6D6CF553-E79A-41D2-AF0C-244A485EC77C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1-06F129FB-8B39-4041-A476-CB4AC4DE9F42",
+      "fromNode": "7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "fromSide": "bottom",
+      "toNode": "06F129FB-8B39-4041-A476-CB4AC4DE9F42",
+      "toSide": "top"
+    },
+    {
+      "id": "e-7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1-1700E490-9088-4B14-B104-BA56322F5C59",
+      "fromNode": "7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "fromSide": "bottom",
+      "toNode": "1700E490-9088-4B14-B104-BA56322F5C59",
+      "toSide": "top"
+    },
+    {
+      "id": "e-1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8-B282BC39-DC8F-47B9-8DE3-7D376A7EC6B4",
+      "fromNode": "1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8",
+      "fromSide": "bottom",
+      "toNode": "B282BC39-DC8F-47B9-8DE3-7D376A7EC6B4",
+      "toSide": "top"
+    },
+    {
+      "id": "e-46626B71-62B7-4586-928B-08F91D627203-AA773B27-A8F6-45FA-98A2-072B2BF26260",
+      "fromNode": "46626B71-62B7-4586-928B-08F91D627203",
+      "fromSide": "bottom",
+      "toNode": "AA773B27-A8F6-45FA-98A2-072B2BF26260",
+      "toSide": "top"
+    },
+    {
+      "id": "e-46626B71-62B7-4586-928B-08F91D627203-7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "fromNode": "46626B71-62B7-4586-928B-08F91D627203",
+      "fromSide": "bottom",
+      "toNode": "7AF8E1FF-5FB1-4F46-B7B5-E96AC6D7C7B1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-46626B71-62B7-4586-928B-08F91D627203-1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8",
+      "fromNode": "46626B71-62B7-4586-928B-08F91D627203",
+      "fromSide": "bottom",
+      "toNode": "1FF5B99F-D621-4E11-8DEF-0CEBBA4095C8",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9EF2C7A4-3DE0-468C-AF3A-222CDC26A919-23896BF8-5593-43CD-B062-DE81FC0EECF7",
+      "fromNode": "9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "fromSide": "bottom",
+      "toNode": "23896BF8-5593-43CD-B062-DE81FC0EECF7",
+      "toSide": "top"
+    },
+    {
+      "id": "e-9EF2C7A4-3DE0-468C-AF3A-222CDC26A919-1F0D7ADD-3975-4DEA-997B-26EF681A84F1",
+      "fromNode": "9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "fromSide": "bottom",
+      "toNode": "1F0D7ADD-3975-4DEA-997B-26EF681A84F1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-112CE682-9C3A-4979-B965-75ED4F67A10C-9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "fromNode": "112CE682-9C3A-4979-B965-75ED4F67A10C",
+      "fromSide": "bottom",
+      "toNode": "9EF2C7A4-3DE0-468C-AF3A-222CDC26A919",
+      "toSide": "top"
+    },
+    {
+      "id": "e-A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758-F2802C8E-2FEE-4BC4-B6E1-0F869A727D4E",
+      "fromNode": "A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758",
+      "fromSide": "bottom",
+      "toNode": "F2802C8E-2FEE-4BC4-B6E1-0F869A727D4E",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6309E13C-2B98-48F6-A1D7-92C5E60D277B-0A9C9C71-998D-43D3-A3E4-B8C8B8693336",
+      "fromNode": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "fromSide": "bottom",
+      "toNode": "0A9C9C71-998D-43D3-A3E4-B8C8B8693336",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6309E13C-2B98-48F6-A1D7-92C5E60D277B-0949A972-762D-4785-8E52-115A7E094420",
+      "fromNode": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "fromSide": "bottom",
+      "toNode": "0949A972-762D-4785-8E52-115A7E094420",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6309E13C-2B98-48F6-A1D7-92C5E60D277B-2C54F28A-35C3-40D4-87BB-36CF91F5604F",
+      "fromNode": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "fromSide": "bottom",
+      "toNode": "2C54F28A-35C3-40D4-87BB-36CF91F5604F",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6309E13C-2B98-48F6-A1D7-92C5E60D277B-A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758",
+      "fromNode": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "fromSide": "bottom",
+      "toNode": "A6FA6FD9-6013-4A7C-9411-FE6ECE1F7758",
+      "toSide": "top"
+    },
+    {
+      "id": "e-E5476ED6-FC9E-419D-925C-FE7A61F91F95-71B6562D-25BE-41C0-9364-0157D8659445",
+      "fromNode": "E5476ED6-FC9E-419D-925C-FE7A61F91F95",
+      "fromSide": "bottom",
+      "toNode": "71B6562D-25BE-41C0-9364-0157D8659445",
+      "toSide": "top"
+    },
+    {
+      "id": "e-911FA799-16B7-41C0-82FD-538F76CD493D-08862221-771D-49B7-AC38-5DAF1C683144",
+      "fromNode": "911FA799-16B7-41C0-82FD-538F76CD493D",
+      "fromSide": "bottom",
+      "toNode": "08862221-771D-49B7-AC38-5DAF1C683144",
+      "toSide": "top"
+    },
+    {
+      "id": "e-D6C14998-4D7E-43EF-B0AF-5D99736CD627-84ABDB94-77C6-4EAE-B9BA-297BC6612648",
+      "fromNode": "D6C14998-4D7E-43EF-B0AF-5D99736CD627",
+      "fromSide": "bottom",
+      "toNode": "84ABDB94-77C6-4EAE-B9BA-297BC6612648",
+      "toSide": "top"
+    },
+    {
+      "id": "e-16D04DA2-0C07-4E67-8A1E-B637EF2F33BB-911FA799-16B7-41C0-82FD-538F76CD493D",
+      "fromNode": "16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "fromSide": "bottom",
+      "toNode": "911FA799-16B7-41C0-82FD-538F76CD493D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-16D04DA2-0C07-4E67-8A1E-B637EF2F33BB-D6C14998-4D7E-43EF-B0AF-5D99736CD627",
+      "fromNode": "16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "fromSide": "bottom",
+      "toNode": "D6C14998-4D7E-43EF-B0AF-5D99736CD627",
+      "toSide": "top"
+    },
+    {
+      "id": "e-5046EEA8-74FC-46AA-8EB9-39088E52DBC0-16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "fromNode": "5046EEA8-74FC-46AA-8EB9-39088E52DBC0",
+      "fromSide": "bottom",
+      "toNode": "16D04DA2-0C07-4E67-8A1E-B637EF2F33BB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-34CF8276-F8CF-47A1-AD27-FEC6FE506438-CCD8747C-EB54-4523-90F5-EC7BC4FA410E",
+      "fromNode": "34CF8276-F8CF-47A1-AD27-FEC6FE506438",
+      "fromSide": "bottom",
+      "toNode": "CCD8747C-EB54-4523-90F5-EC7BC4FA410E",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6594AC95-D6A9-49A0-8589-80C524D22047-E5476ED6-FC9E-419D-925C-FE7A61F91F95",
+      "fromNode": "6594AC95-D6A9-49A0-8589-80C524D22047",
+      "fromSide": "bottom",
+      "toNode": "E5476ED6-FC9E-419D-925C-FE7A61F91F95",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6594AC95-D6A9-49A0-8589-80C524D22047-5046EEA8-74FC-46AA-8EB9-39088E52DBC0",
+      "fromNode": "6594AC95-D6A9-49A0-8589-80C524D22047",
+      "fromSide": "bottom",
+      "toNode": "5046EEA8-74FC-46AA-8EB9-39088E52DBC0",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6594AC95-D6A9-49A0-8589-80C524D22047-34CF8276-F8CF-47A1-AD27-FEC6FE506438",
+      "fromNode": "6594AC95-D6A9-49A0-8589-80C524D22047",
+      "fromSide": "bottom",
+      "toNode": "34CF8276-F8CF-47A1-AD27-FEC6FE506438",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC5EB932-F164-4242-8E3F-E114B9153143-112CE682-9C3A-4979-B965-75ED4F67A10C",
+      "fromNode": "DC5EB932-F164-4242-8E3F-E114B9153143",
+      "fromSide": "bottom",
+      "toNode": "112CE682-9C3A-4979-B965-75ED4F67A10C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC5EB932-F164-4242-8E3F-E114B9153143-6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "fromNode": "DC5EB932-F164-4242-8E3F-E114B9153143",
+      "fromSide": "bottom",
+      "toNode": "6309E13C-2B98-48F6-A1D7-92C5E60D277B",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC5EB932-F164-4242-8E3F-E114B9153143-6594AC95-D6A9-49A0-8589-80C524D22047",
+      "fromNode": "DC5EB932-F164-4242-8E3F-E114B9153143",
+      "fromSide": "bottom",
+      "toNode": "6594AC95-D6A9-49A0-8589-80C524D22047",
+      "toSide": "top"
+    },
+    {
+      "id": "e-BFA07CA6-EF06-4714-8BD4-106A51758025-8FBE3800-91C7-43FD-B73F-68A8913F772F",
+      "fromNode": "BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "fromSide": "bottom",
+      "toNode": "8FBE3800-91C7-43FD-B73F-68A8913F772F",
+      "toSide": "top"
+    },
+    {
+      "id": "e-BFA07CA6-EF06-4714-8BD4-106A51758025-E3E4D74C-51ED-4FFF-8B5F-98D734E815D1",
+      "fromNode": "BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "fromSide": "bottom",
+      "toNode": "E3E4D74C-51ED-4FFF-8B5F-98D734E815D1",
+      "toSide": "top"
+    },
+    {
+      "id": "e-BFA07CA6-EF06-4714-8BD4-106A51758025-48DD22BB-2689-4C40-8B12-62E9B097167D",
+      "fromNode": "BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "fromSide": "bottom",
+      "toNode": "48DD22BB-2689-4C40-8B12-62E9B097167D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-76C7869A-0EF6-4389-BE14-00A3FAB23888-9CB584CA-7D9B-4A69-9DA0-F87BE4ABF8C2",
+      "fromNode": "76C7869A-0EF6-4389-BE14-00A3FAB23888",
+      "fromSide": "bottom",
+      "toNode": "9CB584CA-7D9B-4A69-9DA0-F87BE4ABF8C2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC46441A-1192-4F33-9971-DEA489F945AF-BBC4BA2E-8756-4DFA-98BB-9B3451B9576C",
+      "fromNode": "DC46441A-1192-4F33-9971-DEA489F945AF",
+      "fromSide": "bottom",
+      "toNode": "BBC4BA2E-8756-4DFA-98BB-9B3451B9576C",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC46441A-1192-4F33-9971-DEA489F945AF-8DBC2FB6-2D24-48DE-936C-F16B5BBC2246",
+      "fromNode": "DC46441A-1192-4F33-9971-DEA489F945AF",
+      "fromSide": "bottom",
+      "toNode": "8DBC2FB6-2D24-48DE-936C-F16B5BBC2246",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DC46441A-1192-4F33-9971-DEA489F945AF-B36A23FA-7B40-4506-BED1-1245793BF2D5",
+      "fromNode": "DC46441A-1192-4F33-9971-DEA489F945AF",
+      "fromSide": "bottom",
+      "toNode": "B36A23FA-7B40-4506-BED1-1245793BF2D5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-FF00B75A-A7A3-4176-8658-35A752B7AFAA-43292650-D789-47CC-8A7F-4877BD32BEBA",
+      "fromNode": "FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "fromSide": "bottom",
+      "toNode": "43292650-D789-47CC-8A7F-4877BD32BEBA",
+      "toSide": "top"
+    },
+    {
+      "id": "e-FF00B75A-A7A3-4176-8658-35A752B7AFAA-C49CD1D9-60C6-4855-8E15-2D04A335AAE0",
+      "fromNode": "FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "fromSide": "bottom",
+      "toNode": "C49CD1D9-60C6-4855-8E15-2D04A335AAE0",
+      "toSide": "top"
+    },
+    {
+      "id": "e-FF00B75A-A7A3-4176-8658-35A752B7AFAA-5135B323-69E7-4DDD-934E-6FABCC9C4642",
+      "fromNode": "FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "fromSide": "bottom",
+      "toNode": "5135B323-69E7-4DDD-934E-6FABCC9C4642",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C86A44D2-0A41-473D-BFD2-FD7145A528FA-FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "fromNode": "C86A44D2-0A41-473D-BFD2-FD7145A528FA",
+      "fromSide": "bottom",
+      "toNode": "FF00B75A-A7A3-4176-8658-35A752B7AFAA",
+      "toSide": "top"
+    },
+    {
+      "id": "e-714766E3-BFAF-48EF-9F9E-8A4A8A893B21-DC426DCF-E15B-4878-8DAA-4D9D13E428A3",
+      "fromNode": "714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "fromSide": "bottom",
+      "toNode": "DC426DCF-E15B-4878-8DAA-4D9D13E428A3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-714766E3-BFAF-48EF-9F9E-8A4A8A893B21-9A930082-5A0F-47A9-8C45-EC5A78F47B76",
+      "fromNode": "714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "fromSide": "bottom",
+      "toNode": "9A930082-5A0F-47A9-8C45-EC5A78F47B76",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2-CF202CD2-42AA-4865-8F94-7EB46910D930",
+      "fromNode": "DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "fromSide": "bottom",
+      "toNode": "CF202CD2-42AA-4865-8F94-7EB46910D930",
+      "toSide": "top"
+    },
+    {
+      "id": "e-DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2-4D90590D-6040-482C-8652-86CD1BCAC369",
+      "fromNode": "DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "fromSide": "bottom",
+      "toNode": "4D90590D-6040-482C-8652-86CD1BCAC369",
+      "toSide": "top"
+    },
+    {
+      "id": "e-E86F98F3-C6A4-4B3C-A61C-C8656B8849D6-DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "fromNode": "E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "fromSide": "bottom",
+      "toNode": "DDC95EDF-A343-49F0-BF3B-4DFC558AC3A2",
+      "toSide": "top"
+    },
+    {
+      "id": "e-E86F98F3-C6A4-4B3C-A61C-C8656B8849D6-D21DD63A-35B7-4EE5-B421-16A9C25DF732",
+      "fromNode": "E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "fromSide": "bottom",
+      "toNode": "D21DD63A-35B7-4EE5-B421-16A9C25DF732",
+      "toSide": "top"
+    },
+    {
+      "id": "e-E86F98F3-C6A4-4B3C-A61C-C8656B8849D6-4C1755EC-063D-4BA4-8FA1-0E78978AAF9D",
+      "fromNode": "E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "fromSide": "bottom",
+      "toNode": "4C1755EC-063D-4BA4-8FA1-0E78978AAF9D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-35C019B2-3FD5-4E40-A225-C533C32D92C5-9E268068-70DF-4068-AD89-0E58750934DD",
+      "fromNode": "35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "fromSide": "bottom",
+      "toNode": "9E268068-70DF-4068-AD89-0E58750934DD",
+      "toSide": "top"
+    },
+    {
+      "id": "e-35C019B2-3FD5-4E40-A225-C533C32D92C5-01CF8580-B752-425B-A4BE-0FE1177733CB",
+      "fromNode": "35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "fromSide": "bottom",
+      "toNode": "01CF8580-B752-425B-A4BE-0FE1177733CB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-35C019B2-3FD5-4E40-A225-C533C32D92C5-7F89E401-F8E0-422E-A3D3-04E1817403DD",
+      "fromNode": "35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "fromSide": "bottom",
+      "toNode": "7F89E401-F8E0-422E-A3D3-04E1817403DD",
+      "toSide": "top"
+    },
+    {
+      "id": "e-3F12198A-4F7B-4671-B327-E9D96D024DEB-35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "fromNode": "3F12198A-4F7B-4671-B327-E9D96D024DEB",
+      "fromSide": "bottom",
+      "toNode": "35C019B2-3FD5-4E40-A225-C533C32D92C5",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6172F3E1-006D-46C6-BDF8-806B1E71E767-3F12198A-4F7B-4671-B327-E9D96D024DEB",
+      "fromNode": "6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "fromSide": "bottom",
+      "toNode": "3F12198A-4F7B-4671-B327-E9D96D024DEB",
+      "toSide": "top"
+    },
+    {
+      "id": "e-6172F3E1-006D-46C6-BDF8-806B1E71E767-4C8510F4-023D-4CE8-A9BB-88227BD0F236",
+      "fromNode": "6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "fromSide": "bottom",
+      "toNode": "4C8510F4-023D-4CE8-A9BB-88227BD0F236",
+      "toSide": "top"
+    },
+    {
+      "id": "e-E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD-6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "fromNode": "E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD",
+      "fromSide": "bottom",
+      "toNode": "6172F3E1-006D-46C6-BDF8-806B1E71E767",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "BFA07CA6-EF06-4714-8BD4-106A51758025",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-76C7869A-0EF6-4389-BE14-00A3FAB23888",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "76C7869A-0EF6-4389-BE14-00A3FAB23888",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-DC46441A-1192-4F33-9971-DEA489F945AF",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "DC46441A-1192-4F33-9971-DEA489F945AF",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-C86A44D2-0A41-473D-BFD2-FD7145A528FA",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "C86A44D2-0A41-473D-BFD2-FD7145A528FA",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "714766E3-BFAF-48EF-9F9E-8A4A8A893B21",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "E86F98F3-C6A4-4B3C-A61C-C8656B8849D6",
+      "toSide": "top"
+    },
+    {
+      "id": "e-C23A1898-47DF-4590-BDF4-198B885D9653-E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD",
+      "fromNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromSide": "bottom",
+      "toNode": "E1E38F7B-D1DE-48C8-9077-A0F6DBF9CBBD",
+      "toSide": "top"
+    },
+    {
+      "id": "e-03FB8B75-FDCC-448A-A32C-D9544B3409CC-D863A73B-2DA7-41F4-8AC3-3BD1C8D85A4D",
+      "fromNode": "03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "fromSide": "bottom",
+      "toNode": "D863A73B-2DA7-41F4-8AC3-3BD1C8D85A4D",
+      "toSide": "top"
+    },
+    {
+      "id": "e-03FB8B75-FDCC-448A-A32C-D9544B3409CC-C23A1898-47DF-4590-BDF4-198B885D9653",
+      "fromNode": "03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "fromSide": "bottom",
+      "toNode": "C23A1898-47DF-4590-BDF4-198B885D9653",
+      "toSide": "top"
+    },
+    {
+      "id": "e-26D87309-55D9-4C21-B7D2-31E944A7ECE4-63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "fromNode": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "fromSide": "bottom",
+      "toNode": "63331434-2A7E-4161-A85C-1F5326FD39F3",
+      "toSide": "top"
+    },
+    {
+      "id": "e-26D87309-55D9-4C21-B7D2-31E944A7ECE4-DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "fromNode": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "fromSide": "bottom",
+      "toNode": "DCB79B72-F4E7-47E4-994C-ADEFB1A6A627",
+      "toSide": "top"
+    },
+    {
+      "id": "e-26D87309-55D9-4C21-B7D2-31E944A7ECE4-46626B71-62B7-4586-928B-08F91D627203",
+      "fromNode": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "fromSide": "bottom",
+      "toNode": "46626B71-62B7-4586-928B-08F91D627203",
+      "toSide": "top"
+    },
+    {
+      "id": "e-26D87309-55D9-4C21-B7D2-31E944A7ECE4-DC5EB932-F164-4242-8E3F-E114B9153143",
+      "fromNode": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "fromSide": "bottom",
+      "toNode": "DC5EB932-F164-4242-8E3F-E114B9153143",
+      "toSide": "top"
+    },
+    {
+      "id": "e-26D87309-55D9-4C21-B7D2-31E944A7ECE4-03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "fromNode": "26D87309-55D9-4C21-B7D2-31E944A7ECE4",
+      "fromSide": "bottom",
+      "toNode": "03FB8B75-FDCC-448A-A32C-D9544B3409CC",
+      "toSide": "top"
+    }
+  ]
+}
