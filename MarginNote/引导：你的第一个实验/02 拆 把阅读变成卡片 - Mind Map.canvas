@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "9890EAC1-07D9-4F32-BA0B-C5E3C5F8FDAF",
+      "type": "text",
+      "text": "## 摘录：从正文切出来\n\n摘录：从正文里切出来的一张卡",
+      "x": 0,
+      "y": 280,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "9CF7D27D-FDA9-4377-B2AD-1786E73F48E9",
+      "type": "text",
+      "text": "## 重命名：用自己的话\n\n以后只看标题，你就能想起它在讲什么。",
+      "x": 380,
+      "y": 280,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "FADFA215-4A64-402C-9E4A-78B438A07D55",
+      "type": "text",
+      "text": "## 留白：贴着原文长出来\n\n留白在 MN 里不是旁注，不是便签—它也是一张卡片。 它可以被选中、被拖进脑图、被加入复习、被回源到出处。它和摘录的区别只有一个：摘录是从正文切出来的，留白是贴着正文长出来的",
+      "x": 760,
+      "y": 280,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "group-60BAD7C3-13E1-459B-94CB-0ECE859A97BC",
+      "type": "group",
+      "label": "拆",
+      "x": 0,
+      "y": 244,
+      "width": 1140,
+      "height": 372,
+      "color": "2",
+      "background": "#D4F0C0"
+    },
+    {
+      "id": "60BAD7C3-13E1-459B-94CB-0ECE859A97BC",
+      "type": "text",
+      "text": "## 拆\n\n拆，是把线性阅读变成卡片。",
+      "x": 410,
+      "y": 0,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "4687FBFD-7B89-4A5A-9F28-C26F6976CD25",
+      "type": "text",
+      "text": "",
+      "x": 0,
+      "y": 648,
+      "width": 320,
+      "height": 100,
+      "color": "5"
+    },
+    {
+      "id": "6F9F81EF-AE7D-463C-B9B1-16E02977FD21",
+      "type": "text",
+      "text": "## 拆\n\n拆，是把线性阅读变成卡片。",
+      "x": 380,
+      "y": 648,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "5358918D-63B3-40B1-A596-F25FDD250F96",
+      "type": "text",
+      "text": "## 留白：贴着原文长出来\n\n留白在 MN 里不是旁注，不是便签—它也是一张卡片。 它可以被选中、被拖进脑图、被加入复习、被回源到出处。它和摘录的区别只有一个：摘录是从正文切出来的，留白是贴着正文长出来的",
+      "x": 760,
+      "y": 648,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "2807FE7D-F91C-4780-B786-5AF03489071F",
+      "type": "text",
+      "text": "## 摘录：从正文切出来\n\n摘录：从正文里切出来的一张卡",
+      "x": 0,
+      "y": 856,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    },
+    {
+      "id": "44119589-8D85-44FA-A214-C01513FAB107",
+      "type": "text",
+      "text": "## 重命名：用自己的话\n\n以后只看标题，你就能想起它在讲什么。",
+      "x": 380,
+      "y": 856,
+      "width": 320,
+      "height": 128,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-60BAD7C3-13E1-459B-94CB-0ECE859A97BC-9890EAC1-07D9-4F32-BA0B-C5E3C5F8FDAF",
+      "fromNode": "60BAD7C3-13E1-459B-94CB-0ECE859A97BC",
+      "fromSide": "bottom",
+      "toNode": "9890EAC1-07D9-4F32-BA0B-C5E3C5F8FDAF",
+      "toSide": "top"
+    },
+    {
+      "id": "e-60BAD7C3-13E1-459B-94CB-0ECE859A97BC-9CF7D27D-FDA9-4377-B2AD-1786E73F48E9",
+      "fromNode": "60BAD7C3-13E1-459B-94CB-0ECE859A97BC",
+      "fromSide": "bottom",
+      "toNode": "9CF7D27D-FDA9-4377-B2AD-1786E73F48E9",
+      "toSide": "top"
+    },
+    {
+      "id": "e-60BAD7C3-13E1-459B-94CB-0ECE859A97BC-FADFA215-4A64-402C-9E4A-78B438A07D55",
+      "fromNode": "60BAD7C3-13E1-459B-94CB-0ECE859A97BC",
+      "fromSide": "bottom",
+      "toNode": "FADFA215-4A64-402C-9E4A-78B438A07D55",
+      "toSide": "top"
+    }
+  ]
+}
